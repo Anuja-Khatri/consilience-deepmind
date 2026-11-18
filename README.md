@@ -23,7 +23,7 @@ Both are carefully made, and most checks pass; that is the main result. The few 
 | **Internal consistency** | 12 checks on every row of each release, including recomputed density and formation energy, symmetry bookkeeping, hull columns and the release criterion | Strict parsing of every row, IDs, required fields, categories, LaTeX delimiters, GradingBench's points-to-reward mapping |
 | **Table against structure files** | Every one of the 554,054 CIFs: composition, sites, volume, density, space group at four stated tolerances | ProofBench vs LeanProofBench vs GradingBench, and version diffs |
 | **Plausibility** | Shortest interatomic contact against covalent radii, as a coarse screen | — |
-| **Per-item output** | A "new stable material" claim card for each material, stating what the claim rests on: hull version, functional (PBE; r²SCAN where computed), the Materials Project 2021 snapshot. Novelty against ICSD is `not_checkable` | — |
+| **Per-item output** | A "new stable material" claim card for each material, stating what the claim rests on: hull version, functional (PBE; r²SCAN where computed), the Materials Project hull column. Novelty against ICSD is `not_checkable` | — |
 
 **How a verdict is made.** Verdicts come from deterministic code. Inputs are pinned by hash in [`inputs/MANIFEST.json`](inputs/MANIFEST.json). The same files always give the same results hash. Every check and threshold was written down in [`PREREGISTRATION.md`](PREREGISTRATION.md) before the full runs.
 

@@ -45,7 +45,7 @@ Read by hand in the raw file:
 
 Unless a different method is named, each item was re-counted with Python's `csv` module, reading the raw text with no pandas type inference. The checker itself uses pandas.
 
-## G1-01 and G1-02 (headline count vs released files)
+## G1-01 (headline count vs released files)
 
 Rows with All ≤ 5e-5 eV/atom, re-counted with `csv`:
 
@@ -67,7 +67,7 @@ These are the same as the checker's numbers. None is about 381,000 or 380,000, s
 
 ## G1-06 (the "…Relative" column is empty)
 
-Re-read with `csv`: 0 non-empty cells in 554,054 rows.
+Re-read with `csv`: 0 non-empty cells in 554,054 rows. The 21 Aug 2024 file has the same column filled in all 529,803 rows (sample values -0.0056, 0.0009, 0.0002). So the values were present in the August 2024 release and are missing from the December 2024 one, which looks like a loss during that update. The 2023 files had the column empty too.
 
 ## G1-07 (two columns both described as relative to the Materials Project hull)
 
@@ -84,3 +84,20 @@ Re-counted with `csv`: 68,784 blank cells in the current release (1,759 in Dec 2
 ## G1-19 ("421,000 stable materials known")
 
 Arithmetic only: the blog's 48,000 previously known stable crystals plus the Dec 2023 release's 384,871 on-hull entries gives 432,871, not 421,000. The previously known set is not released in a form that reproduces 48,000, so the verdict is `not_comparable`. This is not a claim that 421,000 is wrong.
+
+## G1-02 ("380,000" in the blog)
+
+These are the same counts as G1-01, re-counted above with `csv`. The verdict is `not_comparable`.
+
+## G2-8 (Point Group is not the point group of the listed Space Group in 288 rows)
+
+- **Checker:** pymatgen's space-group table gives the point group of each listed space group. In 288 rows the listed Point Group differs, and in every one it is a lower-symmetry group (it has fewer symmetry operations). Earlier releases show the same thing: 336, 336 and 267 rows.
+- **Second method:** recompute the point group from each structure file with spglib. The listed Point Group is reproduced at symprec 0.01 in 149 of the 288 rows and at 0.1 in none. That 0.01 test was preregistered as part of G3-6.
+- **Exploratory (not preregistered, reported as such):** for the other 139, symprec values of 1e-5, 1e-4, 1e-3 and 0.005 were also tried. The listed Point Group is reproduced at one of them for 59 more rows: 32 at 1e-5, 12 at 1e-4, 8 at 1e-3 and 7 at 0.005. For 80 rows no tolerance tried reproduces it.
+- **Reading:** for 208 of 288 rows the evidence points to the Point Group being computed at a tighter tolerance than the Space Group. For 80 rows the source of the listed Point Group is unexplained. The Space Group itself is always reproduced (G3-5: by symprec 0.1 for every structure).
+
+## G4-1 (22 structures with a contact under 60% of the covalent radii sum)
+
+- **All 22 share one pattern:** the shortest contact is between Ce and a 3d metal (21 Ce–Mn, 1 Ce–Fe), at 2.06–2.12 Å. That is 58.4–60.0% of the Cordero covalent radii sum (Ce 2.04 Å, Mn 1.50 Å, Fe 1.42 Å). All 22 are on or essentially on the PBE hull.
+- **Second method:** in three of them (022add7502, 0c848a55f1, 0feacec0de), the Ce neighbour lists were recomputed with pymatgen `get_neighbors` (a different code path from the distance matrix). This gives the same shortest contacts: Ce–Mn 2.165 Å (in the full cell, slightly different from the 2.10 Å minimum over all Ce), Ce–Mn 2.084 Å and Ce–Fe 2.056 Å. The next neighbours are at 2.8–3.0 Å.
+- **How to read this:** the values sit just under the preregistered 0.60 threshold, and Ce's large covalent radius affects the ratio. This is a screen, not a physics verdict. The finding is "22 structures share an unusually short Ce–3d-metal contact; worth a look by a materials scientist". It is not "these structures are wrong".

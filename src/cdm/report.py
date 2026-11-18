@@ -119,7 +119,7 @@ def gnome_section(res, verified) -> tuple[str, list]:
               "(the ledger is generated locally by `cdm check gnome`; it is not redistributed). Summary:", "",
               f"- On the Dec 2024 PBE hull: {cards['on_hull_pbe']:,}; within 1 meV/atom but not on it: "
               f"{cards['within_1mev_not_on_hull']:,}.",
-              f"- Below the Materials Project 2021 hull alone: {cards['below_mp_2021_hull']:,}.",
+              f"- Below the Materials Project hull alone (the '...MP' column; which MP snapshot is not documented): {cards['below_mp_hull']:,}.",
               f"- r2SCAN: {cards['r2scan']}.",
               f"- Geometry (shortest contact vs covalent radii): {cards['geometry']}.",
               f"- Table vs structure file: {cards['table_vs_cif']}.",
@@ -163,6 +163,9 @@ def write_all() -> int:
              "Both releases are carefully made. Most checks pass, and that is the main result. The findings are "
              "small: documentation that disagrees with the files, a broken CSV row, and unstated tolerances. They are "
              "listed so the maintainers can fix them, not as criticism.", ""]
+    fpath = R / "FINDINGS.md"
+    if fpath.exists():
+        parts += [fpath.read_text(encoding="utf-8").strip(), "", "---", "", "# The full results", ""]
     out = {}
     if imo:
         sec, f = imobench_section(imo, verified)

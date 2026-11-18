@@ -43,3 +43,8 @@ Its observations shaped which checks exist. They are listed in `docs/SPEC.md` as
 **What counts as success.** Any result, including all checks passing. The report leads with what holds.
 
 **What is not done here:** near-duplicate and novelty analysis against ICSD (see Widdowson, Kurlina, Anosova and Kurlin, arXiv 2610.13885), DFT recomputation, any judgement of scientific merit.
+
+## Correction after the run (19 November 2026)
+
+- The label "Below the Materials Project 2021 hull" was an assumption. The documentation does not say which Materials Project snapshot the "…MP" column uses. The label is now "below the Materials Project hull ('…MP' column)". The rule itself (< −5e-5 eV/atom) is unchanged.
+- Additional symprec values tried for the point-group question are exploratory and are reported as such in the verification log.

@@ -136,7 +136,7 @@ Parse failures are reported as `unparseable` with the reason. The run uses 4 pro
 | `e_above_hull_all`, `e_above_hull_mp`, `e_above_hull_mp_oqmd` | eV/atom, PBE, from the table |
 | `on_hull_pbe` | All ≤ 5e-5 |
 | `within_1mev_pbe` | All ≤ 1e-3 |
-| `below_mp_2021_hull` | MP column < −5e-5 (stable relative to the Materials Project snapshot alone) |
+| `below_mp_hull` | "…MP" column < −5e-5 (stable relative to the Materials Project entries alone; which MP snapshot the column uses is not documented) |
 | `r2scan` | `not_computed` / `on_hull` / `above_hull(x)` |
 | `novelty_vs_icsd` | always `not_checkable(ICSD not openly available)` |
 | `near_duplicates` | always `not_checked_here(see Widdowson et al. 2026, arXiv 2610.13885)` |

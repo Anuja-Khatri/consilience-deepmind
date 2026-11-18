@@ -47,8 +47,8 @@ def count_on_hull(c: Ctx, q):
     near = {k: v for k, v in counts.items() if abs(v - 381_000) <= 1_000 or abs(v - 380_000) <= 1_000}
     detail = ("Entries on the PBE hull (All <= 5e-5 eV/atom) per release: "
               + "; ".join(f"{k}: {v:,}" for k, v in counts.items())
-              + ". None of the released files gives about 381,000 or 380,000 unless listed here: "
-              + (", ".join(near) if near else "none") + ". The figure may count a population or apply a filter "
+              + (". None of the four releases gives about 381,000 or 380,000. " if not near else f". Close to the headline: {', '.join(near)}. ")
+              + "The figure may count a population or apply a filter "
               "not described in the release, and the current files hold a different number after the "
               "documented 2024 updates.")
     return "not_comparable", detail, {"on_hull_by_release": counts}, "release_version_and_undocumented_definition"
@@ -84,9 +84,13 @@ def relative_column(c: Ctx, q):
     col = c.cur[T.REL]
     n = int(col.notna().sum())
     per = {k: int(df[T.REL].notna().sum()) if T.REL in df else None for k, df in c.v.items()}
+    filled_before = [k for k, v in per.items() if v and k != T.CURRENT]
     return (("mismatch" if n == 0 else "matches"),
             f"The column is present but holds a value in {n:,} of {len(col):,} rows of the current release. "
-            f"Non-empty rows per release: {per}.", {"non_empty_by_release": per}, None)
+            f"Non-empty rows per release: {per}."
+            + (f" It was filled in the {', '.join(filled_before)} release and is empty in the current one, so the "
+               "values appear to have been lost in the 9 Dec 2024 update." if n == 0 and filled_before else ""),
+            {"non_empty_by_release": per}, None)
 
 
 def decomposition_definition(c: Ctx, q):

@@ -1,0 +1,1826 @@
+# Derived from the GNoME dataset (Merchant et al., Nature 2023; google-deepmind/materials_discovery), used under CC BY-NC 4.0. Non-commercial use only.
+release,check,id,detail
+2023-11-29,G2-11,0003e22952,{'Composition': 'F2Na2O12Sr2Ta4'}
+2023-11-29,G2-11,000ce7959c,{'Composition': 'As6Bi4O24Rb6'}
+2023-11-29,G2-11,000e39bcdd,{'Composition': 'Br8Co3Rb2'}
+2023-11-29,G2-11,0013bec297,{'Composition': 'K3Pt7Si2'}
+2023-11-29,G2-11,0014fed311,{'Composition': 'Ac2Cr1Li1O6'}
+2023-11-29,G2-11,0015152bc8,{'Composition': 'Co2O5Rb6'}
+2023-11-29,G2-11,0017c49de0,{'Composition': 'Al3I2La4Pt1'}
+2023-11-29,G2-11,00183cbe80,{'Composition': 'Ni6Sc1W1'}
+2023-11-29,G2-11,0027d60140,{'Composition': 'Ba4Ga4Ge1O14Si1'}
+2023-11-29,G2-11,0028140f46,{'Composition': 'Br6Cs2O18Zr1'}
+2023-11-29,G2-11,00290ba2a3,{'Composition': 'Ac1H1Te1'}
+2023-11-29,G2-11,002fc698aa,{'Composition': 'B28Li2Tm2'}
+2023-11-29,G2-11,003511c8f9,{'Composition': 'Na1Nd1Pt4'}
+2023-11-29,G2-11,003d6ff47d,{'Composition': 'P4Pd7Sm1Tb2'}
+2023-11-29,G2-11,003fc9d522,{'Composition': 'Er2Pb16Tb18'}
+2023-11-29,G2-11,004268dee7,{'Composition': 'As14Mo2Tc4'}
+2023-11-29,G2-11,004598bcda,{'Composition': 'Br1N12Nd1P6Zn2'}
+2023-11-29,G2-11,00467ad940,{'Composition': 'Ba1K3P4Pt4'}
+2023-11-29,G2-11,00467bab3a,{'Composition': 'Pt1Ru5Sn14'}
+2023-11-29,G2-11,005bc755ba,{'Composition': 'Co4Er8Lu4Os1Tl1'}
+2023-11-29,G2-11,005db6d3b5,{'Composition': 'Ir3Sn2Tb3Zr1'}
+2023-11-29,G2-11,005e5f9aca,{'Composition': 'Ag6Na2O8'}
+2023-11-29,G2-11,005e77efe9,{'Composition': 'Dy4P1Se4'}
+2023-11-29,G2-11,0062dcd2e7,{'Composition': 'As4O14Pd1Sn1'}
+2023-11-29,G2-11,00674baaf0,{'Composition': 'B6Ca1N12Sr8'}
+2023-11-29,G2-11,0075e8be4a,{'Composition': 'Ba2O6Ru1Sc1'}
+2023-11-29,G2-11,007f380d65,{'Composition': 'Cu2Ga1Ho3In3'}
+2023-11-29,G2-11,00820f9d1a,{'Composition': 'Bi18Hf12Th4'}
+2023-11-29,G2-11,00861f1999,{'Composition': 'Bi4Cd1La2Li1'}
+2023-11-29,G2-11,00899f299c,{'Composition': 'Al3Ca1Pt1Sc2Si2'}
+2023-11-29,G2-11,0089f26d85,{'Composition': 'Cs3K1O8W2'}
+2023-11-29,G2-11,008c92a6d4,{'Composition': 'Dy1Pa7Si16Ti3W9'}
+2023-11-29,G2-11,0091e83777,{'Composition': 'As4Mg1Rb2Ti1Zn2'}
+2023-11-29,G2-11,009cfb012b,{'Composition': 'B3Na3O9Tb2'}
+2023-11-29,G2-11,00a2116918,{'Composition': 'Na8O24Te8'}
+2023-11-29,G2-11,00a934d976,{'Composition': 'Al1Mn8Ti3'}
+2023-11-29,G2-11,00aba782a8,{'Composition': 'Au3Be23Y2'}
+2023-11-29,G2-11,00addd178d,{'Composition': 'F24Pb1Sb4Sr1'}
+2023-11-29,G2-11,00b02f7276,{'Composition': 'Ni1Te5'}
+2023-11-29,G2-11,00b3e3e2f1,{'Composition': 'Ir1P12Pr1Ru3'}
+2023-11-29,G2-11,00b5aebdf1,{'Composition': 'Pa3Pb2Pd4Sm1'}
+2023-11-29,G2-11,00bc57397f,{'Composition': 'Bi1N2Th1U1'}
+2023-11-29,G2-11,00bcd32cd4,{'Composition': 'Cl6Tc1Tl2'}
+2023-11-29,G2-11,00bfeeae90,{'Composition': 'Br10Ir1Tb1Y5'}
+2023-11-29,G2-11,00c1390cb1,{'Composition': 'Ru12Sc5Si16Ti3'}
+2023-11-29,G2-11,00c850d823,{'Composition': 'Cs8F12Mn2O16S4Sc2'}
+2023-11-29,G2-11,00cb4605d7,{'Composition': 'Al1Eu1Pd1Si2'}
+2023-11-29,G2-11,00ce2e34d6,{'Composition': 'B16Ca1Y3'}
+2023-11-29,G2-11,00d15f77ba,{'Composition': 'Ge1Li4Pr3Si3'}
+2023-11-29,G2-11,00daad9975,{'Composition': 'Ce1Pt4Th2Yb1'}
+2023-11-29,G2-11,00e807e2f7,{'Composition': 'Al1Ge3Li2Yb3'}
+2023-11-29,G2-11,00e87c7f95,{'Composition': 'Ge1Nd2Si2Zn6'}
+2023-11-29,G2-11,00e979a486,{'Composition': 'Co2Fe2O12Tb4'}
+2023-11-29,G2-11,00eb90d11b,{'Composition': 'Al18Lu1Os2Rh4Tm3'}
+2023-11-29,G2-11,00ed58d9a8,{'Composition': 'Ag3Bi1O14Pt4'}
+2023-11-29,G2-11,00f1737493,{'Composition': 'Pd3Tb2Zn14'}
+2023-11-29,G2-11,00f7e74dbc,{'Composition': 'Cd4Ir4Tm4Y12'}
+2023-11-29,G2-11,00f7f7b2b1,{'Composition': 'Cd4Ho3In2'}
+2023-11-29,G2-11,00f93883d1,{'Composition': 'I16Pb1Rh2Sc12'}
+2023-11-29,G2-11,00feea2d52,{'Composition': 'Al1As1Hf4'}
+2023-11-29,G2-11,00ff017930,{'Composition': 'F6Hg1Mo1'}
+2023-11-29,G2-11,0100b76e37,{'Composition': 'Al4Dy3Er4Ho1'}
+2023-11-29,G2-11,0100ca7db0,{'Composition': 'Ac1Ca2Cd2Li1Sn3'}
+2023-11-29,G2-11,011066119a,{'Composition': 'Be1Sb2Ti6'}
+2023-11-29,G2-11,011a1fdc19,{'Composition': 'Pb1Pd1Pt4Si1'}
+2023-11-29,G2-11,011dacc0d5,{'Composition': 'Ga2Li4Rb8Sb8Y2'}
+2023-11-29,G2-11,011ec9ad36,{'Composition': 'Ge1La6Se7'}
+2023-11-29,G2-11,0120524678,{'Composition': 'Ca12Cr5In3O48Ti12'}
+2023-11-29,G2-11,012a20f791,{'Composition': 'Nd1Ni3Pt1Si1'}
+2023-11-29,G2-11,012ef5837d,{'Composition': 'Ga6Pd2Pr1Sr1'}
+2023-11-29,G2-11,01324a8b8f,{'Composition': 'Al8Au24Y8'}
+2023-11-29,G2-11,013309864d,{'Composition': 'As1Hf18Mn1Re6W2'}
+2023-11-29,G2-11,0133309d8a,{'Composition': 'B2Er1Ga2Ir6Sm1'}
+2023-11-29,G2-11,0135e74b33,{'Composition': 'Ag1Li3Pr3Sn4'}
+2023-11-29,G2-11,0136a42cdb,{'Composition': 'Co4Ho4Mn2Si10'}
+2023-11-29,G2-11,013e114ea0,{'Composition': 'Re1Si2V5'}
+2023-11-29,G2-11,013e901d63,{'Composition': 'Cs4O23Si8W2'}
+2023-11-29,G2-11,013fafc88d,{'Composition': 'As16Ga12Rb12'}
+2023-11-29,G2-11,0142366784,{'Composition': 'Dy1Er5Si10'}
+2023-11-29,G2-11,0142a0df68,{'Composition': 'Cd4Dy16Ir3Ru1'}
+2023-11-29,G2-11,014a31e85f,{'Composition': 'Cu4Er2Sn10Yb6'}
+2023-11-29,G2-11,014ce1ce5c,{'Composition': 'Ga2Hg1Mg3Tm3'}
+2023-11-29,G2-11,014fd7f669,{'Composition': 'Cl18Nb6Rb2Sn1'}
+2023-11-29,G2-11,015447cb82,{'Composition': 'Al1Ga2Ir3Th3'}
+2023-11-29,G2-11,0155e9a581,{'Composition': 'Ir10Si2Ti4'}
+2023-11-29,G2-11,01569b93d4,{'Composition': 'B2Ba1La1Pt8'}
+2023-11-29,G2-11,01572e18fe,{'Composition': 'O14Pt4Yb4'}
+2023-11-29,G2-11,0159f6b40f,{'Composition': 'Ce4Co1Si6Zn1'}
+2023-11-29,G2-11,015bdc7e69,{'Composition': 'Hf1Li8Na12P12Sn3'}
+2023-11-29,G2-11,015c34aea6,{'Composition': 'Al9Cr3Dy1'}
+2023-11-29,G2-11,0161ad7677,{'Composition': 'Lu1Mn1O6Sb1'}
+2023-11-29,G2-11,016237bf71,{'Composition': 'K6Li2Sn8'}
+2023-11-29,G2-11,0164b755bf,{'Composition': 'Os1P12Pr1Ru3'}
+2023-11-29,G2-11,01677683da,{'Composition': 'Cd3Nd3Pd1Sn2'}
+2023-11-29,G2-11,016942b52a,{'Composition': 'Os3Pt1Tm12'}
+2023-11-29,G2-11,016aae218f,{'Composition': 'Bi6Sb2Th10'}
+2023-11-29,G2-11,016ea8879c,{'Composition': 'Cu5Ga10In1La4'}
+2023-11-29,G2-11,0172749737,{'Composition': 'B20Be2Th4'}
+2023-11-29,G2-11,0178bc0a39,{'Composition': 'Al17Os8Si7Tb3Yb3'}
+2023-11-29,G2-11,01798a579a,{'Composition': 'Ca2Os1Ru7Si24Tb4'}
+2023-11-29,G2-11,01803e1935,{'Composition': 'Ge2Lu1Mn6Sn4'}
+2023-11-29,G2-11,018721d6d6,{'Composition': 'Cd4Er10Ir4Y6'}
+2023-11-29,G2-11,0188613295,{'Composition': 'Fe4Mn4Nd4O20'}
+2023-11-29,G2-11,018d370af4,{'Composition': 'Bi3Cd1Ni1O14Sb3'}
+2023-11-29,G2-11,018ff10a8c,{'Composition': 'Cs2Hf1O12Te3'}
+2023-11-29,G2-11,01934f6c71,{'Composition': 'Cr8N48Pr12Re12'}
+2023-11-29,G2-11,019739400f,{'Composition': 'Ag1Ce2Li1Si4'}
+2023-11-29,G2-11,0199e97e89,{'Composition': 'Pd1Pt3Sn2Y2'}
+2023-11-29,G2-11,019acdea9a,{'Composition': 'Dy10Pb1Se2Sn5'}
+2023-11-29,G2-11,019ff7d11a,{'Composition': 'Hf4Ru6Si6Zr2'}
+2023-11-29,G2-11,01a1e95ce7,{'Composition': 'Bi2Ho3Mn1Tm3'}
+2023-11-29,G2-11,01a410c0e2,{'Composition': 'Ba2Li2S6Y2'}
+2023-11-29,G2-11,01a4416640,{'Composition': 'Co1Ir2Sn2Ti2'}
+2023-11-29,G2-11,01abfe439e,{'Composition': 'B8C20Y20'}
+2023-11-29,G2-11,01ae4c4466,{'Composition': 'Ba12Cu6K2Te28'}
+2023-11-29,G2-11,01ae4ccd4d,{'Composition': 'Sn15Te1Y20'}
+2023-11-29,G2-11,01b2457324,{'Composition': 'Cu3P4Pd1Sr4'}
+2023-11-29,G2-11,01b49e4929,{'Composition': 'Dy6N1Tc16'}
+2023-11-29,G2-11,01b717e012,{'Composition': 'Co2Fe5Hf8Pd1Si14'}
+2023-11-29,G2-11,01b8d4256c,{'Composition': 'Co3Hf4Ir1Si4'}
+2023-11-29,G2-11,01c14c64c5,{'Composition': 'Co6Ti1W1'}
+2023-11-29,G2-11,01cf33dba7,{'Composition': 'Pd3Se4V1'}
+2023-11-29,G2-11,01d3ab38d8,{'Composition': 'Rh1Ru3Sm1Sn6'}
+2023-11-29,G2-11,01d49ab1a4,{'Composition': 'In3Ir4Li1Tb16'}
+2023-11-29,G2-11,01d8799cbd,{'Composition': 'B4Er2Ir2Ni2'}
+2023-11-29,G2-11,01dc183d83,{'Composition': 'Hf6Os1Ru5Si6'}
+2023-11-29,G2-11,01df0ed22e,{'Composition': 'B1Ho1Ir6Zr1'}
+2023-11-29,G2-11,01e59d8222,{'Composition': 'Ho8In8Pt4Yb2'}
+2023-11-29,G2-11,01e6af5369,{'Composition': 'Cd1N12P6Se1Zn3'}
+2023-11-29,G2-11,01ec8d18dd,{'Composition': 'C8La8Mo4'}
+2023-11-29,G2-11,01ecff5471,{'Composition': 'Er1Hg1Li1Pb1'}
+2023-11-29,G2-11,01ed6ada43,{'Composition': 'Li16N12Nb4'}
+2023-11-29,G2-11,01f22b5b1b,{'Composition': 'Cr4Ga4S12'}
+2023-11-29,G2-11,01f4675435,{'Composition': 'Al4Ho4Ir1Pt3'}
+2023-11-29,G2-11,01f4d6e0ea,{'Composition': 'Dy2Pt3Sn3Y1'}
+2023-11-29,G2-11,01f7fe7058,{'Composition': 'Co2Er7Ga6Lu8Tm1'}
+2023-11-29,G2-11,01fc169d1c,{'Composition': 'As10Ti2U6'}
+2023-11-29,G2-11,0201743126,{'Composition': 'La6Mn20N22'}
+2023-11-29,G2-11,02046d331f,{'Composition': 'H6Ni2Ta1Zr1'}
+2023-11-29,G2-11,020645155b,{'Composition': 'Hg4Pr6Sn6'}
+2023-11-29,G2-11,0206fedab7,{'Composition': 'Be8Mo2Ru2'}
+2023-11-29,G2-11,02089a8c4c,{'Composition': 'Na2P6Pd20Tl1'}
+2023-11-29,G2-11,0210996b93,{'Composition': 'Ac2Ag1Cs2In1Te6'}
+2023-11-29,G2-11,02195676c4,{'Composition': 'Ba2Br17C1Zr6'}
+2023-11-29,G2-11,021c5b4688,{'Composition': 'Al24Dy5Pt2Ru6Tb1'}
+2023-11-29,G2-11,021fb14b49,{'Composition': 'Fe3K1Mn1Sb12'}
+2023-11-29,G2-11,0222b29d50,{'Composition': 'Br2Co2Sm2'}
+2023-11-29,G2-11,0223997ec7,{'Composition': 'Ac2Mn2O3Se2'}
+2023-11-29,G2-11,0223c4e637,{'Composition': 'Co1Fe1La2Si2'}
+2023-11-29,G2-11,02313d5e84,{'Composition': 'Cl44Rh4S12'}
+2023-11-29,G2-11,0235a0279b,{'Composition': 'O12Pt1Rb2W3'}
+2023-11-29,G2-11,0239046b3d,{'Composition': 'O14Pd4Pr4'}
+2023-11-29,G2-11,023ac3671b,{'Composition': 'Cd1F6Rb2Zn1'}
+2023-11-29,G2-11,0247518da4,{'Composition': 'Nd1Ni3Pt1Si1'}
+2023-11-29,G2-11,024b7b723c,{'Composition': 'N11Nd12'}
+2023-11-29,G2-11,024d5d5c5d,{'Composition': 'Na4Nd1Rb8Sb8Tb3'}
+2023-11-29,G2-11,0251813990,{'Composition': 'Br9Cs5S4U2'}
+2023-11-29,G2-11,02584ad18d,{'Composition': 'Ir2Rh2Sc4Si4'}
+2023-11-29,G2-11,025b530c73,{'Composition': 'B16Co1Cr2Ni1Tm4'}
+2023-11-29,G2-11,025b7f607e,{'Composition': 'Al4Pd1Rh3Y4'}
+2023-11-29,G2-11,025e08e3f8,{'Composition': 'P4Ru6Ti2'}
+2023-11-29,G2-11,02610c5b72,{'Composition': 'Re8Si16Ti1W3Yb8'}
+2023-11-29,G2-11,0261d4a6f4,{'Composition': 'As2Cr1Ni1Sr1'}
+2023-11-29,G2-11,0262053a79,{'Composition': 'Al3Mn2Rh1S8'}
+2023-11-29,G2-11,0262a61c9a,{'Composition': 'As1Mn3Sc3Si2'}
+2023-11-29,G2-11,02690a642d,{'Composition': 'Cd14Pd3Sr2'}
+2023-11-29,G2-11,026f3aab07,{'Composition': 'Bi1Co2Ho12Ni2Pd1'}
+2023-11-29,G2-11,0273289909,{'Composition': 'B12Ge1S1'}
+2023-11-29,G2-11,0273950931,{'Composition': 'Bi1O2Tm2'}
+2023-11-29,G2-11,0278a48641,{'Composition': 'Ga6Rh10'}
+2023-11-29,G2-11,027af933e4,{'Composition': 'Tb1Tm15'}
+2023-11-29,G2-11,028105ea53,{'Composition': 'Bi12Er1Lu17Y2'}
+2023-11-29,G2-11,028e96e14e,{'Composition': 'Cd4Ho4Ir4Y12'}
+2023-11-29,G2-11,0299c80605,{'Composition': 'Ho3In3Rh1Zn2'}
+2023-11-29,G2-11,029fd9d6af,{'Composition': 'Pd9Pr1Y2'}
+2023-11-29,G2-11,02a03ab50b,{'Composition': 'K16Sb8Th2'}
+2023-11-29,G2-11,02a14b565c,{'Composition': 'Cu1P6Pd20Tl1Y1'}
+2023-11-29,G2-11,02ab3ffa62,{'Composition': 'Ir1Re6Rh1'}
+2023-11-29,G2-11,02aec7dca7,{'Composition': 'Cu8I56W24'}
+2023-11-29,G2-11,02b3937b7b,{'Composition': 'Ac1Fe2La1Si2'}
+2023-11-29,G2-11,02b84ce1fb,{'Composition': 'Br2Tb10Tl6'}
+2023-11-29,G2-11,02c2850325,{'Composition': 'Na1O33Ta13'}
+2023-11-29,G2-11,02cb5154cf,{'Composition': 'Ir2La3Li2Mg1Pd1'}
+2023-11-29,G2-11,02ce312816,{'Composition': 'Hf6Pb2Si1'}
+2023-11-29,G2-11,02d1209f48,{'Composition': 'O13Pb4Sb3Y1'}
+2023-11-29,G2-11,02d4884b9a,{'Composition': 'Li6N6U2Yb1'}
+2023-11-29,G2-11,02d743b30e,{'Composition': 'Co1Pr3Pt2Sn3'}
+2023-11-29,G2-11,02d75abcc9,{'Composition': 'Ir5Ni5Y2'}
+2023-11-29,G2-11,02e3961bab,{'Composition': 'K16S8Se8Zr4'}
+2023-11-29,G2-11,02e7def45b,{'Composition': 'Be1Bi5Pb1Si1Zr10'}
+2023-11-29,G2-11,02f0ccf14b,{'Composition': 'P1Si5Tm10'}
+2023-11-29,G2-11,02f47040a5,{'Composition': 'Tc24Zr5'}
+2023-11-29,G2-11,02f7e86391,{'Composition': 'Cd22Pd3'}
+2023-11-29,G2-11,02fafb1f23,{'Composition': 'Al7Be1Hf4'}
+2023-11-29,G2-11,02fbf87a66,{'Composition': 'Ir3Sn3Tb1Th2'}
+2023-11-29,G2-11,02fc0959ff,{'Composition': 'Cl1Cu6O8V1'}
+2023-11-29,G2-11,02fdb4a4dc,{'Composition': 'As4Ba4Ni2Pd2'}
+2023-11-29,G2-11,0303cbf94f,{'Composition': 'Al1Pt4Sc3Tm4'}
+2023-11-29,G2-11,0308e43887,{'Composition': 'C6Cr20Ge1Os2'}
+2023-11-29,G2-11,030a6e5f59,{'Composition': 'Al4Ce2Ir4Y2'}
+2023-11-29,G2-5,0001759321,"{'Formation Energy Per Atom': -0.8718, '_fe': -0.8833900178365082}"
+2023-11-29,G2-5,0001803dde,"{'Formation Energy Per Atom': -0.3881, '_fe': -0.3908162520370371}"
+2023-11-29,G2-5,00019facb3,"{'Formation Energy Per Atom': -0.2804, '_fe': -0.2758588791324862}"
+2023-11-29,G2-5,00038f755f,"{'Formation Energy Per Atom': -1.6765, '_fe': -1.7062272070089288}"
+2023-11-29,G2-5,00039db7d5,"{'Formation Energy Per Atom': -1.2578, '_fe': -1.290872324899179}"
+2023-11-29,G2-5,0003a4d11f,"{'Formation Energy Per Atom': -0.9611, '_fe': -0.9669457453703703}"
+2023-11-29,G2-5,0003bad533,"{'Formation Energy Per Atom': -1.5578, '_fe': -1.626435923636364}"
+2023-11-29,G2-5,000781d28d,"{'Formation Energy Per Atom': -0.5051, '_fe': -0.5268732361262115}"
+2023-11-29,G2-5,0008072015,"{'Formation Energy Per Atom': -3.0432, '_fe': -3.0580804081875415}"
+2023-11-29,G2-5,0009e629af,"{'Formation Energy Per Atom': -0.5332, '_fe': -0.5448746296296297}"
+2023-11-29,G2-5,000a3959e9,"{'Formation Energy Per Atom': -0.6008, '_fe': -0.6063060061111109}"
+2023-11-29,G2-5,000b556e59,"{'Formation Energy Per Atom': -3.0885, '_fe': -3.089860822078705}"
+2023-11-29,G2-5,000ce7959c,"{'Formation Energy Per Atom': -1.9129, '_fe': -1.918654988625}"
+2023-11-29,G2-5,000d9a608b,"{'Formation Energy Per Atom': -0.381, '_fe': -0.41898465305555543}"
+2023-11-29,G2-5,000e1bdf7d,"{'Formation Energy Per Atom': -2.8724, '_fe': -2.875158060277778}"
+2023-11-29,G2-5,000e39bcdd,"{'Formation Energy Per Atom': -1.1365, '_fe': -1.1880886023076924}"
+2023-11-29,G2-5,000fa6264b,"{'Formation Energy Per Atom': -0.7399, '_fe': -0.7473616007520404}"
+2023-11-29,G2-5,00109a09f1,"{'Formation Energy Per Atom': -0.2883, '_fe': -0.29102193416666705}"
+2023-11-29,G2-5,00117ea0a2,"{'Formation Energy Per Atom': -0.6421, '_fe': -0.6451642542187495}"
+2023-11-29,G2-5,0011924db9,"{'Formation Energy Per Atom': -0.6747, '_fe': -0.6870673665104166}"
+2023-11-29,G2-5,00147eeb34,"{'Formation Energy Per Atom': -0.5085, '_fe': -0.5177852943749999}"
+2023-11-29,G2-5,00164528ca,"{'Formation Energy Per Atom': -0.4962, '_fe': -0.5072211094444441}"
+2023-11-29,G2-5,0016aaf6a7,"{'Formation Energy Per Atom': -0.7164, '_fe': -0.7194678767708327}"
+2023-11-29,G2-5,001756dfcf,"{'Formation Energy Per Atom': -0.3276, '_fe': -0.32656832007575853}"
+2023-11-29,G2-5,0017c49de0,"{'Formation Energy Per Atom': -1.0438, '_fe': -1.053917807}"
+2023-11-29,G2-5,0018ffbea8,"{'Formation Energy Per Atom': -1.4593, '_fe': -1.4915758022435897}"
+2023-11-29,G2-5,001afe6bfb,"{'Formation Energy Per Atom': -0.4901, '_fe': -0.5343901173036024}"
+2023-11-29,G2-5,001c5d4117,"{'Formation Energy Per Atom': -0.8519, '_fe': -0.8565052844318182}"
+2023-11-29,G2-5,001de430cb,"{'Formation Energy Per Atom': -1.508, '_fe': -1.5202324312881275}"
+2023-11-29,G2-5,001e1d6fd5,"{'Formation Energy Per Atom': -0.5831, '_fe': -0.5928833376179067}"
+2023-11-29,G2-5,001e2365be,"{'Formation Energy Per Atom': -1.5093, '_fe': -1.5397031032500004}"
+2023-11-29,G2-5,001e7a0d7b,"{'Formation Energy Per Atom': -1.4362, '_fe': -1.451116875315657}"
+2023-11-29,G2-5,00202c7a97,"{'Formation Energy Per Atom': -0.5049, '_fe': -0.5864439556944442}"
+2023-11-29,G2-5,002039be5c,"{'Formation Energy Per Atom': -1.2424, '_fe': -1.2372824673052971}"
+2023-11-29,G2-5,0020430af5,"{'Formation Energy Per Atom': -0.5266, '_fe': -0.5327730071875001}"
+2023-11-29,G2-5,0020d48a1f,"{'Formation Energy Per Atom': -1.1275, '_fe': -1.1390661702439138}"
+2023-11-29,G2-5,0021f87515,"{'Formation Energy Per Atom': -0.6484, '_fe': -0.6593110929705127}"
+2023-11-29,G2-5,00236161c1,"{'Formation Energy Per Atom': -0.1692, '_fe': -0.18549560216410357}"
+2023-11-29,G2-5,002426b328,"{'Formation Energy Per Atom': -0.4134, '_fe': -0.43817166791666695}"
+2023-11-29,G2-5,00253a29f8,"{'Formation Energy Per Atom': -0.6355, '_fe': -0.645887614886189}"
+2023-11-29,G2-5,002564ca4a,"{'Formation Energy Per Atom': -0.2538, '_fe': -0.26124707075204157}"
+2023-11-29,G2-5,002706a7cc,"{'Formation Energy Per Atom': -1.3777, '_fe': -1.4236209218612856}"
+2023-11-29,G2-5,0027d60140,"{'Formation Energy Per Atom': -2.8093, '_fe': -2.8143889551261894}"
+2023-11-29,G2-5,0028140f46,"{'Formation Energy Per Atom': -0.9533, '_fe': -0.9727825127171136}"
+2023-11-29,G2-5,0028ad7b26,"{'Formation Energy Per Atom': -4.0505, '_fe': -4.048193344450502}"
+2023-11-29,G2-5,00292b1805,"{'Formation Energy Per Atom': -1.8599, '_fe': -1.9078431905476192}"
+2023-11-29,G2-5,002a24902e,"{'Formation Energy Per Atom': -1.0365, '_fe': -1.0529985725000002}"
+2023-11-29,G2-5,002aab3768,"{'Formation Energy Per Atom': -0.5714, '_fe': -0.5807277341666666}"
+2023-11-29,G2-5,002bfab9a2,"{'Formation Energy Per Atom': -1.3426, '_fe': -1.3703852664516132}"
+2023-11-29,G2-5,002f55073f,"{'Formation Energy Per Atom': -1.0131, '_fe': -1.0169573494444448}"
+2023-11-29,G2-5,002f783acd,"{'Formation Energy Per Atom': -1.5982, '_fe': -1.6521115966379312}"
+2023-11-29,G2-5,002fd97a2b,"{'Formation Energy Per Atom': -0.5661, '_fe': -0.569541123017619}"
+2023-11-29,G2-5,00307f6728,"{'Formation Energy Per Atom': -0.3346, '_fe': -0.32780084138462534}"
+2023-11-29,G2-5,0031212234,"{'Formation Energy Per Atom': -0.6072, '_fe': -0.6195631700000002}"
+2023-11-29,G2-5,0031919063,"{'Formation Energy Per Atom': -0.5294, '_fe': -0.5641767554539661}"
+2023-11-29,G2-5,0032baf733,"{'Formation Energy Per Atom': -0.6096, '_fe': -0.6075279068303151}"
+2023-11-29,G2-5,0032c7486e,"{'Formation Energy Per Atom': -0.3887, '_fe': -0.3914289500000005}"
+2023-11-29,G2-5,0033416f3c,"{'Formation Energy Per Atom': -1.6319, '_fe': -1.639420930871212}"
+2023-11-29,G2-5,00335d0434,"{'Formation Energy Per Atom': -0.6484, '_fe': -0.6940130500000002}"
+2023-11-29,G2-5,003444d918,"{'Formation Energy Per Atom': -0.4498, '_fe': -0.4538625211833865}"
+2023-11-29,G2-5,00358e61a5,"{'Formation Energy Per Atom': -1.4088, '_fe': -1.4377014648333333}"
+2023-11-29,G2-5,0035c9379c,"{'Formation Energy Per Atom': -2.1003, '_fe': -2.1289810840670333}"
+2023-11-29,G2-5,0036ce48a2,"{'Formation Energy Per Atom': -2.1278, '_fe': -2.1420905028409094}"
+2023-11-29,G2-5,0037f9a1d2,"{'Formation Energy Per Atom': -0.385, '_fe': -0.3972201173001609}"
+2023-11-29,G2-5,0038388f9d,"{'Formation Energy Per Atom': -0.7504, '_fe': -0.7628344087499999}"
+2023-11-29,G2-5,0039e9125f,"{'Formation Energy Per Atom': -1.2553, '_fe': -1.2786959643333338}"
+2023-11-29,G2-5,003a5ee931,"{'Formation Energy Per Atom': -1.844, '_fe': -1.8949056731999174}"
+2023-11-29,G2-5,003d93e0e0,"{'Formation Energy Per Atom': -1.7235, '_fe': -1.7498328279446413}"
+2023-11-29,G2-5,003da577c3,"{'Formation Energy Per Atom': -1.0556, '_fe': -1.0724989708333332}"
+2023-11-29,G2-5,003ebb1930,"{'Formation Energy Per Atom': -0.6833, '_fe': -0.6861626959869054}"
+2023-11-29,G2-5,003f8ebd3e,"{'Formation Energy Per Atom': -1.5203, '_fe': -1.5345436407499988}"
+2023-11-29,G2-5,00406b41d7,"{'Formation Energy Per Atom': -0.5085, '_fe': -0.5411247257633912}"
+2023-11-29,G2-5,0041921ec8,"{'Formation Energy Per Atom': -0.7409, '_fe': -0.7524744495031747}"
+2023-11-29,G2-5,0041f5f4de,"{'Formation Energy Per Atom': -0.4149, '_fe': -0.4133417934246959}"
+2023-11-29,G2-5,0042111fbb,"{'Formation Energy Per Atom': -0.7949, '_fe': -0.8317004818181818}"
+2023-11-29,G2-5,0045503622,"{'Formation Energy Per Atom': -2.6944, '_fe': -2.7047615046590905}"
+2023-11-29,G2-5,004598bcda,"{'Formation Energy Per Atom': -0.8072, '_fe': -0.8110537671590908}"
+2023-11-29,G2-5,0045bb1a40,"{'Formation Energy Per Atom': -1.7464, '_fe': -1.7539403519318184}"
+2023-11-29,G2-5,0047530a66,"{'Formation Energy Per Atom': -0.8576, '_fe': -0.8606226030750408}"
+2023-11-29,G2-5,0047a99834,"{'Formation Energy Per Atom': -0.9633, '_fe': -0.9720455363380948}"
+2023-11-29,G2-5,004826e03c,"{'Formation Energy Per Atom': -0.7513, '_fe': -0.7611263155067952}"
+2023-11-29,G2-5,0049ae2bca,"{'Formation Energy Per Atom': -0.6432, '_fe': -0.6998151001982116}"
+2023-11-29,G2-5,004a459f42,"{'Formation Energy Per Atom': -0.6803, '_fe': -0.7323507110976154}"
+2023-11-29,G2-5,004b99d5e3,"{'Formation Energy Per Atom': -0.5095, '_fe': -0.5135767444472753}"
+2023-11-29,G2-5,004ba477c3,"{'Formation Energy Per Atom': -0.0906, '_fe': -0.11344507877855155}"
+2023-11-29,G2-5,004bc9a066,"{'Formation Energy Per Atom': -0.65, '_fe': -0.6623974578125003}"
+2023-11-29,G2-5,004c4cce35,"{'Formation Energy Per Atom': -1.4037, '_fe': -1.4375082583055558}"
+2023-11-29,G2-5,004cbb39ca,"{'Formation Energy Per Atom': -0.4788, '_fe': -0.4849491058333335}"
+2023-11-29,G2-5,004cfb9a61,"{'Formation Energy Per Atom': -0.5524, '_fe': -0.5585668795312504}"
+2023-11-29,G2-5,004e34544c,"{'Formation Energy Per Atom': -0.7848, '_fe': -0.7957759975}"
+2023-11-29,G2-5,00519dd150,"{'Formation Energy Per Atom': -0.4568, '_fe': -0.4608446425722755}"
+2023-11-29,G2-5,00522e9763,"{'Formation Energy Per Atom': -0.5828, '_fe': -0.5814059684741544}"
+2023-11-29,G2-5,0052c73297,"{'Formation Energy Per Atom': -0.7099, '_fe': -0.7436271191666669}"
+2023-11-29,G2-5,0053c3f6a1,"{'Formation Energy Per Atom': -0.6187, '_fe': -0.6310980368749997}"
+2023-11-29,G2-5,005657bd88,"{'Formation Energy Per Atom': -0.5037, '_fe': -0.5118101971631985}"
+2023-11-29,G2-5,0056cb5a68,"{'Formation Energy Per Atom': -3.2532, '_fe': -3.260054277967529}"
+2023-11-29,G2-5,0056e892f1,"{'Formation Energy Per Atom': -0.971, '_fe': -0.9872721736224358}"
+2023-11-29,G2-5,00587ef515,"{'Formation Energy Per Atom': -1.6743, '_fe': -1.730285454189815}"
+2023-11-29,G2-5,00589f6456,"{'Formation Energy Per Atom': -0.6973, '_fe': -0.7096796884374994}"
+2023-11-29,G2-5,005a89e99a,"{'Formation Energy Per Atom': -0.6729, '_fe': -0.6838267124149581}"
+2023-11-29,G2-5,005a97218c,"{'Formation Energy Per Atom': -0.3463, '_fe': -0.3587772422215548}"
+2023-11-29,G2-5,005c11c5a7,"{'Formation Energy Per Atom': -1.6802, '_fe': -1.7361331075000004}"
+2023-11-29,G2-5,005e260c17,"{'Formation Energy Per Atom': -0.9916, '_fe': -1.0009592504166664}"
+2023-11-29,G2-5,005f0f3b3b,"{'Formation Energy Per Atom': -0.51, '_fe': -0.5140348871556094}"
+2023-11-29,G2-5,0060891fe0,"{'Formation Energy Per Atom': -1.4185, '_fe': -1.4662756134663384}"
+2023-11-29,G2-5,006126b84f,"{'Formation Energy Per Atom': -0.8365, '_fe': -0.8732381934218468}"
+2023-11-29,G2-5,0064955e4c,"{'Formation Energy Per Atom': -0.3674, '_fe': -0.37439493749999997}"
+2023-11-29,G2-5,006563e26a,"{'Formation Energy Per Atom': -0.3715, '_fe': -0.3911221003469237}"
+2023-11-29,G2-5,00657f1af4,"{'Formation Energy Per Atom': -0.4007, '_fe': -0.4088236143112181}"
+2023-11-29,G2-5,0066345a3c,"{'Formation Energy Per Atom': -0.7474, '_fe': -0.7498834339285716}"
+2023-11-29,G2-5,0066638234,"{'Formation Energy Per Atom': -2.5043, '_fe': -2.5098022843055556}"
+2023-11-29,G2-5,0067517c87,"{'Formation Energy Per Atom': -0.5937, '_fe': -0.5922652361348467}"
+2023-11-29,G2-5,006896bed2,"{'Formation Energy Per Atom': -0.5091, '_fe': -0.5217423240624998}"
+2023-11-29,G2-5,00698a05a0,"{'Formation Energy Per Atom': -0.911, '_fe': -0.9277465576666664}"
+2023-11-29,G2-5,0069f0e4b9,"{'Formation Energy Per Atom': -0.8223, '_fe': -0.8200075736171691}"
+2023-11-29,G2-5,006b021646,"{'Formation Energy Per Atom': -0.648, '_fe': -0.6569514949999997}"
+2023-11-29,G2-5,006b77c7e0,"{'Formation Energy Per Atom': -0.8638, '_fe': -0.8627808101540803}"
+2023-11-29,G2-5,006d9baf88,"{'Formation Energy Per Atom': -0.7639, '_fe': -0.7914759574074076}"
+2023-11-29,G2-5,007010de0c,"{'Formation Energy Per Atom': -3.7385, '_fe': -3.7425457305681817}"
+2023-11-29,G2-5,0070e81d28,"{'Formation Energy Per Atom': -2.0228, '_fe': -2.0731136690996905}"
+2023-11-29,G2-5,0070e9da33,"{'Formation Energy Per Atom': -0.3263, '_fe': -0.334495844380663}"
+2023-11-29,G2-5,00713002e5,"{'Formation Energy Per Atom': -0.6539, '_fe': -0.6608603479572344}"
+2023-11-29,G2-5,00717f8b0b,"{'Formation Energy Per Atom': -1.4972, '_fe': -1.5511608340804597}"
+2023-11-29,G2-5,007318d323,"{'Formation Energy Per Atom': -0.6533, '_fe': -0.6560545377777779}"
+2023-11-29,G2-5,00731c6376,"{'Formation Energy Per Atom': -0.6467, '_fe': -0.6568248067500001}"
+2023-11-29,G2-5,00731e180b,"{'Formation Energy Per Atom': -0.3558, '_fe': -0.39491868134404484}"
+2023-11-29,G2-5,0076c21c0a,"{'Formation Energy Per Atom': -1.4703, '_fe': -1.5000828823529413}"
+2023-11-29,G2-5,007794bb7d,"{'Formation Energy Per Atom': -0.3063, '_fe': -0.3090377534259261}"
+2023-11-29,G2-5,0077cc7aad,"{'Formation Energy Per Atom': -1.3299, '_fe': -1.357674607440462}"
+2023-11-29,G2-5,007872dba2,"{'Formation Energy Per Atom': -3.5257, '_fe': -3.5326723478124995}"
+2023-11-29,G2-5,0078957e9e,"{'Formation Energy Per Atom': -2.6399, '_fe': -2.6373839214065984}"
+2023-11-29,G2-5,00792d5adb,"{'Formation Energy Per Atom': -1.3986, '_fe': -1.4525215473214281}"
+2023-11-29,G2-5,007c36abe5,"{'Formation Energy Per Atom': -0.5737, '_fe': -0.6200322374571401}"
+2023-11-29,G2-5,007cd895b6,"{'Formation Energy Per Atom': -0.9397, '_fe': -0.956245731296296}"
+2023-11-29,G2-5,007d3ae0a2,"{'Formation Energy Per Atom': -2.0496, '_fe': -2.097465677928571}"
+2023-11-29,G2-5,007d411831,"{'Formation Energy Per Atom': -1.9773, '_fe': -2.027621834}"
+2023-11-29,G2-5,007d4f967e,"{'Formation Energy Per Atom': -0.8013, '_fe': -0.8123037549999997}"
+2023-11-29,G2-5,007e3c3dfb,"{'Formation Energy Per Atom': -0.2716, '_fe': -0.2742995799999998}"
+2023-11-29,G2-5,007f197e22,"{'Formation Energy Per Atom': -0.8567, '_fe': -0.8842348338888889}"
+2023-11-29,G2-5,007f95d184,"{'Formation Energy Per Atom': -1.7139, '_fe': -1.73893259558524}"
+2023-11-29,G2-5,00820f9d1a,"{'Formation Energy Per Atom': -0.3169, '_fe': -0.3430968911764706}"
+2023-11-29,G2-5,0082b23392,"{'Formation Energy Per Atom': -0.6331, '_fe': -0.6320805136682132}"
+2023-11-29,G2-5,0085e486a7,"{'Formation Energy Per Atom': -0.2041, '_fe': -0.21635331084182852}"
+2023-11-29,G2-5,00861f1999,"{'Formation Energy Per Atom': -0.676, '_fe': -0.7003629828339135}"
+2023-11-29,G2-5,008642e0ec,"{'Formation Energy Per Atom': -0.8868, '_fe': -0.8746239965327149}"
+2023-11-29,G2-5,0086607237,"{'Formation Energy Per Atom': -0.4488, '_fe': -0.45155430858985013}"
+2023-11-29,G2-5,0086621c01,"{'Formation Energy Per Atom': -0.5633, '_fe': -0.5726161598477404}"
+2023-11-29,G2-5,00869387d4,"{'Formation Energy Per Atom': -0.2241, '_fe': -0.2281592088222754}"
+2023-11-29,G2-5,0087fac4b5,"{'Formation Energy Per Atom': -0.7195, '_fe': -0.7521367816893176}"
+2023-11-29,G2-5,0088091786,"{'Formation Energy Per Atom': -0.5231, '_fe': -0.5323997818749993}"
+2023-11-29,G2-5,0088260477,"{'Formation Energy Per Atom': -1.1963, '_fe': -1.2005527220555556}"
+2023-11-29,G2-5,0089865a9f,"{'Formation Energy Per Atom': -0.6344, '_fe': -0.6466318714668278}"
+2023-11-29,G2-5,008d008b42,"{'Formation Energy Per Atom': -0.9906, '_fe': -0.9967027551291319}"
+2023-11-29,G2-5,008dc64854,"{'Formation Energy Per Atom': -0.3357, '_fe': -0.3384472348148143}"
+2023-11-29,G2-5,008de7a5c6,"{'Formation Energy Per Atom': -3.9721, '_fe': -3.973429494210526}"
+2023-11-29,G2-5,008e735cf5,"{'Formation Energy Per Atom': -1.5952, '_fe': -1.622794758887662}"
+2023-11-29,G2-5,008f83d0c4,"{'Formation Energy Per Atom': -0.7237, '_fe': -0.7330115733333334}"
+2023-11-29,G2-5,008fadbf9f,"{'Formation Energy Per Atom': -2.0373, '_fe': -2.0621117699628257}"
+2023-11-29,G2-5,0091e83777,"{'Formation Energy Per Atom': -0.6161, '_fe': -0.625918112006795}"
+2023-11-29,G2-5,0093e37bfc,"{'Formation Energy Per Atom': -1.4629, '_fe': -1.4927028893201406}"
+2023-11-29,G2-5,00949e4810,"{'Formation Energy Per Atom': -0.7911, '_fe': -0.7938239605334587}"
+2023-11-29,G2-5,00956002fa,"{'Formation Energy Per Atom': -0.7142, '_fe': -0.722420854791667}"
+2023-11-29,G2-5,0095fc916b,"{'Formation Energy Per Atom': -1.1408, '_fe': -1.1487975746428571}"
+2023-11-29,G2-5,0096462205,"{'Formation Energy Per Atom': -0.9225, '_fe': -0.9365459909999989}"
+2023-11-29,G2-5,00984d210d,"{'Formation Energy Per Atom': -0.3532, '_fe': -0.35696917999999955}"
+2023-11-29,G2-5,0098b49f1b,"{'Formation Energy Per Atom': -2.9445, '_fe': -2.952065741022727}"
+2023-11-29,G2-5,009915bb02,"{'Formation Energy Per Atom': -0.705, '_fe': -0.7120015365524728}"
+2023-11-29,G2-5,0099ae54ba,"{'Formation Energy Per Atom': -0.5675, '_fe': -0.5810918252409196}"
+2023-11-29,G2-5,009a729d0a,"{'Formation Energy Per Atom': -2.0625, '_fe': -2.1128535092500003}"
+2023-11-29,G2-5,009b8d8d07,"{'Formation Energy Per Atom': -0.6124, '_fe': -0.6365304175000006}"
+2023-11-29,G2-5,009c0701b6,"{'Formation Energy Per Atom': -0.7733, '_fe': -0.7798060975330348}"
+2023-11-29,G2-5,009e7d5015,"{'Formation Energy Per Atom': -3.2695, '_fe': -3.268269679172119}"
+2023-11-29,G2-5,009ee75073,"{'Formation Energy Per Atom': -0.5284, '_fe': -0.5457967966158712}"
+2023-11-29,G2-5,00a0201a7f,"{'Formation Energy Per Atom': -0.9219, '_fe': -0.9544964672448728}"
+2023-11-29,G2-5,00a085760e,"{'Formation Energy Per Atom': -1.8961, '_fe': -1.8991881569318172}"
+2023-11-29,G2-5,00a0fcb619,"{'Formation Energy Per Atom': -0.5139, '_fe': -0.5249444366666675}"
+2023-11-29,G2-5,00a1079a7c,"{'Formation Energy Per Atom': -1.8218, '_fe': -1.8675851165909094}"
+2023-11-29,G2-5,00a2103665,"{'Formation Energy Per Atom': -0.9096, '_fe': -0.9252387949644341}"
+2023-11-29,G2-5,00a224a166,"{'Formation Energy Per Atom': -0.6848, '_fe': -0.70338694375}"
+2023-11-29,G2-5,00a2523cd7,"{'Formation Energy Per Atom': -0.5135, '_fe': -0.5184542340000007}"
+2023-11-29,G2-5,00a255db2d,"{'Formation Energy Per Atom': -0.7817, '_fe': -0.7898935893112183}"
+2023-11-29,G2-5,00a2ff464e,"{'Formation Energy Per Atom': -1.2739, '_fe': -1.2991731939166669}"
+2023-11-29,G2-5,00a469b59b,"{'Formation Energy Per Atom': -0.5024, '_fe': -0.5371238218428545}"
+2023-11-29,G2-5,00a5edb1b0,"{'Formation Energy Per Atom': -0.8316, '_fe': -0.8417279339464926}"
+2023-11-29,G2-5,00a873535a,"{'Formation Energy Per Atom': -1.8779, '_fe': -1.9239197423136816}"
+2023-11-29,G2-5,00a9bdb8cc,"{'Formation Energy Per Atom': -0.818, '_fe': -0.8169587961682131}"
+2023-11-29,G2-5,00aba85fa3,"{'Formation Energy Per Atom': -0.6616, '_fe': -0.659928996464252}"
+2023-11-29,G2-5,00ac3c77a3,"{'Formation Energy Per Atom': -0.6712, '_fe': -0.677724175579911}"
+2023-11-29,G2-5,00ac817045,"{'Formation Energy Per Atom': -0.5345, '_fe': -0.5454630982407404}"
+2023-11-29,G2-5,00acb3d287,"{'Formation Energy Per Atom': -1.888, '_fe': -1.9335166087777775}"
+2023-11-29,G2-5,00ad60fbde,"{'Formation Energy Per Atom': -0.6366, '_fe': -0.655217825052083}"
+2023-11-29,G2-5,00add81cb0,"{'Formation Energy Per Atom': -1.3771, '_fe': -1.405268883641975}"
+2023-11-29,G2-5,00ae5ddbeb,"{'Formation Energy Per Atom': -4.3378, '_fe': -4.340310099404761}"
+2023-11-29,G2-5,00af3e241d,"{'Formation Energy Per Atom': -0.3743, '_fe': -0.41345863519384807}"
+2023-11-29,G2-5,00af3ec296,"{'Formation Energy Per Atom': -0.511, '_fe': -0.5392778542857144}"
+2023-11-29,G2-5,00b01ac08e,"{'Formation Energy Per Atom': -2.3988, '_fe': -2.414299554375}"
+2023-11-29,G2-5,00b042ade9,"{'Formation Energy Per Atom': -0.7844, '_fe': -0.8156220072419025}"
+2023-11-29,G2-5,00b268d3d3,"{'Formation Energy Per Atom': -0.9051, '_fe': -0.908262402339249}"
+2023-11-29,G2-5,00b3f3d6a4,"{'Formation Energy Per Atom': -1.3109, '_fe': -1.3362563975000001}"
+2023-11-29,G2-5,00b94f2819,"{'Formation Energy Per Atom': -1.1314, '_fe': -1.1633920355701757}"
+2023-11-29,G2-6,0e2d8f26d6,"{'Space Group Number': -1, 'Crystal System': nan}"
+2023-11-29,G2-6,cdc06a1a2a,"{'Space Group Number': -1, 'Crystal System': nan}"
+2023-11-29,G2-8,0076475fa0,"{'Space Group': 'Cmm2', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,010cc33d78,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,03ca1bc072,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,0616d4d68f,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,06ed20ea3a,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,083fef92df,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,08c112c308,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,09cab78f77,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,0a04f22b7e,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,0c50cf88b4,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,0c77572158,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,0c806c8216,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,0d7f34daa6,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,0ee58daf7a,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,0efc146d85,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2023-11-29,G2-8,10b6788b90,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,10d5d67f94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,11457d51cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,11781269b0,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2023-11-29,G2-8,12e2e5e63f,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,142b18d5b4,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,14733112c6,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,14d25f1c04,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,156d827907,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,1659971ab7,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,17ea9db8d0,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,181c8aea39,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,1972084e8a,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,19a9baa7a8,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,19ad8ca1c5,"{'Space Group': 'Cm', 'Point Group': '1', '_pg_of_sg': 'm'}"
+2023-11-29,G2-8,1bf3c53f67,"{'Space Group': 'P-43m', 'Point Group': '-42m', '_pg_of_sg': '-43m'}"
+2023-11-29,G2-8,1c35a68185,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,1ccbf35cad,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,1e4179a0db,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,1eccfb8332,"{'Space Group': 'Cmcm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,1f9df1e5d5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,1fb48b54ff,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,1fb953c698,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,1fbb20af58,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,1fd559defa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,2053934193,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2023-11-29,G2-8,213547a5a3,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,215eceb90c,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,21ddb8d09c,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,21eba0755a,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,223773d95e,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,22e24e3d6d,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,233edd735d,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,24036731c4,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,257deaab78,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,274041184a,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,278ef8eed9,"{'Space Group': 'P-31m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,279e79cca2,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,2830457d06,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,2896edfd85,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,28c467cceb,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,29b9fa7694,"{'Space Group': 'Cm', 'Point Group': '1', '_pg_of_sg': 'm'}"
+2023-11-29,G2-8,29bfa48fdd,"{'Space Group': 'Ima2', 'Point Group': 'm', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,2a82b23d29,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,2b82e0f855,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,2c45d526a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,2e2a9e0caf,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,2e5d163758,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,30655b5d83,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,3068e4be6a,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,309d6c22a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3104a69a87,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3256b461b7,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,33010f61b9,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3384d80ee3,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,339dede51d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3573b0803b,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,35dec813b1,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,35f708431d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2023-11-29,G2-8,37ce372e85,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,3850e706ad,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,386b816437,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,38b72c5d37,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,39a03ca856,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,39e8309cee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,39fed96342,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3a62ce19ea,"{'Space Group': 'Fm-3m', 'Point Group': '-3m', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,3abf3377fd,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,3ba0d498ec,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,3c412a52c7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3dbc7ce7ed,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3e1e4515a8,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3f9b9c714d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,3fe1fd7153,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,4172b6463b,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,4187c80181,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,41c6264853,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,41f3b7182a,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,42dc1c8e98,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,43d5deab96,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,444341b8a0,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,453fb8a313,"{'Space Group': 'Fm-3m', 'Point Group': '-3m', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,45f833c797,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,464466c27c,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,481c0895e5,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,482f2a02b0,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,4868bb0368,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,48f1149dbe,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,4943e80818,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,4991d2fe32,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,49ab500f9a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,4a2f871952,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,4beb212f45,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,4c9a85cc3c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,4f27ac9aaf,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,4f3adcdf0f,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,503259500d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2023-11-29,G2-8,52b08725e3,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,52c7aafa9d,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,53491d63a2,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,541cbf3dfc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,54d55ba8f4,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,54ebf749f3,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5516ca1e85,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,55180fd68e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,55db6345bc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,5618b28ae2,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5868045576,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,59bf7f86cb,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,59d7b74cd5,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,59eb96739c,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5a086aab85,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5c153c9f76,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5d1b1d4cd0,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-11-29,G2-8,5d6a490df4,"{'Space Group': 'R-3m', 'Point Group': '-1', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5d6b07e098,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,5ff87d828b,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,63a08212df,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,63ee659eaa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6419d3b01a,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-11-29,G2-8,64858e7798,"{'Space Group': 'I4_1/a', 'Point Group': '-1', '_pg_of_sg': '4/m'}"
+2023-11-29,G2-8,660e52d0e6,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,66668b670d,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-11-29,G2-8,6725257d1b,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6880ccd9ee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,688e5b88d0,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,68980a9b38,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,6923ae8f2d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6a0c5b6051,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6a8a54feb6,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,6aa9542c51,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6ae9539744,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,6c14374581,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6cdba694e3,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,6ddbbf8519,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,6e74e8e495,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,6f007f5e64,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-11-29,G2-8,6fa5e891cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,6fa62f0426,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,7078944bd0,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,70c3eb9080,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,70d7d6b603,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,7129b5dac5,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,71a0dc58b4,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,72e5044c73,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,73889f58e9,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2023-11-29,G2-8,74b46c4761,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,74c6530c4d,"{'Space Group': 'P6_3/mmc', 'Point Group': 'mmm', '_pg_of_sg': '6/mmm'}"
+2023-11-29,G2-8,752511fd50,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,762c9b3f21,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,764188ca94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,776df9a085,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,77a49fb00a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,77c1d8bcb8,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,797efc8783,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,7a254d195d,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,7b3c848aea,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,7b93990870,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,7c04a82207,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,7d01240a27,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,7d2be38215,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,7e776f7d10,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-11-29,G2-8,7ed4bc83e6,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,7f86d495a5,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,7fad8556dd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,8119106059,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,819d74dc2e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,8441bfa907,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,848526479c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,84e86b3c3a,"{'Space Group': 'P-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-11-29,G2-8,867bf31b2e,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-11-29,G2-8,8750c733fc,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,8753235593,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-11-29,G2-8,87befc63af,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,8802638fa3,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,880fdf958c,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-11-29,G2-8,8901455453,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-11-29,G2-8,894f7a6be3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,89695ab8fb,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-11-29,G2-8,89ef351fe2,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,8a5374aff3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,8abb3aad8d,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-11-29,G2-8,8ad9552981,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-11-29,G2-8,8b487c43f5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-11-29,G2-8,8c22889829,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-11,0003e22952,{'Composition': 'F2Na2O12Sr2Ta4'}
+2023-12-01,G2-11,000ce7959c,{'Composition': 'As6Bi4O24Rb6'}
+2023-12-01,G2-11,000e39bcdd,{'Composition': 'Br8Co3Rb2'}
+2023-12-01,G2-11,0013bec297,{'Composition': 'K3Pt7Si2'}
+2023-12-01,G2-11,0014fed311,{'Composition': 'Ac2Cr1Li1O6'}
+2023-12-01,G2-11,0015152bc8,{'Composition': 'Co2O5Rb6'}
+2023-12-01,G2-11,0017c49de0,{'Composition': 'Al3I2La4Pt1'}
+2023-12-01,G2-11,00183cbe80,{'Composition': 'Ni6Sc1W1'}
+2023-12-01,G2-11,0027d60140,{'Composition': 'Ba4Ga4Ge1O14Si1'}
+2023-12-01,G2-11,0028140f46,{'Composition': 'Br6Cs2O18Zr1'}
+2023-12-01,G2-11,00290ba2a3,{'Composition': 'Ac1H1Te1'}
+2023-12-01,G2-11,002fc698aa,{'Composition': 'B28Li2Tm2'}
+2023-12-01,G2-11,003511c8f9,{'Composition': 'Na1Nd1Pt4'}
+2023-12-01,G2-11,003d6ff47d,{'Composition': 'P4Pd7Sm1Tb2'}
+2023-12-01,G2-11,003fc9d522,{'Composition': 'Er2Pb16Tb18'}
+2023-12-01,G2-11,004268dee7,{'Composition': 'As14Mo2Tc4'}
+2023-12-01,G2-11,004598bcda,{'Composition': 'Br1N12Nd1P6Zn2'}
+2023-12-01,G2-11,00467ad940,{'Composition': 'Ba1K3P4Pt4'}
+2023-12-01,G2-11,00467bab3a,{'Composition': 'Pt1Ru5Sn14'}
+2023-12-01,G2-11,005bc755ba,{'Composition': 'Co4Er8Lu4Os1Tl1'}
+2023-12-01,G2-11,005db6d3b5,{'Composition': 'Ir3Sn2Tb3Zr1'}
+2023-12-01,G2-11,005e5f9aca,{'Composition': 'Ag6Na2O8'}
+2023-12-01,G2-11,005e77efe9,{'Composition': 'Dy4P1Se4'}
+2023-12-01,G2-11,0062dcd2e7,{'Composition': 'As4O14Pd1Sn1'}
+2023-12-01,G2-11,00674baaf0,{'Composition': 'B6Ca1N12Sr8'}
+2023-12-01,G2-11,0075e8be4a,{'Composition': 'Ba2O6Ru1Sc1'}
+2023-12-01,G2-11,007f380d65,{'Composition': 'Cu2Ga1Ho3In3'}
+2023-12-01,G2-11,00820f9d1a,{'Composition': 'Bi18Hf12Th4'}
+2023-12-01,G2-11,00861f1999,{'Composition': 'Bi4Cd1La2Li1'}
+2023-12-01,G2-11,00899f299c,{'Composition': 'Al3Ca1Pt1Sc2Si2'}
+2023-12-01,G2-11,0089f26d85,{'Composition': 'Cs3K1O8W2'}
+2023-12-01,G2-11,008c92a6d4,{'Composition': 'Dy1Pa7Si16Ti3W9'}
+2023-12-01,G2-11,0091e83777,{'Composition': 'As4Mg1Rb2Ti1Zn2'}
+2023-12-01,G2-11,009cfb012b,{'Composition': 'B3Na3O9Tb2'}
+2023-12-01,G2-11,00a2116918,{'Composition': 'Na8O24Te8'}
+2023-12-01,G2-11,00a934d976,{'Composition': 'Al1Mn8Ti3'}
+2023-12-01,G2-11,00aba782a8,{'Composition': 'Au3Be23Y2'}
+2023-12-01,G2-11,00addd178d,{'Composition': 'F24Pb1Sb4Sr1'}
+2023-12-01,G2-11,00b02f7276,{'Composition': 'Ni1Te5'}
+2023-12-01,G2-11,00b3e3e2f1,{'Composition': 'Ir1P12Pr1Ru3'}
+2023-12-01,G2-11,00b5aebdf1,{'Composition': 'Pa3Pb2Pd4Sm1'}
+2023-12-01,G2-11,00bc57397f,{'Composition': 'Bi1N2Th1U1'}
+2023-12-01,G2-11,00bcd32cd4,{'Composition': 'Cl6Tc1Tl2'}
+2023-12-01,G2-11,00bfeeae90,{'Composition': 'Br10Ir1Tb1Y5'}
+2023-12-01,G2-11,00c1390cb1,{'Composition': 'Ru12Sc5Si16Ti3'}
+2023-12-01,G2-11,00c850d823,{'Composition': 'Cs8F12Mn2O16S4Sc2'}
+2023-12-01,G2-11,00cb4605d7,{'Composition': 'Al1Eu1Pd1Si2'}
+2023-12-01,G2-11,00ce2e34d6,{'Composition': 'B16Ca1Y3'}
+2023-12-01,G2-11,00d15f77ba,{'Composition': 'Ge1Li4Pr3Si3'}
+2023-12-01,G2-11,00daad9975,{'Composition': 'Ce1Pt4Th2Yb1'}
+2023-12-01,G2-11,00e807e2f7,{'Composition': 'Al1Ge3Li2Yb3'}
+2023-12-01,G2-11,00e87c7f95,{'Composition': 'Ge1Nd2Si2Zn6'}
+2023-12-01,G2-11,00e979a486,{'Composition': 'Co2Fe2O12Tb4'}
+2023-12-01,G2-11,00eb90d11b,{'Composition': 'Al18Lu1Os2Rh4Tm3'}
+2023-12-01,G2-11,00ed58d9a8,{'Composition': 'Ag3Bi1O14Pt4'}
+2023-12-01,G2-11,00f1737493,{'Composition': 'Pd3Tb2Zn14'}
+2023-12-01,G2-11,00f7e74dbc,{'Composition': 'Cd4Ir4Tm4Y12'}
+2023-12-01,G2-11,00f7f7b2b1,{'Composition': 'Cd4Ho3In2'}
+2023-12-01,G2-11,00f93883d1,{'Composition': 'I16Pb1Rh2Sc12'}
+2023-12-01,G2-11,00feea2d52,{'Composition': 'Al1As1Hf4'}
+2023-12-01,G2-11,00ff017930,{'Composition': 'F6Hg1Mo1'}
+2023-12-01,G2-11,0100b76e37,{'Composition': 'Al4Dy3Er4Ho1'}
+2023-12-01,G2-11,0100ca7db0,{'Composition': 'Ac1Ca2Cd2Li1Sn3'}
+2023-12-01,G2-11,011066119a,{'Composition': 'Be1Sb2Ti6'}
+2023-12-01,G2-11,011a1fdc19,{'Composition': 'Pb1Pd1Pt4Si1'}
+2023-12-01,G2-11,011dacc0d5,{'Composition': 'Ga2Li4Rb8Sb8Y2'}
+2023-12-01,G2-11,011ec9ad36,{'Composition': 'Ge1La6Se7'}
+2023-12-01,G2-11,0120524678,{'Composition': 'Ca12Cr5In3O48Ti12'}
+2023-12-01,G2-11,012a20f791,{'Composition': 'Nd1Ni3Pt1Si1'}
+2023-12-01,G2-11,012ef5837d,{'Composition': 'Ga6Pd2Pr1Sr1'}
+2023-12-01,G2-11,01324a8b8f,{'Composition': 'Al8Au24Y8'}
+2023-12-01,G2-11,013309864d,{'Composition': 'As1Hf18Mn1Re6W2'}
+2023-12-01,G2-11,0133309d8a,{'Composition': 'B2Er1Ga2Ir6Sm1'}
+2023-12-01,G2-11,0135e74b33,{'Composition': 'Ag1Li3Pr3Sn4'}
+2023-12-01,G2-11,0136a42cdb,{'Composition': 'Co4Ho4Mn2Si10'}
+2023-12-01,G2-11,013e114ea0,{'Composition': 'Re1Si2V5'}
+2023-12-01,G2-11,013e901d63,{'Composition': 'Cs4O23Si8W2'}
+2023-12-01,G2-11,013fafc88d,{'Composition': 'As16Ga12Rb12'}
+2023-12-01,G2-11,0142366784,{'Composition': 'Dy1Er5Si10'}
+2023-12-01,G2-11,0142a0df68,{'Composition': 'Cd4Dy16Ir3Ru1'}
+2023-12-01,G2-11,014a31e85f,{'Composition': 'Cu4Er2Sn10Yb6'}
+2023-12-01,G2-11,014ce1ce5c,{'Composition': 'Ga2Hg1Mg3Tm3'}
+2023-12-01,G2-11,014fd7f669,{'Composition': 'Cl18Nb6Rb2Sn1'}
+2023-12-01,G2-11,015447cb82,{'Composition': 'Al1Ga2Ir3Th3'}
+2023-12-01,G2-11,0155e9a581,{'Composition': 'Ir10Si2Ti4'}
+2023-12-01,G2-11,01569b93d4,{'Composition': 'B2Ba1La1Pt8'}
+2023-12-01,G2-11,01572e18fe,{'Composition': 'O14Pt4Yb4'}
+2023-12-01,G2-11,0159f6b40f,{'Composition': 'Ce4Co1Si6Zn1'}
+2023-12-01,G2-11,015bdc7e69,{'Composition': 'Hf1Li8Na12P12Sn3'}
+2023-12-01,G2-11,015c34aea6,{'Composition': 'Al9Cr3Dy1'}
+2023-12-01,G2-11,0161ad7677,{'Composition': 'Lu1Mn1O6Sb1'}
+2023-12-01,G2-11,016237bf71,{'Composition': 'K6Li2Sn8'}
+2023-12-01,G2-11,0164b755bf,{'Composition': 'Os1P12Pr1Ru3'}
+2023-12-01,G2-11,01677683da,{'Composition': 'Cd3Nd3Pd1Sn2'}
+2023-12-01,G2-11,016942b52a,{'Composition': 'Os3Pt1Tm12'}
+2023-12-01,G2-11,016aae218f,{'Composition': 'Bi6Sb2Th10'}
+2023-12-01,G2-11,016ea8879c,{'Composition': 'Cu5Ga10In1La4'}
+2023-12-01,G2-11,0172749737,{'Composition': 'B20Be2Th4'}
+2023-12-01,G2-11,0178bc0a39,{'Composition': 'Al17Os8Si7Tb3Yb3'}
+2023-12-01,G2-11,01798a579a,{'Composition': 'Ca2Os1Ru7Si24Tb4'}
+2023-12-01,G2-11,01803e1935,{'Composition': 'Ge2Lu1Mn6Sn4'}
+2023-12-01,G2-11,018721d6d6,{'Composition': 'Cd4Er10Ir4Y6'}
+2023-12-01,G2-11,0188613295,{'Composition': 'Fe4Mn4Nd4O20'}
+2023-12-01,G2-11,018d370af4,{'Composition': 'Bi3Cd1Ni1O14Sb3'}
+2023-12-01,G2-11,018ff10a8c,{'Composition': 'Cs2Hf1O12Te3'}
+2023-12-01,G2-11,01934f6c71,{'Composition': 'Cr8N48Pr12Re12'}
+2023-12-01,G2-11,019739400f,{'Composition': 'Ag1Ce2Li1Si4'}
+2023-12-01,G2-11,0199e97e89,{'Composition': 'Pd1Pt3Sn2Y2'}
+2023-12-01,G2-11,019acdea9a,{'Composition': 'Dy10Pb1Se2Sn5'}
+2023-12-01,G2-11,019ff7d11a,{'Composition': 'Hf4Ru6Si6Zr2'}
+2023-12-01,G2-11,01a1e95ce7,{'Composition': 'Bi2Ho3Mn1Tm3'}
+2023-12-01,G2-11,01a410c0e2,{'Composition': 'Ba2Li2S6Y2'}
+2023-12-01,G2-11,01a4416640,{'Composition': 'Co1Ir2Sn2Ti2'}
+2023-12-01,G2-11,01abfe439e,{'Composition': 'B8C20Y20'}
+2023-12-01,G2-11,01ae4c4466,{'Composition': 'Ba12Cu6K2Te28'}
+2023-12-01,G2-11,01ae4ccd4d,{'Composition': 'Sn15Te1Y20'}
+2023-12-01,G2-11,01b2457324,{'Composition': 'Cu3P4Pd1Sr4'}
+2023-12-01,G2-11,01b49e4929,{'Composition': 'Dy6N1Tc16'}
+2023-12-01,G2-11,01b717e012,{'Composition': 'Co2Fe5Hf8Pd1Si14'}
+2023-12-01,G2-11,01b8d4256c,{'Composition': 'Co3Hf4Ir1Si4'}
+2023-12-01,G2-11,01c14c64c5,{'Composition': 'Co6Ti1W1'}
+2023-12-01,G2-11,01cf33dba7,{'Composition': 'Pd3Se4V1'}
+2023-12-01,G2-11,01d3ab38d8,{'Composition': 'Rh1Ru3Sm1Sn6'}
+2023-12-01,G2-11,01d49ab1a4,{'Composition': 'In3Ir4Li1Tb16'}
+2023-12-01,G2-11,01d8799cbd,{'Composition': 'B4Er2Ir2Ni2'}
+2023-12-01,G2-11,01dc183d83,{'Composition': 'Hf6Os1Ru5Si6'}
+2023-12-01,G2-11,01df0ed22e,{'Composition': 'B1Ho1Ir6Zr1'}
+2023-12-01,G2-11,01e59d8222,{'Composition': 'Ho8In8Pt4Yb2'}
+2023-12-01,G2-11,01e6af5369,{'Composition': 'Cd1N12P6Se1Zn3'}
+2023-12-01,G2-11,01ec8d18dd,{'Composition': 'C8La8Mo4'}
+2023-12-01,G2-11,01ecff5471,{'Composition': 'Er1Hg1Li1Pb1'}
+2023-12-01,G2-11,01ed6ada43,{'Composition': 'Li16N12Nb4'}
+2023-12-01,G2-11,01f22b5b1b,{'Composition': 'Cr4Ga4S12'}
+2023-12-01,G2-11,01f4675435,{'Composition': 'Al4Ho4Ir1Pt3'}
+2023-12-01,G2-11,01f4d6e0ea,{'Composition': 'Dy2Pt3Sn3Y1'}
+2023-12-01,G2-11,01f7fe7058,{'Composition': 'Co2Er7Ga6Lu8Tm1'}
+2023-12-01,G2-11,01fc169d1c,{'Composition': 'As10Ti2U6'}
+2023-12-01,G2-11,0201743126,{'Composition': 'La6Mn20N22'}
+2023-12-01,G2-11,02046d331f,{'Composition': 'H6Ni2Ta1Zr1'}
+2023-12-01,G2-11,020645155b,{'Composition': 'Hg4Pr6Sn6'}
+2023-12-01,G2-11,0206fedab7,{'Composition': 'Be8Mo2Ru2'}
+2023-12-01,G2-11,02089a8c4c,{'Composition': 'Na2P6Pd20Tl1'}
+2023-12-01,G2-11,0210996b93,{'Composition': 'Ac2Ag1Cs2In1Te6'}
+2023-12-01,G2-11,02195676c4,{'Composition': 'Ba2Br17C1Zr6'}
+2023-12-01,G2-11,021c5b4688,{'Composition': 'Al24Dy5Pt2Ru6Tb1'}
+2023-12-01,G2-11,021fb14b49,{'Composition': 'Fe3K1Mn1Sb12'}
+2023-12-01,G2-11,0222b29d50,{'Composition': 'Br2Co2Sm2'}
+2023-12-01,G2-11,0223997ec7,{'Composition': 'Ac2Mn2O3Se2'}
+2023-12-01,G2-11,0223c4e637,{'Composition': 'Co1Fe1La2Si2'}
+2023-12-01,G2-11,02313d5e84,{'Composition': 'Cl44Rh4S12'}
+2023-12-01,G2-11,0235a0279b,{'Composition': 'O12Pt1Rb2W3'}
+2023-12-01,G2-11,0239046b3d,{'Composition': 'O14Pd4Pr4'}
+2023-12-01,G2-11,023ac3671b,{'Composition': 'Cd1F6Rb2Zn1'}
+2023-12-01,G2-11,0247518da4,{'Composition': 'Nd1Ni3Pt1Si1'}
+2023-12-01,G2-11,024b7b723c,{'Composition': 'N11Nd12'}
+2023-12-01,G2-11,024d5d5c5d,{'Composition': 'Na4Nd1Rb8Sb8Tb3'}
+2023-12-01,G2-11,0251813990,{'Composition': 'Br9Cs5S4U2'}
+2023-12-01,G2-11,02584ad18d,{'Composition': 'Ir2Rh2Sc4Si4'}
+2023-12-01,G2-11,025b530c73,{'Composition': 'B16Co1Cr2Ni1Tm4'}
+2023-12-01,G2-11,025b7f607e,{'Composition': 'Al4Pd1Rh3Y4'}
+2023-12-01,G2-11,025e08e3f8,{'Composition': 'P4Ru6Ti2'}
+2023-12-01,G2-11,02610c5b72,{'Composition': 'Re8Si16Ti1W3Yb8'}
+2023-12-01,G2-11,0261d4a6f4,{'Composition': 'As2Cr1Ni1Sr1'}
+2023-12-01,G2-11,0262053a79,{'Composition': 'Al3Mn2Rh1S8'}
+2023-12-01,G2-11,0262a61c9a,{'Composition': 'As1Mn3Sc3Si2'}
+2023-12-01,G2-11,02690a642d,{'Composition': 'Cd14Pd3Sr2'}
+2023-12-01,G2-11,026f3aab07,{'Composition': 'Bi1Co2Ho12Ni2Pd1'}
+2023-12-01,G2-11,0273289909,{'Composition': 'B12Ge1S1'}
+2023-12-01,G2-11,0273950931,{'Composition': 'Bi1O2Tm2'}
+2023-12-01,G2-11,0278a48641,{'Composition': 'Ga6Rh10'}
+2023-12-01,G2-11,027af933e4,{'Composition': 'Tb1Tm15'}
+2023-12-01,G2-11,028105ea53,{'Composition': 'Bi12Er1Lu17Y2'}
+2023-12-01,G2-11,028e96e14e,{'Composition': 'Cd4Ho4Ir4Y12'}
+2023-12-01,G2-11,0299c80605,{'Composition': 'Ho3In3Rh1Zn2'}
+2023-12-01,G2-11,029fd9d6af,{'Composition': 'Pd9Pr1Y2'}
+2023-12-01,G2-11,02a03ab50b,{'Composition': 'K16Sb8Th2'}
+2023-12-01,G2-11,02a14b565c,{'Composition': 'Cu1P6Pd20Tl1Y1'}
+2023-12-01,G2-11,02ab3ffa62,{'Composition': 'Ir1Re6Rh1'}
+2023-12-01,G2-11,02aec7dca7,{'Composition': 'Cu8I56W24'}
+2023-12-01,G2-11,02b3937b7b,{'Composition': 'Ac1Fe2La1Si2'}
+2023-12-01,G2-11,02b84ce1fb,{'Composition': 'Br2Tb10Tl6'}
+2023-12-01,G2-11,02c2850325,{'Composition': 'Na1O33Ta13'}
+2023-12-01,G2-11,02cb5154cf,{'Composition': 'Ir2La3Li2Mg1Pd1'}
+2023-12-01,G2-11,02ce312816,{'Composition': 'Hf6Pb2Si1'}
+2023-12-01,G2-11,02d1209f48,{'Composition': 'O13Pb4Sb3Y1'}
+2023-12-01,G2-11,02d4884b9a,{'Composition': 'Li6N6U2Yb1'}
+2023-12-01,G2-11,02d743b30e,{'Composition': 'Co1Pr3Pt2Sn3'}
+2023-12-01,G2-11,02d75abcc9,{'Composition': 'Ir5Ni5Y2'}
+2023-12-01,G2-11,02e3961bab,{'Composition': 'K16S8Se8Zr4'}
+2023-12-01,G2-11,02e7def45b,{'Composition': 'Be1Bi5Pb1Si1Zr10'}
+2023-12-01,G2-11,02f0ccf14b,{'Composition': 'P1Si5Tm10'}
+2023-12-01,G2-11,02f47040a5,{'Composition': 'Tc24Zr5'}
+2023-12-01,G2-11,02f7e86391,{'Composition': 'Cd22Pd3'}
+2023-12-01,G2-11,02fafb1f23,{'Composition': 'Al7Be1Hf4'}
+2023-12-01,G2-11,02fbf87a66,{'Composition': 'Ir3Sn3Tb1Th2'}
+2023-12-01,G2-11,02fc0959ff,{'Composition': 'Cl1Cu6O8V1'}
+2023-12-01,G2-11,02fdb4a4dc,{'Composition': 'As4Ba4Ni2Pd2'}
+2023-12-01,G2-11,0303cbf94f,{'Composition': 'Al1Pt4Sc3Tm4'}
+2023-12-01,G2-11,0308e43887,{'Composition': 'C6Cr20Ge1Os2'}
+2023-12-01,G2-11,030a6e5f59,{'Composition': 'Al4Ce2Ir4Y2'}
+2023-12-01,G2-5,0001759321,"{'Formation Energy Per Atom': -0.8718, '_fe': -0.8833900178365082}"
+2023-12-01,G2-5,0001803dde,"{'Formation Energy Per Atom': -0.3881, '_fe': -0.3908162520370371}"
+2023-12-01,G2-5,00019facb3,"{'Formation Energy Per Atom': -0.2804, '_fe': -0.2758588791324862}"
+2023-12-01,G2-5,00038f755f,"{'Formation Energy Per Atom': -1.6765, '_fe': -1.7062272070089288}"
+2023-12-01,G2-5,00039db7d5,"{'Formation Energy Per Atom': -1.2578, '_fe': -1.290872324899179}"
+2023-12-01,G2-5,0003a4d11f,"{'Formation Energy Per Atom': -0.9611, '_fe': -0.9669457453703703}"
+2023-12-01,G2-5,0003bad533,"{'Formation Energy Per Atom': -1.5578, '_fe': -1.626435923636364}"
+2023-12-01,G2-5,000781d28d,"{'Formation Energy Per Atom': -0.5051, '_fe': -0.5268732361262115}"
+2023-12-01,G2-5,0008072015,"{'Formation Energy Per Atom': -3.0432, '_fe': -3.0580804081875415}"
+2023-12-01,G2-5,0009e629af,"{'Formation Energy Per Atom': -0.5332, '_fe': -0.5448746296296297}"
+2023-12-01,G2-5,000a3959e9,"{'Formation Energy Per Atom': -0.6008, '_fe': -0.6063060061111109}"
+2023-12-01,G2-5,000b556e59,"{'Formation Energy Per Atom': -3.0885, '_fe': -3.089860822078705}"
+2023-12-01,G2-5,000ce7959c,"{'Formation Energy Per Atom': -1.9129, '_fe': -1.918654988625}"
+2023-12-01,G2-5,000d9a608b,"{'Formation Energy Per Atom': -0.381, '_fe': -0.41898465305555543}"
+2023-12-01,G2-5,000e1bdf7d,"{'Formation Energy Per Atom': -2.8724, '_fe': -2.875158060277778}"
+2023-12-01,G2-5,000e39bcdd,"{'Formation Energy Per Atom': -1.1365, '_fe': -1.1880886023076924}"
+2023-12-01,G2-5,000fa6264b,"{'Formation Energy Per Atom': -0.7399, '_fe': -0.7473616007520404}"
+2023-12-01,G2-5,00109a09f1,"{'Formation Energy Per Atom': -0.2883, '_fe': -0.29102193416666705}"
+2023-12-01,G2-5,00117ea0a2,"{'Formation Energy Per Atom': -0.6421, '_fe': -0.6451642542187495}"
+2023-12-01,G2-5,0011924db9,"{'Formation Energy Per Atom': -0.6747, '_fe': -0.6870673665104166}"
+2023-12-01,G2-5,00147eeb34,"{'Formation Energy Per Atom': -0.5085, '_fe': -0.5177852943749999}"
+2023-12-01,G2-5,00164528ca,"{'Formation Energy Per Atom': -0.4962, '_fe': -0.5072211094444441}"
+2023-12-01,G2-5,0016aaf6a7,"{'Formation Energy Per Atom': -0.7164, '_fe': -0.7194678767708327}"
+2023-12-01,G2-5,001756dfcf,"{'Formation Energy Per Atom': -0.3276, '_fe': -0.32656832007575853}"
+2023-12-01,G2-5,0017c49de0,"{'Formation Energy Per Atom': -1.0438, '_fe': -1.053917807}"
+2023-12-01,G2-5,0018ffbea8,"{'Formation Energy Per Atom': -1.4593, '_fe': -1.4915758022435897}"
+2023-12-01,G2-5,001afe6bfb,"{'Formation Energy Per Atom': -0.4901, '_fe': -0.5343901173036024}"
+2023-12-01,G2-5,001c5d4117,"{'Formation Energy Per Atom': -0.8519, '_fe': -0.8565052844318182}"
+2023-12-01,G2-5,001de430cb,"{'Formation Energy Per Atom': -1.508, '_fe': -1.5202324312881275}"
+2023-12-01,G2-5,001e1d6fd5,"{'Formation Energy Per Atom': -0.5831, '_fe': -0.5928833376179067}"
+2023-12-01,G2-5,001e2365be,"{'Formation Energy Per Atom': -1.5093, '_fe': -1.5397031032500004}"
+2023-12-01,G2-5,001e7a0d7b,"{'Formation Energy Per Atom': -1.4362, '_fe': -1.451116875315657}"
+2023-12-01,G2-5,00202c7a97,"{'Formation Energy Per Atom': -0.5049, '_fe': -0.5864439556944442}"
+2023-12-01,G2-5,002039be5c,"{'Formation Energy Per Atom': -1.2424, '_fe': -1.2372824673052971}"
+2023-12-01,G2-5,0020430af5,"{'Formation Energy Per Atom': -0.5266, '_fe': -0.5327730071875001}"
+2023-12-01,G2-5,0020d48a1f,"{'Formation Energy Per Atom': -1.1275, '_fe': -1.1390661702439138}"
+2023-12-01,G2-5,0021f87515,"{'Formation Energy Per Atom': -0.6484, '_fe': -0.6593110929705127}"
+2023-12-01,G2-5,00236161c1,"{'Formation Energy Per Atom': -0.1692, '_fe': -0.18549560216410357}"
+2023-12-01,G2-5,002426b328,"{'Formation Energy Per Atom': -0.4134, '_fe': -0.43817166791666695}"
+2023-12-01,G2-5,00253a29f8,"{'Formation Energy Per Atom': -0.6355, '_fe': -0.645887614886189}"
+2023-12-01,G2-5,002564ca4a,"{'Formation Energy Per Atom': -0.2538, '_fe': -0.26124707075204157}"
+2023-12-01,G2-5,002706a7cc,"{'Formation Energy Per Atom': -1.3777, '_fe': -1.4236209218612856}"
+2023-12-01,G2-5,0027d60140,"{'Formation Energy Per Atom': -2.8093, '_fe': -2.8143889551261894}"
+2023-12-01,G2-5,0028140f46,"{'Formation Energy Per Atom': -0.9533, '_fe': -0.9727825127171136}"
+2023-12-01,G2-5,0028ad7b26,"{'Formation Energy Per Atom': -4.0505, '_fe': -4.048193344450502}"
+2023-12-01,G2-5,00292b1805,"{'Formation Energy Per Atom': -1.8599, '_fe': -1.9078431905476192}"
+2023-12-01,G2-5,002a24902e,"{'Formation Energy Per Atom': -1.0365, '_fe': -1.0529985725000002}"
+2023-12-01,G2-5,002aab3768,"{'Formation Energy Per Atom': -0.5714, '_fe': -0.5807277341666666}"
+2023-12-01,G2-5,002bfab9a2,"{'Formation Energy Per Atom': -1.3426, '_fe': -1.3703852664516132}"
+2023-12-01,G2-5,002f55073f,"{'Formation Energy Per Atom': -1.0131, '_fe': -1.0169573494444448}"
+2023-12-01,G2-5,002f783acd,"{'Formation Energy Per Atom': -1.5982, '_fe': -1.6521115966379312}"
+2023-12-01,G2-5,002fd97a2b,"{'Formation Energy Per Atom': -0.5661, '_fe': -0.569541123017619}"
+2023-12-01,G2-5,00307f6728,"{'Formation Energy Per Atom': -0.3346, '_fe': -0.32780084138462534}"
+2023-12-01,G2-5,0031212234,"{'Formation Energy Per Atom': -0.6072, '_fe': -0.6195631700000002}"
+2023-12-01,G2-5,0031919063,"{'Formation Energy Per Atom': -0.5294, '_fe': -0.5641767554539661}"
+2023-12-01,G2-5,0032baf733,"{'Formation Energy Per Atom': -0.6096, '_fe': -0.6075279068303151}"
+2023-12-01,G2-5,0032c7486e,"{'Formation Energy Per Atom': -0.3887, '_fe': -0.3914289500000005}"
+2023-12-01,G2-5,0033416f3c,"{'Formation Energy Per Atom': -1.6319, '_fe': -1.639420930871212}"
+2023-12-01,G2-5,00335d0434,"{'Formation Energy Per Atom': -0.6484, '_fe': -0.6940130500000002}"
+2023-12-01,G2-5,003444d918,"{'Formation Energy Per Atom': -0.4498, '_fe': -0.4538625211833865}"
+2023-12-01,G2-5,00358e61a5,"{'Formation Energy Per Atom': -1.4088, '_fe': -1.4377014648333333}"
+2023-12-01,G2-5,0035c9379c,"{'Formation Energy Per Atom': -2.1003, '_fe': -2.1289810840670333}"
+2023-12-01,G2-5,0036ce48a2,"{'Formation Energy Per Atom': -2.1278, '_fe': -2.1420905028409094}"
+2023-12-01,G2-5,0037f9a1d2,"{'Formation Energy Per Atom': -0.385, '_fe': -0.3972201173001609}"
+2023-12-01,G2-5,0038388f9d,"{'Formation Energy Per Atom': -0.7504, '_fe': -0.7628344087499999}"
+2023-12-01,G2-5,0039e9125f,"{'Formation Energy Per Atom': -1.2553, '_fe': -1.2786959643333338}"
+2023-12-01,G2-5,003a5ee931,"{'Formation Energy Per Atom': -1.844, '_fe': -1.8949056731999174}"
+2023-12-01,G2-5,003d93e0e0,"{'Formation Energy Per Atom': -1.7235, '_fe': -1.7498328279446413}"
+2023-12-01,G2-5,003da577c3,"{'Formation Energy Per Atom': -1.0556, '_fe': -1.0724989708333332}"
+2023-12-01,G2-5,003ebb1930,"{'Formation Energy Per Atom': -0.6833, '_fe': -0.6861626959869054}"
+2023-12-01,G2-5,003f8ebd3e,"{'Formation Energy Per Atom': -1.5203, '_fe': -1.5345436407499988}"
+2023-12-01,G2-5,00406b41d7,"{'Formation Energy Per Atom': -0.5085, '_fe': -0.5411247257633912}"
+2023-12-01,G2-5,0041921ec8,"{'Formation Energy Per Atom': -0.7409, '_fe': -0.7524744495031747}"
+2023-12-01,G2-5,0041f5f4de,"{'Formation Energy Per Atom': -0.4149, '_fe': -0.4133417934246959}"
+2023-12-01,G2-5,0042111fbb,"{'Formation Energy Per Atom': -0.7949, '_fe': -0.8317004818181818}"
+2023-12-01,G2-5,0045503622,"{'Formation Energy Per Atom': -2.6944, '_fe': -2.7047615046590905}"
+2023-12-01,G2-5,004598bcda,"{'Formation Energy Per Atom': -0.8072, '_fe': -0.8110537671590908}"
+2023-12-01,G2-5,0045bb1a40,"{'Formation Energy Per Atom': -1.7464, '_fe': -1.7539403519318184}"
+2023-12-01,G2-5,0047530a66,"{'Formation Energy Per Atom': -0.8576, '_fe': -0.8606226030750408}"
+2023-12-01,G2-5,0047a99834,"{'Formation Energy Per Atom': -0.9633, '_fe': -0.9720455363380948}"
+2023-12-01,G2-5,004826e03c,"{'Formation Energy Per Atom': -0.7513, '_fe': -0.7611263155067952}"
+2023-12-01,G2-5,0049ae2bca,"{'Formation Energy Per Atom': -0.6432, '_fe': -0.6998151001982116}"
+2023-12-01,G2-5,004a459f42,"{'Formation Energy Per Atom': -0.6803, '_fe': -0.7323507110976154}"
+2023-12-01,G2-5,004b99d5e3,"{'Formation Energy Per Atom': -0.5095, '_fe': -0.5135767444472753}"
+2023-12-01,G2-5,004ba477c3,"{'Formation Energy Per Atom': -0.0906, '_fe': -0.11344507877855155}"
+2023-12-01,G2-5,004bc9a066,"{'Formation Energy Per Atom': -0.65, '_fe': -0.6623974578125003}"
+2023-12-01,G2-5,004c4cce35,"{'Formation Energy Per Atom': -1.4037, '_fe': -1.4375082583055558}"
+2023-12-01,G2-5,004cbb39ca,"{'Formation Energy Per Atom': -0.4788, '_fe': -0.4849491058333335}"
+2023-12-01,G2-5,004cfb9a61,"{'Formation Energy Per Atom': -0.5524, '_fe': -0.5585668795312504}"
+2023-12-01,G2-5,004e34544c,"{'Formation Energy Per Atom': -0.7848, '_fe': -0.7957759975}"
+2023-12-01,G2-5,00519dd150,"{'Formation Energy Per Atom': -0.4568, '_fe': -0.4608446425722755}"
+2023-12-01,G2-5,00522e9763,"{'Formation Energy Per Atom': -0.5828, '_fe': -0.5814059684741544}"
+2023-12-01,G2-5,0052c73297,"{'Formation Energy Per Atom': -0.7099, '_fe': -0.7436271191666669}"
+2023-12-01,G2-5,0053c3f6a1,"{'Formation Energy Per Atom': -0.6187, '_fe': -0.6310980368749997}"
+2023-12-01,G2-5,005657bd88,"{'Formation Energy Per Atom': -0.5037, '_fe': -0.5118101971631985}"
+2023-12-01,G2-5,0056cb5a68,"{'Formation Energy Per Atom': -3.2532, '_fe': -3.260054277967529}"
+2023-12-01,G2-5,0056e892f1,"{'Formation Energy Per Atom': -0.971, '_fe': -0.9872721736224358}"
+2023-12-01,G2-5,00587ef515,"{'Formation Energy Per Atom': -1.6743, '_fe': -1.730285454189815}"
+2023-12-01,G2-5,00589f6456,"{'Formation Energy Per Atom': -0.6973, '_fe': -0.7096796884374994}"
+2023-12-01,G2-5,005a89e99a,"{'Formation Energy Per Atom': -0.6729, '_fe': -0.6838267124149581}"
+2023-12-01,G2-5,005a97218c,"{'Formation Energy Per Atom': -0.3463, '_fe': -0.3587772422215548}"
+2023-12-01,G2-5,005c11c5a7,"{'Formation Energy Per Atom': -1.6802, '_fe': -1.7361331075000004}"
+2023-12-01,G2-5,005e260c17,"{'Formation Energy Per Atom': -0.9916, '_fe': -1.0009592504166664}"
+2023-12-01,G2-5,005f0f3b3b,"{'Formation Energy Per Atom': -0.51, '_fe': -0.5140348871556094}"
+2023-12-01,G2-5,0060891fe0,"{'Formation Energy Per Atom': -1.4185, '_fe': -1.4662756134663384}"
+2023-12-01,G2-5,006126b84f,"{'Formation Energy Per Atom': -0.8365, '_fe': -0.8732381934218468}"
+2023-12-01,G2-5,0064955e4c,"{'Formation Energy Per Atom': -0.3674, '_fe': -0.37439493749999997}"
+2023-12-01,G2-5,006563e26a,"{'Formation Energy Per Atom': -0.3715, '_fe': -0.3911221003469237}"
+2023-12-01,G2-5,00657f1af4,"{'Formation Energy Per Atom': -0.4007, '_fe': -0.4088236143112181}"
+2023-12-01,G2-5,0066345a3c,"{'Formation Energy Per Atom': -0.7474, '_fe': -0.7498834339285716}"
+2023-12-01,G2-5,0066638234,"{'Formation Energy Per Atom': -2.5043, '_fe': -2.5098022843055556}"
+2023-12-01,G2-5,0067517c87,"{'Formation Energy Per Atom': -0.5937, '_fe': -0.5922652361348467}"
+2023-12-01,G2-5,006896bed2,"{'Formation Energy Per Atom': -0.5091, '_fe': -0.5217423240624998}"
+2023-12-01,G2-5,00698a05a0,"{'Formation Energy Per Atom': -0.911, '_fe': -0.9277465576666664}"
+2023-12-01,G2-5,0069f0e4b9,"{'Formation Energy Per Atom': -0.8223, '_fe': -0.8200075736171691}"
+2023-12-01,G2-5,006b021646,"{'Formation Energy Per Atom': -0.648, '_fe': -0.6569514949999997}"
+2023-12-01,G2-5,006b77c7e0,"{'Formation Energy Per Atom': -0.8638, '_fe': -0.8627808101540803}"
+2023-12-01,G2-5,006d9baf88,"{'Formation Energy Per Atom': -0.7639, '_fe': -0.7914759574074076}"
+2023-12-01,G2-5,007010de0c,"{'Formation Energy Per Atom': -3.7385, '_fe': -3.7425457305681817}"
+2023-12-01,G2-5,0070e81d28,"{'Formation Energy Per Atom': -2.0228, '_fe': -2.0731136690996905}"
+2023-12-01,G2-5,0070e9da33,"{'Formation Energy Per Atom': -0.3263, '_fe': -0.334495844380663}"
+2023-12-01,G2-5,00713002e5,"{'Formation Energy Per Atom': -0.6539, '_fe': -0.6608603479572344}"
+2023-12-01,G2-5,00717f8b0b,"{'Formation Energy Per Atom': -1.4972, '_fe': -1.5511608340804597}"
+2023-12-01,G2-5,007318d323,"{'Formation Energy Per Atom': -0.6533, '_fe': -0.6560545377777779}"
+2023-12-01,G2-5,00731c6376,"{'Formation Energy Per Atom': -0.6467, '_fe': -0.6568248067500001}"
+2023-12-01,G2-5,00731e180b,"{'Formation Energy Per Atom': -0.3558, '_fe': -0.39491868134404484}"
+2023-12-01,G2-5,0076c21c0a,"{'Formation Energy Per Atom': -1.4703, '_fe': -1.5000828823529413}"
+2023-12-01,G2-5,007794bb7d,"{'Formation Energy Per Atom': -0.3063, '_fe': -0.3090377534259261}"
+2023-12-01,G2-5,0077cc7aad,"{'Formation Energy Per Atom': -1.3299, '_fe': -1.357674607440462}"
+2023-12-01,G2-5,007872dba2,"{'Formation Energy Per Atom': -3.5257, '_fe': -3.5326723478124995}"
+2023-12-01,G2-5,0078957e9e,"{'Formation Energy Per Atom': -2.6399, '_fe': -2.6373839214065984}"
+2023-12-01,G2-5,00792d5adb,"{'Formation Energy Per Atom': -1.3986, '_fe': -1.4525215473214281}"
+2023-12-01,G2-5,007c36abe5,"{'Formation Energy Per Atom': -0.5737, '_fe': -0.6200322374571401}"
+2023-12-01,G2-5,007cd895b6,"{'Formation Energy Per Atom': -0.9397, '_fe': -0.956245731296296}"
+2023-12-01,G2-5,007d3ae0a2,"{'Formation Energy Per Atom': -2.0496, '_fe': -2.097465677928571}"
+2023-12-01,G2-5,007d411831,"{'Formation Energy Per Atom': -1.9773, '_fe': -2.027621834}"
+2023-12-01,G2-5,007d4f967e,"{'Formation Energy Per Atom': -0.8013, '_fe': -0.8123037549999997}"
+2023-12-01,G2-5,007e3c3dfb,"{'Formation Energy Per Atom': -0.2716, '_fe': -0.2742995799999998}"
+2023-12-01,G2-5,007f197e22,"{'Formation Energy Per Atom': -0.8567, '_fe': -0.8842348338888889}"
+2023-12-01,G2-5,007f95d184,"{'Formation Energy Per Atom': -1.7139, '_fe': -1.73893259558524}"
+2023-12-01,G2-5,00820f9d1a,"{'Formation Energy Per Atom': -0.3169, '_fe': -0.3430968911764706}"
+2023-12-01,G2-5,0082b23392,"{'Formation Energy Per Atom': -0.6331, '_fe': -0.6320805136682132}"
+2023-12-01,G2-5,0085e486a7,"{'Formation Energy Per Atom': -0.2041, '_fe': -0.21635331084182852}"
+2023-12-01,G2-5,00861f1999,"{'Formation Energy Per Atom': -0.676, '_fe': -0.7003629828339135}"
+2023-12-01,G2-5,008642e0ec,"{'Formation Energy Per Atom': -0.8868, '_fe': -0.8746239965327149}"
+2023-12-01,G2-5,0086607237,"{'Formation Energy Per Atom': -0.4488, '_fe': -0.45155430858985013}"
+2023-12-01,G2-5,0086621c01,"{'Formation Energy Per Atom': -0.5633, '_fe': -0.5726161598477404}"
+2023-12-01,G2-5,00869387d4,"{'Formation Energy Per Atom': -0.2241, '_fe': -0.2281592088222754}"
+2023-12-01,G2-5,0087fac4b5,"{'Formation Energy Per Atom': -0.7195, '_fe': -0.7521367816893176}"
+2023-12-01,G2-5,0088091786,"{'Formation Energy Per Atom': -0.5231, '_fe': -0.5323997818749993}"
+2023-12-01,G2-5,0088260477,"{'Formation Energy Per Atom': -1.1963, '_fe': -1.2005527220555556}"
+2023-12-01,G2-5,0089865a9f,"{'Formation Energy Per Atom': -0.6344, '_fe': -0.6466318714668278}"
+2023-12-01,G2-5,008d008b42,"{'Formation Energy Per Atom': -0.9906, '_fe': -0.9967027551291319}"
+2023-12-01,G2-5,008dc64854,"{'Formation Energy Per Atom': -0.3357, '_fe': -0.3384472348148143}"
+2023-12-01,G2-5,008de7a5c6,"{'Formation Energy Per Atom': -3.9721, '_fe': -3.973429494210526}"
+2023-12-01,G2-5,008e735cf5,"{'Formation Energy Per Atom': -1.5952, '_fe': -1.622794758887662}"
+2023-12-01,G2-5,008f83d0c4,"{'Formation Energy Per Atom': -0.7237, '_fe': -0.7330115733333334}"
+2023-12-01,G2-5,008fadbf9f,"{'Formation Energy Per Atom': -2.0373, '_fe': -2.0621117699628257}"
+2023-12-01,G2-5,0091e83777,"{'Formation Energy Per Atom': -0.6161, '_fe': -0.625918112006795}"
+2023-12-01,G2-5,0093e37bfc,"{'Formation Energy Per Atom': -1.4629, '_fe': -1.4927028893201406}"
+2023-12-01,G2-5,00949e4810,"{'Formation Energy Per Atom': -0.7911, '_fe': -0.7938239605334587}"
+2023-12-01,G2-5,00956002fa,"{'Formation Energy Per Atom': -0.7142, '_fe': -0.722420854791667}"
+2023-12-01,G2-5,0095fc916b,"{'Formation Energy Per Atom': -1.1408, '_fe': -1.1487975746428571}"
+2023-12-01,G2-5,0096462205,"{'Formation Energy Per Atom': -0.9225, '_fe': -0.9365459909999989}"
+2023-12-01,G2-5,00984d210d,"{'Formation Energy Per Atom': -0.3532, '_fe': -0.35696917999999955}"
+2023-12-01,G2-5,0098b49f1b,"{'Formation Energy Per Atom': -2.9445, '_fe': -2.952065741022727}"
+2023-12-01,G2-5,009915bb02,"{'Formation Energy Per Atom': -0.705, '_fe': -0.7120015365524728}"
+2023-12-01,G2-5,0099ae54ba,"{'Formation Energy Per Atom': -0.5675, '_fe': -0.5810918252409196}"
+2023-12-01,G2-5,009a729d0a,"{'Formation Energy Per Atom': -2.0625, '_fe': -2.1128535092500003}"
+2023-12-01,G2-5,009b8d8d07,"{'Formation Energy Per Atom': -0.6124, '_fe': -0.6365304175000006}"
+2023-12-01,G2-5,009c0701b6,"{'Formation Energy Per Atom': -0.7733, '_fe': -0.7798060975330348}"
+2023-12-01,G2-5,009e7d5015,"{'Formation Energy Per Atom': -3.2695, '_fe': -3.268269679172119}"
+2023-12-01,G2-5,009ee75073,"{'Formation Energy Per Atom': -0.5284, '_fe': -0.5457967966158712}"
+2023-12-01,G2-5,00a0201a7f,"{'Formation Energy Per Atom': -0.9219, '_fe': -0.9544964672448728}"
+2023-12-01,G2-5,00a085760e,"{'Formation Energy Per Atom': -1.8961, '_fe': -1.8991881569318172}"
+2023-12-01,G2-5,00a0fcb619,"{'Formation Energy Per Atom': -0.5139, '_fe': -0.5249444366666675}"
+2023-12-01,G2-5,00a1079a7c,"{'Formation Energy Per Atom': -1.8218, '_fe': -1.8675851165909094}"
+2023-12-01,G2-5,00a2103665,"{'Formation Energy Per Atom': -0.9096, '_fe': -0.9252387949644341}"
+2023-12-01,G2-5,00a224a166,"{'Formation Energy Per Atom': -0.6848, '_fe': -0.70338694375}"
+2023-12-01,G2-5,00a2523cd7,"{'Formation Energy Per Atom': -0.5135, '_fe': -0.5184542340000007}"
+2023-12-01,G2-5,00a255db2d,"{'Formation Energy Per Atom': -0.7817, '_fe': -0.7898935893112183}"
+2023-12-01,G2-5,00a2ff464e,"{'Formation Energy Per Atom': -1.2739, '_fe': -1.2991731939166669}"
+2023-12-01,G2-5,00a469b59b,"{'Formation Energy Per Atom': -0.5024, '_fe': -0.5371238218428545}"
+2023-12-01,G2-5,00a5edb1b0,"{'Formation Energy Per Atom': -0.8316, '_fe': -0.8417279339464926}"
+2023-12-01,G2-5,00a873535a,"{'Formation Energy Per Atom': -1.8779, '_fe': -1.9239197423136816}"
+2023-12-01,G2-5,00a9bdb8cc,"{'Formation Energy Per Atom': -0.818, '_fe': -0.8169587961682131}"
+2023-12-01,G2-5,00aba85fa3,"{'Formation Energy Per Atom': -0.6616, '_fe': -0.659928996464252}"
+2023-12-01,G2-5,00ac3c77a3,"{'Formation Energy Per Atom': -0.6712, '_fe': -0.677724175579911}"
+2023-12-01,G2-5,00ac817045,"{'Formation Energy Per Atom': -0.5345, '_fe': -0.5454630982407404}"
+2023-12-01,G2-5,00acb3d287,"{'Formation Energy Per Atom': -1.888, '_fe': -1.9335166087777775}"
+2023-12-01,G2-5,00ad60fbde,"{'Formation Energy Per Atom': -0.6366, '_fe': -0.655217825052083}"
+2023-12-01,G2-5,00add81cb0,"{'Formation Energy Per Atom': -1.3771, '_fe': -1.405268883641975}"
+2023-12-01,G2-5,00ae5ddbeb,"{'Formation Energy Per Atom': -4.3378, '_fe': -4.340310099404761}"
+2023-12-01,G2-5,00af3e241d,"{'Formation Energy Per Atom': -0.3743, '_fe': -0.41345863519384807}"
+2023-12-01,G2-5,00af3ec296,"{'Formation Energy Per Atom': -0.511, '_fe': -0.5392778542857144}"
+2023-12-01,G2-5,00b01ac08e,"{'Formation Energy Per Atom': -2.3988, '_fe': -2.414299554375}"
+2023-12-01,G2-5,00b042ade9,"{'Formation Energy Per Atom': -0.7844, '_fe': -0.8156220072419025}"
+2023-12-01,G2-5,00b268d3d3,"{'Formation Energy Per Atom': -0.9051, '_fe': -0.908262402339249}"
+2023-12-01,G2-5,00b3f3d6a4,"{'Formation Energy Per Atom': -1.3109, '_fe': -1.3362563975000001}"
+2023-12-01,G2-5,00b94f2819,"{'Formation Energy Per Atom': -1.1314, '_fe': -1.1633920355701757}"
+2023-12-01,G2-8,0076475fa0,"{'Space Group': 'Cmm2', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,010cc33d78,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,03ca1bc072,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,0616d4d68f,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,06ed20ea3a,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,083fef92df,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,08c112c308,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,09cab78f77,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,0a04f22b7e,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,0c50cf88b4,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,0c77572158,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,0c806c8216,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,0d7f34daa6,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,0ee58daf7a,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,0efc146d85,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2023-12-01,G2-8,10b6788b90,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,10d5d67f94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,11457d51cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,11781269b0,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2023-12-01,G2-8,12e2e5e63f,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,142b18d5b4,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,14733112c6,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,14d25f1c04,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,156d827907,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,1659971ab7,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,17ea9db8d0,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,181c8aea39,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,1972084e8a,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,19a9baa7a8,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,19ad8ca1c5,"{'Space Group': 'Cm', 'Point Group': '1', '_pg_of_sg': 'm'}"
+2023-12-01,G2-8,1bf3c53f67,"{'Space Group': 'P-43m', 'Point Group': '-42m', '_pg_of_sg': '-43m'}"
+2023-12-01,G2-8,1c35a68185,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,1ccbf35cad,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,1e4179a0db,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,1eccfb8332,"{'Space Group': 'Cmcm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,1f9df1e5d5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,1fb48b54ff,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,1fb953c698,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,1fbb20af58,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,1fd559defa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,2053934193,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2023-12-01,G2-8,213547a5a3,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,215eceb90c,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,21ddb8d09c,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,21eba0755a,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,223773d95e,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,22e24e3d6d,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,233edd735d,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,24036731c4,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,257deaab78,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,274041184a,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,278ef8eed9,"{'Space Group': 'P-31m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,279e79cca2,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,2830457d06,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,2896edfd85,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,28c467cceb,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,29b9fa7694,"{'Space Group': 'Cm', 'Point Group': '1', '_pg_of_sg': 'm'}"
+2023-12-01,G2-8,29bfa48fdd,"{'Space Group': 'Ima2', 'Point Group': 'm', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,2a82b23d29,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,2b82e0f855,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,2c45d526a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,2e2a9e0caf,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,2e5d163758,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,30655b5d83,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,3068e4be6a,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,309d6c22a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3104a69a87,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3256b461b7,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,33010f61b9,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3384d80ee3,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,339dede51d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3573b0803b,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,35dec813b1,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,35f708431d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2023-12-01,G2-8,37ce372e85,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,3850e706ad,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,386b816437,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,38b72c5d37,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,39a03ca856,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,39e8309cee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,39fed96342,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3a62ce19ea,"{'Space Group': 'Fm-3m', 'Point Group': '-3m', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,3abf3377fd,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,3ba0d498ec,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,3c412a52c7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3dbc7ce7ed,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3e1e4515a8,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3f9b9c714d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,3fe1fd7153,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,4172b6463b,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,4187c80181,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,41c6264853,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,41f3b7182a,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,42dc1c8e98,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,43d5deab96,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,444341b8a0,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,453fb8a313,"{'Space Group': 'Fm-3m', 'Point Group': '-3m', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,45f833c797,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,464466c27c,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,481c0895e5,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,482f2a02b0,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,4868bb0368,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,48f1149dbe,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,4943e80818,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,4991d2fe32,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,49ab500f9a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,4a2f871952,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,4beb212f45,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,4c9a85cc3c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,4f27ac9aaf,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,4f3adcdf0f,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,503259500d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2023-12-01,G2-8,52b08725e3,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,52c7aafa9d,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,53491d63a2,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,541cbf3dfc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,54d55ba8f4,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,54ebf749f3,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5516ca1e85,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,55180fd68e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,55db6345bc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,5618b28ae2,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5868045576,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,59bf7f86cb,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,59d7b74cd5,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,59eb96739c,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5a086aab85,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5c153c9f76,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5d1b1d4cd0,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-12-01,G2-8,5d6a490df4,"{'Space Group': 'R-3m', 'Point Group': '-1', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5d6b07e098,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,5ff87d828b,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,63a08212df,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,63ee659eaa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6419d3b01a,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2023-12-01,G2-8,64858e7798,"{'Space Group': 'I4_1/a', 'Point Group': '-1', '_pg_of_sg': '4/m'}"
+2023-12-01,G2-8,660e52d0e6,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,66668b670d,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-12-01,G2-8,6725257d1b,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6880ccd9ee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,688e5b88d0,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,68980a9b38,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,6923ae8f2d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6a0c5b6051,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6a8a54feb6,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,6aa9542c51,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6ae9539744,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,6c14374581,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6cdba694e3,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,6ddbbf8519,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,6e74e8e495,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,6f007f5e64,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-12-01,G2-8,6fa5e891cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,6fa62f0426,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,7078944bd0,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,70c3eb9080,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,70d7d6b603,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,7129b5dac5,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,71a0dc58b4,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,72e5044c73,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,73889f58e9,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2023-12-01,G2-8,74b46c4761,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,74c6530c4d,"{'Space Group': 'P6_3/mmc', 'Point Group': 'mmm', '_pg_of_sg': '6/mmm'}"
+2023-12-01,G2-8,752511fd50,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,762c9b3f21,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,764188ca94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,776df9a085,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,77a49fb00a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,77c1d8bcb8,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,797efc8783,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,7a254d195d,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,7b3c848aea,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,7b93990870,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,7c04a82207,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,7d01240a27,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,7d2be38215,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,7e776f7d10,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-12-01,G2-8,7ed4bc83e6,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,7f86d495a5,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,7fad8556dd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,8119106059,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,819d74dc2e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,8441bfa907,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,848526479c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,84e86b3c3a,"{'Space Group': 'P-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2023-12-01,G2-8,867bf31b2e,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-12-01,G2-8,8750c733fc,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,8753235593,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2023-12-01,G2-8,87befc63af,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,8802638fa3,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,880fdf958c,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2023-12-01,G2-8,8901455453,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2023-12-01,G2-8,894f7a6be3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,89695ab8fb,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2023-12-01,G2-8,89ef351fe2,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,8a5374aff3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,8abb3aad8d,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2023-12-01,G2-8,8ad9552981,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2023-12-01,G2-8,8b487c43f5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2023-12-01,G2-8,8c22889829,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-5,0001759321,"{'Formation Energy Per Atom': -0.8718, '_fe': -0.8833900178365082}"
+2024-08-21,G2-5,0001803dde,"{'Formation Energy Per Atom': -0.3881, '_fe': -0.3908162520370371}"
+2024-08-21,G2-5,00018c7897,"{'Formation Energy Per Atom': -0.7039, '_fe': -0.7052464962962957}"
+2024-08-21,G2-5,00019facb3,"{'Formation Energy Per Atom': -0.2804, '_fe': -0.2758588791324862}"
+2024-08-21,G2-5,00038f755f,"{'Formation Energy Per Atom': -1.6765, '_fe': -1.7062272070089288}"
+2024-08-21,G2-5,00039db7d5,"{'Formation Energy Per Atom': -1.2578, '_fe': -1.290872324899179}"
+2024-08-21,G2-5,0004fa9334,"{'Formation Energy Per Atom': -0.8446, '_fe': -0.8590779278511896}"
+2024-08-21,G2-5,0005a8f0ed,"{'Formation Energy Per Atom': -1.0377, '_fe': -1.113240762}"
+2024-08-21,G2-5,000647a7c7,"{'Formation Energy Per Atom': -0.6872, '_fe': -0.7624750317846678}"
+2024-08-21,G2-5,00071488d1,"{'Formation Energy Per Atom': -0.8477, '_fe': -0.8508726825917744}"
+2024-08-21,G2-5,000781d28d,"{'Formation Energy Per Atom': -0.5051, '_fe': -0.5268732361262115}"
+2024-08-21,G2-5,0008017d9e,"{'Formation Energy Per Atom': -1.0201, '_fe': -1.035002793083514}"
+2024-08-21,G2-5,0009e629af,"{'Formation Energy Per Atom': -0.5332, '_fe': -0.5448746296296297}"
+2024-08-21,G2-5,000a0b7cb3,"{'Formation Energy Per Atom': -0.6622, '_fe': -0.6745701805208331}"
+2024-08-21,G2-5,000a24e3dd,"{'Formation Energy Per Atom': -0.5903, '_fe': -0.5955587949999996}"
+2024-08-21,G2-5,000a284c64,"{'Formation Energy Per Atom': -0.328, '_fe': -0.32698909527777825}"
+2024-08-21,G2-5,000a3959e9,"{'Formation Energy Per Atom': -0.6008, '_fe': -0.6063060061111109}"
+2024-08-21,G2-5,000ad30f55,"{'Formation Energy Per Atom': -0.4725, '_fe': -0.5276667769808686}"
+2024-08-21,G2-5,000b2a67ca,"{'Formation Energy Per Atom': -1.5782, '_fe': -1.6141145317857135}"
+2024-08-21,G2-5,000b556e59,"{'Formation Energy Per Atom': -3.0885, '_fe': -3.089860822078705}"
+2024-08-21,G2-5,000b6006cb,"{'Formation Energy Per Atom': -0.832, '_fe': -0.8443405339583334}"
+2024-08-21,G2-5,000c71488c,"{'Formation Energy Per Atom': -0.8298, '_fe': -0.8471428274492053}"
+2024-08-21,G2-5,000cb166bb,"{'Formation Energy Per Atom': -0.1386, '_fe': -0.15075780491146537}"
+2024-08-21,G2-5,000d79a0fd,"{'Formation Energy Per Atom': -1.6655, '_fe': -1.6944641626663859}"
+2024-08-21,G2-5,000d9a608b,"{'Formation Energy Per Atom': -0.381, '_fe': -0.41898465305555543}"
+2024-08-21,G2-5,000e1bdf7d,"{'Formation Energy Per Atom': -2.8724, '_fe': -2.875158060277778}"
+2024-08-21,G2-5,000e39bcdd,"{'Formation Energy Per Atom': -1.1365, '_fe': -1.1880886023076924}"
+2024-08-21,G2-5,000fa6264b,"{'Formation Energy Per Atom': -0.7399, '_fe': -0.7473616007520404}"
+2024-08-21,G2-5,00109a09f1,"{'Formation Energy Per Atom': -0.2883, '_fe': -0.29102193416666705}"
+2024-08-21,G2-5,00117ea0a2,"{'Formation Energy Per Atom': -0.6421, '_fe': -0.6451642542187495}"
+2024-08-21,G2-5,0011924db9,"{'Formation Energy Per Atom': -0.6747, '_fe': -0.6870673665104166}"
+2024-08-21,G2-5,00119a6513,"{'Formation Energy Per Atom': -0.2687, '_fe': -0.27273255007227587}"
+2024-08-21,G2-5,0013d39502,"{'Formation Energy Per Atom': -1.5273, '_fe': -1.5645532000000004}"
+2024-08-21,G2-5,001476a38b,"{'Formation Energy Per Atom': -0.5389, '_fe': -0.5512971209375008}"
+2024-08-21,G2-5,00147eeb34,"{'Formation Energy Per Atom': -0.5085, '_fe': -0.5177852943749999}"
+2024-08-21,G2-5,0015ce9370,"{'Formation Energy Per Atom': -1.0662, '_fe': -1.0723287726084143}"
+2024-08-21,G2-5,0015ede2f2,"{'Formation Energy Per Atom': -0.8455, '_fe': -0.8822617960689055}"
+2024-08-21,G2-5,00164528ca,"{'Formation Energy Per Atom': -0.4962, '_fe': -0.5072211094444441}"
+2024-08-21,G2-5,0016aaf6a7,"{'Formation Energy Per Atom': -0.7164, '_fe': -0.7194678767708327}"
+2024-08-21,G2-5,001756dfcf,"{'Formation Energy Per Atom': -0.3276, '_fe': -0.32656832007575853}"
+2024-08-21,G2-5,00185e3d92,"{'Formation Energy Per Atom': -0.7271, '_fe': -0.7410583629687508}"
+2024-08-21,G2-5,00199dfe0d,"{'Formation Energy Per Atom': -1.4403, '_fe': -1.463347111458333}"
+2024-08-21,G2-5,001a6119af,"{'Formation Energy Per Atom': -0.7082, '_fe': -0.7174641634375005}"
+2024-08-21,G2-5,001afe6bfb,"{'Formation Energy Per Atom': -0.4901, '_fe': -0.5343901173036024}"
+2024-08-21,G2-5,001c5d4117,"{'Formation Energy Per Atom': -0.8519, '_fe': -0.8565052844318182}"
+2024-08-21,G2-5,001db18a66,"{'Formation Energy Per Atom': -3.0681, '_fe': -3.0709787799220893}"
+2024-08-21,G2-5,001dcc89df,"{'Formation Energy Per Atom': -3.8597, '_fe': -3.857765898340769}"
+2024-08-21,G2-5,001de430cb,"{'Formation Energy Per Atom': -1.508, '_fe': -1.5202324312881275}"
+2024-08-21,G2-5,001e7a0d7b,"{'Formation Energy Per Atom': -1.4362, '_fe': -1.451116875315657}"
+2024-08-21,G2-5,001ecd2f68,"{'Formation Energy Per Atom': -0.5549, '_fe': -0.5672458753125005}"
+2024-08-21,G2-5,002039be5c,"{'Formation Energy Per Atom': -1.2424, '_fe': -1.2372824673052971}"
+2024-08-21,G2-5,0020430af5,"{'Formation Energy Per Atom': -0.5266, '_fe': -0.5327730071875001}"
+2024-08-21,G2-5,0020d48a1f,"{'Formation Energy Per Atom': -1.1275, '_fe': -1.1390661702439138}"
+2024-08-21,G2-5,0021f87515,"{'Formation Energy Per Atom': -0.6484, '_fe': -0.6593110929705127}"
+2024-08-21,G2-5,00222d9783,"{'Formation Energy Per Atom': -2.655, '_fe': -2.664817321704545}"
+2024-08-21,G2-5,002241c92d,"{'Formation Energy Per Atom': -4.2942, '_fe': -4.2992447672619045}"
+2024-08-21,G2-5,0022e4be59,"{'Formation Energy Per Atom': -1.4602, '_fe': -1.4878352660606062}"
+2024-08-21,G2-5,0023476fdb,"{'Formation Energy Per Atom': -0.3, '_fe': -0.3191858628469241}"
+2024-08-21,G2-5,00236161c1,"{'Formation Energy Per Atom': -0.1692, '_fe': -0.18549560216410357}"
+2024-08-21,G2-5,0023a90dab,"{'Formation Energy Per Atom': -2.0226, '_fe': -2.027964262045454}"
+2024-08-21,G2-5,00241debcc,"{'Formation Energy Per Atom': -1.395, '_fe': -1.4579755675000001}"
+2024-08-21,G2-5,0024758e5b,"{'Formation Energy Per Atom': -2.201, '_fe': -2.2152884819318177}"
+2024-08-21,G2-5,002518369b,"{'Formation Energy Per Atom': -1.3406, '_fe': -1.3683400872580642}"
+2024-08-21,G2-5,00253a29f8,"{'Formation Energy Per Atom': -0.6355, '_fe': -0.645887614886189}"
+2024-08-21,G2-5,002564ca4a,"{'Formation Energy Per Atom': -0.2538, '_fe': -0.26124707075204157}"
+2024-08-21,G2-5,0026531c5d,"{'Formation Energy Per Atom': -1.9726, '_fe': -2.0285513727777778}"
+2024-08-21,G2-5,002706a7cc,"{'Formation Energy Per Atom': -1.3777, '_fe': -1.4236209218612856}"
+2024-08-21,G2-5,0027442336,"{'Formation Energy Per Atom': -0.7309, '_fe': -0.7403435194419902}"
+2024-08-21,G2-5,0027d60140,"{'Formation Energy Per Atom': -2.8093, '_fe': -2.8143889551261894}"
+2024-08-21,G2-5,0027e0b99c,"{'Formation Energy Per Atom': -0.3992, '_fe': -0.41550703195576943}"
+2024-08-21,G2-5,0028ad7b26,"{'Formation Energy Per Atom': -4.0505, '_fe': -4.048193344450502}"
+2024-08-21,G2-5,00292b1805,"{'Formation Energy Per Atom': -1.8599, '_fe': -1.9078431905476192}"
+2024-08-21,G2-5,0029f29b5d,"{'Formation Energy Per Atom': -0.1521, '_fe': -0.16037385833333376}"
+2024-08-21,G2-5,002a24902e,"{'Formation Energy Per Atom': -1.0365, '_fe': -1.0529985725000002}"
+2024-08-21,G2-5,002aab3768,"{'Formation Energy Per Atom': -0.5714, '_fe': -0.5807277341666666}"
+2024-08-21,G2-5,002bfa76bf,"{'Formation Energy Per Atom': -0.7825, '_fe': -0.8346389876080327}"
+2024-08-21,G2-5,002bfab9a2,"{'Formation Energy Per Atom': -1.3426, '_fe': -1.3703852664516132}"
+2024-08-21,G2-5,002d59eae3,"{'Formation Energy Per Atom': -0.6987, '_fe': -0.7173150303125002}"
+2024-08-21,G2-5,002ddeca76,"{'Formation Energy Per Atom': -1.5121, '_fe': -1.5397301445454543}"
+2024-08-21,G2-5,002f783acd,"{'Formation Energy Per Atom': -1.5982, '_fe': -1.6521115966379312}"
+2024-08-21,G2-5,002fd97a2b,"{'Formation Energy Per Atom': -0.5661, '_fe': -0.569541123017619}"
+2024-08-21,G2-5,00307ed1d2,"{'Formation Energy Per Atom': -1.6846, '_fe': -1.7171861799733172}"
+2024-08-21,G2-5,00307f6728,"{'Formation Energy Per Atom': -0.3346, '_fe': -0.32780084138462534}"
+2024-08-21,G2-5,0030837de4,"{'Formation Energy Per Atom': -0.7063, '_fe': -0.712784174282308}"
+2024-08-21,G2-5,0031212234,"{'Formation Energy Per Atom': -0.6072, '_fe': -0.6195631700000002}"
+2024-08-21,G2-5,00316e151b,"{'Formation Energy Per Atom': -1.0868, '_fe': -1.112613254027778}"
+2024-08-21,G2-5,00326226f5,"{'Formation Energy Per Atom': -0.283, '_fe': -0.2992870345946586}"
+2024-08-21,G2-5,0032baf733,"{'Formation Energy Per Atom': -0.6096, '_fe': -0.6075279068303151}"
+2024-08-21,G2-5,0032c7486e,"{'Formation Energy Per Atom': -0.3887, '_fe': -0.3914289500000005}"
+2024-08-21,G2-5,0033416f3c,"{'Formation Energy Per Atom': -1.6319, '_fe': -1.639420930871212}"
+2024-08-21,G2-5,003444d918,"{'Formation Energy Per Atom': -0.4498, '_fe': -0.4538625211833865}"
+2024-08-21,G2-5,00358e61a5,"{'Formation Energy Per Atom': -1.4088, '_fe': -1.4377014648333333}"
+2024-08-21,G2-5,0035d904a7,"{'Formation Energy Per Atom': -1.4455, '_fe': -1.482818531666667}"
+2024-08-21,G2-5,0035ff6a38,"{'Formation Energy Per Atom': -1.4985, '_fe': -1.526651418240741}"
+2024-08-21,G2-5,0036ce48a2,"{'Formation Energy Per Atom': -2.1278, '_fe': -2.1420905028409094}"
+2024-08-21,G2-5,0038388f9d,"{'Formation Energy Per Atom': -0.7504, '_fe': -0.7628344087499999}"
+2024-08-21,G2-5,003898fc6c,"{'Formation Energy Per Atom': -1.5502, '_fe': -1.5558131748333333}"
+2024-08-21,G2-5,003909490c,"{'Formation Energy Per Atom': -0.6271, '_fe': -0.6303989345022653}"
+2024-08-21,G2-5,003d80e4dc,"{'Formation Energy Per Atom': -0.5742, '_fe': -0.5846130053028566}"
+2024-08-21,G2-5,003d93e0e0,"{'Formation Energy Per Atom': -1.7235, '_fe': -1.7498328279446413}"
+2024-08-21,G2-5,003da577c3,"{'Formation Energy Per Atom': -1.0556, '_fe': -1.0724989708333332}"
+2024-08-21,G2-5,003de479e3,"{'Formation Energy Per Atom': -1.1902, '_fe': -1.2573063467499999}"
+2024-08-21,G2-5,003e2e6b87,"{'Formation Energy Per Atom': -0.7747, '_fe': -0.8209814476423247}"
+2024-08-21,G2-5,003ebb1930,"{'Formation Energy Per Atom': -0.6833, '_fe': -0.6861626959869054}"
+2024-08-21,G2-5,003f8ebd3e,"{'Formation Energy Per Atom': -1.5203, '_fe': -1.5345436407499988}"
+2024-08-21,G2-5,00406b41d7,"{'Formation Energy Per Atom': -0.5085, '_fe': -0.5411247257633912}"
+2024-08-21,G2-5,0041119ed2,"{'Formation Energy Per Atom': -0.6842, '_fe': -0.7102455238821417}"
+2024-08-21,G2-5,0041921ec8,"{'Formation Energy Per Atom': -0.7409, '_fe': -0.7524744495031747}"
+2024-08-21,G2-5,0041f5f4de,"{'Formation Energy Per Atom': -0.4149, '_fe': -0.4133417934246959}"
+2024-08-21,G2-5,00439176ec,"{'Formation Energy Per Atom': -0.5918, '_fe': -0.5979986556250001}"
+2024-08-21,G2-5,00442e42c4,"{'Formation Energy Per Atom': -0.6896, '_fe': -0.6965837791463476}"
+2024-08-21,G2-5,00450ca224,"{'Formation Energy Per Atom': -1.6106, '_fe': -1.6382621355303024}"
+2024-08-21,G2-5,0045503622,"{'Formation Energy Per Atom': -2.6944, '_fe': -2.7047615046590905}"
+2024-08-21,G2-5,0045bb1a40,"{'Formation Energy Per Atom': -1.7464, '_fe': -1.7539403519318184}"
+2024-08-21,G2-5,0045e50411,"{'Formation Energy Per Atom': -0.6985, '_fe': -0.7100362611698401}"
+2024-08-21,G2-5,0047530a66,"{'Formation Energy Per Atom': -0.8576, '_fe': -0.8606226030750408}"
+2024-08-21,G2-5,0047a99834,"{'Formation Energy Per Atom': -0.9633, '_fe': -0.9720455363380948}"
+2024-08-21,G2-5,004826e03c,"{'Formation Energy Per Atom': -0.7513, '_fe': -0.7611263155067952}"
+2024-08-21,G2-5,0049838117,"{'Formation Energy Per Atom': -0.5478, '_fe': -0.5602173700000002}"
+2024-08-21,G2-5,0049d525c4,"{'Formation Energy Per Atom': -1.9164, '_fe': -1.9332171120000006}"
+2024-08-21,G2-5,004a459f42,"{'Formation Energy Per Atom': -0.6803, '_fe': -0.7323507110976154}"
+2024-08-21,G2-5,004b99d5e3,"{'Formation Energy Per Atom': -0.5095, '_fe': -0.5135767444472753}"
+2024-08-21,G2-5,004ba477c3,"{'Formation Energy Per Atom': -0.0906, '_fe': -0.11344507877855155}"
+2024-08-21,G2-5,004bc9a066,"{'Formation Energy Per Atom': -0.65, '_fe': -0.6623974578125003}"
+2024-08-21,G2-5,004cbb39ca,"{'Formation Energy Per Atom': -0.4788, '_fe': -0.4849491058333335}"
+2024-08-21,G2-5,004ccbf0eb,"{'Formation Energy Per Atom': -0.3232, '_fe': -0.31921853474039746}"
+2024-08-21,G2-5,004d728350,"{'Formation Energy Per Atom': -1.684, '_fe': -1.7450819661363637}"
+2024-08-21,G2-5,004e34544c,"{'Formation Energy Per Atom': -0.7848, '_fe': -0.7957759975}"
+2024-08-21,G2-5,004eeb56c6,"{'Formation Energy Per Atom': -0.2262, '_fe': -0.23024047132227565}"
+2024-08-21,G2-5,005159625b,"{'Formation Energy Per Atom': -1.5108, '_fe': -1.5412027940833333}"
+2024-08-21,G2-5,00519dd150,"{'Formation Energy Per Atom': -0.4568, '_fe': -0.4608446425722755}"
+2024-08-21,G2-5,00522e9763,"{'Formation Energy Per Atom': -0.5828, '_fe': -0.5814059684741544}"
+2024-08-21,G2-5,0052ff390a,"{'Formation Energy Per Atom': -0.6862, '_fe': -0.7047760521874995}"
+2024-08-21,G2-5,0053404f53,"{'Formation Energy Per Atom': -0.7715, '_fe': -0.7742974120370371}"
+2024-08-21,G2-5,0053c3f6a1,"{'Formation Energy Per Atom': -0.6187, '_fe': -0.6310980368749997}"
+2024-08-21,G2-5,0053f04a2d,"{'Formation Energy Per Atom': -1.7532, '_fe': -1.7848479508911637}"
+2024-08-21,G2-5,00549fa710,"{'Formation Energy Per Atom': -0.5428, '_fe': -0.6161774261718747}"
+2024-08-21,G2-5,0054e1c34f,"{'Formation Energy Per Atom': -0.2782, '_fe': -0.2944947776502147}"
+2024-08-21,G2-5,005625b22b,"{'Formation Energy Per Atom': -0.6003, '_fe': -0.6247306084589135}"
+2024-08-21,G2-5,00564188fe,"{'Formation Energy Per Atom': -1.8247, '_fe': -1.8786531871756975}"
+2024-08-21,G2-5,005657bd88,"{'Formation Energy Per Atom': -0.5037, '_fe': -0.5118101971631985}"
+2024-08-21,G2-5,0056830818,"{'Formation Energy Per Atom': -0.7087, '_fe': -0.7159739490154351}"
+2024-08-21,G2-5,0056e892f1,"{'Formation Energy Per Atom': -0.971, '_fe': -0.9872721736224358}"
+2024-08-21,G2-5,0057ba0738,"{'Formation Energy Per Atom': -0.5692, '_fe': -0.5815651817187497}"
+2024-08-21,G2-5,00587ef515,"{'Formation Energy Per Atom': -1.6743, '_fe': -1.730285454189815}"
+2024-08-21,G2-5,00589f6456,"{'Formation Energy Per Atom': -0.6973, '_fe': -0.7096796884374994}"
+2024-08-21,G2-5,0058c43aa6,"{'Formation Energy Per Atom': -0.1565, '_fe': -0.1728472759500228}"
+2024-08-21,G2-5,0059870a20,"{'Formation Energy Per Atom': -0.3817, '_fe': -0.3858165385097762}"
+2024-08-21,G2-5,005a3f7298,"{'Formation Energy Per Atom': -1.8295, '_fe': -1.8798234891166665}"
+2024-08-21,G2-5,005a89e99a,"{'Formation Energy Per Atom': -0.6729, '_fe': -0.6838267124149581}"
+2024-08-21,G2-5,005a97218c,"{'Formation Energy Per Atom': -0.3463, '_fe': -0.3587772422215548}"
+2024-08-21,G2-5,005ac14e63,"{'Formation Energy Per Atom': -1.5953, '_fe': -1.651196066091954}"
+2024-08-21,G2-5,005b3a5c29,"{'Formation Energy Per Atom': -1.0102, '_fe': -1.0223173529166667}"
+2024-08-21,G2-5,005beac53e,"{'Formation Energy Per Atom': -2.2238, '_fe': -2.27624592796875}"
+2024-08-21,G2-5,005c11c5a7,"{'Formation Energy Per Atom': -1.6802, '_fe': -1.7361331075000004}"
+2024-08-21,G2-5,005d483246,"{'Formation Energy Per Atom': -0.738, '_fe': -0.7547540130000001}"
+2024-08-21,G2-5,005e23eeab,"{'Formation Energy Per Atom': -0.8695, '_fe': -0.8839283943326706}"
+2024-08-21,G2-5,005e260c17,"{'Formation Energy Per Atom': -0.9916, '_fe': -1.0009592504166664}"
+2024-08-21,G2-5,005f0f3b3b,"{'Formation Energy Per Atom': -0.51, '_fe': -0.5140348871556094}"
+2024-08-21,G2-5,005fa66b0b,"{'Formation Energy Per Atom': -1.4396, '_fe': -1.4700155372500003}"
+2024-08-21,G2-5,005fe3c7c9,"{'Formation Energy Per Atom': -0.3301, '_fe': -0.3366338427413682}"
+2024-08-21,G2-5,0060891fe0,"{'Formation Energy Per Atom': -1.4185, '_fe': -1.4662756134663384}"
+2024-08-21,G2-5,006126b84f,"{'Formation Energy Per Atom': -0.8365, '_fe': -0.8732381934218468}"
+2024-08-21,G2-5,00643ed9b9,"{'Formation Energy Per Atom': -0.6531, '_fe': -0.6762728245619035}"
+2024-08-21,G2-5,0064955e4c,"{'Formation Energy Per Atom': -0.3674, '_fe': -0.37439493749999997}"
+2024-08-21,G2-5,0064b889e2,"{'Formation Energy Per Atom': -0.5385, '_fe': -0.5507525853563017}"
+2024-08-21,G2-5,0065492a8f,"{'Formation Energy Per Atom': -1.1943, '_fe': -1.2167655015277776}"
+2024-08-21,G2-5,006563e26a,"{'Formation Energy Per Atom': -0.3715, '_fe': -0.3911221003469237}"
+2024-08-21,G2-5,00657f1af4,"{'Formation Energy Per Atom': -0.4007, '_fe': -0.4088236143112181}"
+2024-08-21,G2-5,0065b19261,"{'Formation Energy Per Atom': -0.7195, '_fe': -0.7256905549999999}"
+2024-08-21,G2-5,0066345a3c,"{'Formation Energy Per Atom': -0.7474, '_fe': -0.7498834339285716}"
+2024-08-21,G2-5,0066638234,"{'Formation Energy Per Atom': -2.5043, '_fe': -2.5098022843055556}"
+2024-08-21,G2-5,00671891bf,"{'Formation Energy Per Atom': -2.0393, '_fe': -2.085066723712121}"
+2024-08-21,G2-5,0067517c87,"{'Formation Energy Per Atom': -0.5937, '_fe': -0.5922652361348467}"
+2024-08-21,G2-5,00675bd0c4,"{'Formation Energy Per Atom': -1.5143, '_fe': -1.550299727023809}"
+2024-08-21,G2-5,00676e7020,"{'Formation Energy Per Atom': -2.5496, '_fe': -2.559207295384965}"
+2024-08-21,G2-5,00687b0440,"{'Formation Energy Per Atom': -1.6711, '_fe': -1.7027647435937499}"
+2024-08-21,G2-5,00698e89c9,"{'Formation Energy Per Atom': -0.7267, '_fe': -0.7250679563884943}"
+2024-08-21,G2-5,006b021646,"{'Formation Energy Per Atom': -0.648, '_fe': -0.6569514949999997}"
+2024-08-21,G2-5,006b77c7e0,"{'Formation Energy Per Atom': -0.8638, '_fe': -0.8627808101540803}"
+2024-08-21,G2-5,006c13aae6,"{'Formation Energy Per Atom': -0.8326, '_fe': -0.8369633541666666}"
+2024-08-21,G2-5,006d03298e,"{'Formation Energy Per Atom': -0.5405, '_fe': -0.5394816996404348}"
+2024-08-21,G2-5,006d9baf88,"{'Formation Energy Per Atom': -0.7639, '_fe': -0.7914759574074076}"
+2024-08-21,G2-5,006ed54a1e,"{'Formation Energy Per Atom': -3.4391, '_fe': -3.4425456197368423}"
+2024-08-21,G2-5,006fdd5e31,"{'Formation Energy Per Atom': -0.6058, '_fe': -0.6227890700000005}"
+2024-08-21,G2-5,006ffab51b,"{'Formation Energy Per Atom': -1.9896, '_fe': -2.0397508125346677}"
+2024-08-21,G2-5,007010de0c,"{'Formation Energy Per Atom': -3.7385, '_fe': -3.7425457305681817}"
+2024-08-21,G2-5,0070e9da33,"{'Formation Energy Per Atom': -0.3263, '_fe': -0.334495844380663}"
+2024-08-21,G2-5,00714d938f,"{'Formation Energy Per Atom': -0.7265, '_fe': -0.738852963437501}"
+2024-08-21,G2-5,00717f8b0b,"{'Formation Energy Per Atom': -1.4972, '_fe': -1.5511608340804597}"
+2024-08-21,G2-5,00721298cb,"{'Formation Energy Per Atom': -0.5803, '_fe': -0.5911129921875}"
+2024-08-21,G2-5,00726c5e22,"{'Formation Energy Per Atom': -0.2443, '_fe': -0.24836752812783125}"
+2024-08-21,G2-5,00731c6376,"{'Formation Energy Per Atom': -0.6467, '_fe': -0.6568248067500001}"
+2024-08-21,G2-5,00731e180b,"{'Formation Energy Per Atom': -0.3558, '_fe': -0.39491868134404484}"
+2024-08-21,G2-5,0073209c48,"{'Formation Energy Per Atom': -0.6766, '_fe': -0.6776988979737683}"
+2024-08-21,G2-5,00738babd8,"{'Formation Energy Per Atom': -0.5843, '_fe': -0.5832824782978423}"
+2024-08-21,G2-5,0074facbfc,"{'Formation Energy Per Atom': -0.7569, '_fe': -0.7666562368401287}"
+2024-08-21,G2-5,0075ac7348,"{'Formation Energy Per Atom': -2.2528, '_fe': -2.3066989266995073}"
+2024-08-21,G2-5,0076c21c0a,"{'Formation Energy Per Atom': -1.4703, '_fe': -1.5000828823529413}"
+2024-08-21,G2-5,0077861fa5,"{'Formation Energy Per Atom': -1.653, '_fe': -1.6628055255681808}"
+2024-08-21,G2-8,0076475fa0,"{'Space Group': 'Cmm2', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,0363e08bff,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-08-21,G2-8,03ca1bc072,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,054e88eecb,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,0616d4d68f,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,08228a557c,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,083fef92df,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,09cab78f77,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,0a04f22b7e,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,0bf6b19c6f,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,0d7f34daa6,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,0ee58daf7a,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,0efc146d85,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-08-21,G2-8,0f28fb8efa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,10d5d67f94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,11457d51cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,1189069384,"{'Space Group': 'P312', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-08-21,G2-8,14d25f1c04,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,156d827907,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,1659971ab7,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,17ea9db8d0,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,194a4446d8,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,1e4179a0db,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,1eccfb8332,"{'Space Group': 'Cmcm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,1f11f97767,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,1f5c00f236,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2024-08-21,G2-8,1f9df1e5d5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,1fbb20af58,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,1fd559defa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,2053934193,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-08-21,G2-8,213547a5a3,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,21ddb8d09c,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,21eba0755a,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,22e24e3d6d,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,233edd735d,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,24036731c4,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,279e79cca2,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,2896edfd85,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,29b9fa7694,"{'Space Group': 'Cm', 'Point Group': '1', '_pg_of_sg': 'm'}"
+2024-08-21,G2-8,29bfa48fdd,"{'Space Group': 'Ima2', 'Point Group': 'm', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,2a82b23d29,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,2adfe3a14e,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,2af42fc0da,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,2c45d526a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,2e2a9e0caf,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,2ec82f0057,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,30655b5d83,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,3068e4be6a,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,309d6c22a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,3104a69a87,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,339dede51d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,3573b0803b,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,35f708431d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2024-08-21,G2-8,37a3009be1,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,37ce372e85,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,3850e706ad,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,39e8309cee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,39fed96342,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,3ad7c0cebb,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,3ba0d498ec,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,3dbc7ce7ed,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,3ef5f8382c,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,3f1942d9f4,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,3fe1fd7153,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,40c8c19b69,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,4172b6463b,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,41c6264853,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,41f3b7182a,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,42135d42d2,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,42580eb217,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,42c4343a30,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,42cf86ff87,"{'Space Group': 'P6/mmm', 'Point Group': 'mmm', '_pg_of_sg': '6/mmm'}"
+2024-08-21,G2-8,43d5deab96,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,444341b8a0,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,453fb8a313,"{'Space Group': 'Fm-3m', 'Point Group': '-3m', '_pg_of_sg': 'm-3m'}"
+2024-08-21,G2-8,45f833c797,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,464466c27c,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,482a37d5f5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,4868bb0368,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,4943e80818,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,4991d2fe32,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,49ab500f9a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,4beb212f45,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,4c9a85cc3c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,4f27ac9aaf,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,503259500d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2024-08-21,G2-8,5266702653,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,52b08725e3,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,52c7aafa9d,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,541cbf3dfc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,54d55ba8f4,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,54ebf749f3,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,5516ca1e85,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,55180fd68e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,55db6345bc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,55f6327160,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,5618b28ae2,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,568c80f9cb,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,59d7b74cd5,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,59eb96739c,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,5c153c9f76,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,5d1b1d4cd0,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-08-21,G2-8,5d6b07e098,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,633b616b81,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-08-21,G2-8,63a08212df,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,63ee659eaa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,6419d3b01a,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,654b17bc63,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-08-21,G2-8,65632bc020,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,660e52d0e6,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,66668b670d,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-08-21,G2-8,66ed0d8cc3,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,6871cf076a,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,6880ccd9ee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,688e5b88d0,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,68980a9b38,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,6923ae8f2d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,6c7fd50d98,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,6ddbbf8519,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,6f5cd13610,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,6f74412d6f,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,6fa5e891cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,707667df2c,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,70bb2c8322,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,70c3eb9080,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,70d7d6b603,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,7129b5dac5,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,717d753789,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,722a3ca77f,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,722d9a7f98,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,72e5044c73,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,73889f58e9,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-08-21,G2-8,74b46c4761,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,752511fd50,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,762c9b3f21,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,764188ca94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,77a49fb00a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,786e5e78dc,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,797efc8783,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,7a254d195d,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,7b76d7625b,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,7b93990870,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,7c04a82207,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,7e2a820caa,"{'Space Group': 'I4/mmm', 'Point Group': '-1', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,7ed4bc83e6,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,7fad8556dd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,8119106059,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-08-21,G2-8,848526479c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,84e86b3c3a,"{'Space Group': 'P-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-08-21,G2-8,8750c733fc,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,8753235593,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,87befc63af,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,894f7a6be3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-08-21,G2-8,89695ab8fb,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,8a5374aff3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-08-21,G2-8,8a54878fb1,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-08-21,G2-8,8c22889829,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,8dda2641cc,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-08-21,G2-8,8eea0dd8fb,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-08-21,G2-8,8fafe2feae,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,90dbcee8cf,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,9220605906,"{'Space Group': 'Amm2', 'Point Group': 'm', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,95b7015a36,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,95c6ed7688,"{'Space Group': 'P-6m2', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,9661ed3f8d,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-08-21,G2-8,978caf7a1a,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,9938713107,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,9c7d64ad57,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,9c80907cdf,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,9cad4d2776,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,9cde2b662a,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,9e143e25d7,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,9eb25eec76,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,9f8f6bda6d,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,9ff1db4aad,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,a08bd70e84,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,a43edd021d,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-08-21,G2-8,a4573fd673,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,a46820d3fa,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,a4f396c0d1,"{'Space Group': 'P-31m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,a5850e049e,"{'Space Group': 'P4/nmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,aa7943cbab,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,ac4ff95d12,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,acc301a72b,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,ace45748e7,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-08-21,G2-8,aefc54759f,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-08-21,G2-8,af242611a6,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,af2efe4ab0,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,af494f454d,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-08-21,G2-8,b08be50735,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-08-21,G2-8,b30cf3a868,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,b3405efe77,"{'Space Group': 'P-6m2', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-08-21,G2-8,b556c0415a,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,b56d2bb666,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,b7295ad89f,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,b99a7219f2,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-08-21,G2-8,bb49145315,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-08-21,G2-8,bb8da7168b,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,bdd3ee1af1,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-08-21,G2-8,be7dad9d61,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,0076475fa0,"{'Space Group': 'Cmm2', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,0363e08bff,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-12-09,G2-8,03ca1bc072,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,054e88eecb,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,0616d4d68f,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,08228a557c,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,083fef92df,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,089532491a,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,0a04f22b7e,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,0bf6b19c6f,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,0d7f34daa6,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,0ee58daf7a,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,0efc146d85,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-12-09,G2-8,0f28fb8efa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,10d5d67f94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,11457d51cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,1189069384,"{'Space Group': 'P312', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-12-09,G2-8,12df42577a,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,14d25f1c04,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,156d827907,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,1659971ab7,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,17ea9db8d0,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,194a4446d8,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,1c286bea78,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,1e4179a0db,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,1eccfb8332,"{'Space Group': 'Cmcm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,1f11f97767,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,1f5c00f236,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2024-12-09,G2-8,1f9df1e5d5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,1fbb20af58,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,1fd559defa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,2053934193,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-12-09,G2-8,213547a5a3,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,21ddb8d09c,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,21eba0755a,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,22e24e3d6d,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,233edd735d,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,24036731c4,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,257deaab78,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,279e79cca2,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,2896edfd85,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,29b9fa7694,"{'Space Group': 'Cm', 'Point Group': '1', '_pg_of_sg': 'm'}"
+2024-12-09,G2-8,29bfa48fdd,"{'Space Group': 'Ima2', 'Point Group': 'm', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,2a82b23d29,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,2adfe3a14e,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,2af42fc0da,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,2c45d526a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,2d82f2b7d9,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,2e128cd6e2,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,2e2a9e0caf,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,2ec82f0057,"{'Space Group': 'P4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,30655b5d83,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,3068e4be6a,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,309d6c22a7,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,3104a69a87,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,339dede51d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,3573b0803b,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,35f708431d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2024-12-09,G2-8,37a3009be1,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,37ce372e85,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,3850e706ad,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,39e8309cee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,39fed96342,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,3ad7c0cebb,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,3ba0d498ec,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,3dbc7ce7ed,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,3ef5f8382c,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,3f1942d9f4,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,3fe1fd7153,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,40c8c19b69,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,4172b6463b,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,41c6264853,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,41f3b7182a,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,42135d42d2,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,42580eb217,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,42c4343a30,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,42cf86ff87,"{'Space Group': 'P6/mmm', 'Point Group': 'mmm', '_pg_of_sg': '6/mmm'}"
+2024-12-09,G2-8,43d5deab96,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,453fb8a313,"{'Space Group': 'Fm-3m', 'Point Group': '-3m', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,45f833c797,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,464466c27c,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,467439ae96,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,482a37d5f5,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,4868bb0368,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,48a9119492,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-12-09,G2-8,4943e80818,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,4991d2fe32,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,49ab500f9a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,4beb212f45,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,4c9a85cc3c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,4f27ac9aaf,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,503259500d,"{'Space Group': 'P-42m', 'Point Group': '222', '_pg_of_sg': '-42m'}"
+2024-12-09,G2-8,5266702653,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,52b08725e3,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,52c7aafa9d,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,541cbf3dfc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,5471c33aee,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,54d55ba8f4,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,54ebf749f3,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,5516ca1e85,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,55180fd68e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,55db6345bc,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,55f6327160,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,5618b28ae2,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,568c80f9cb,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,59d7b74cd5,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,59eb96739c,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,5c153c9f76,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,5d1b1d4cd0,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-12-09,G2-8,5d6b07e098,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,633b616b81,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,63a08212df,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,63ee659eaa,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,6419d3b01a,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,654b17bc63,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-12-09,G2-8,654cef661a,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,65632bc020,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,660e52d0e6,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,66668b670d,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-12-09,G2-8,66ed0d8cc3,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,6725257d1b,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,6880ccd9ee,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,688e5b88d0,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,68980a9b38,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,6923ae8f2d,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,6c7fd50d98,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,6ddbbf8519,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,6f5cd13610,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,6f74412d6f,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,6fa5e891cd,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,70090056f5,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,70bb2c8322,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,70c3eb9080,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,70d7d6b603,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,7129b5dac5,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,717d753789,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,722a3ca77f,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,72e5044c73,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,73889f58e9,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-12-09,G2-8,74b46c4761,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,752511fd50,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,762c9b3f21,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,764188ca94,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,77a49fb00a,"{'Space Group': 'Immm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,786e5e78dc,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,797efc8783,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,7a254d195d,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,7b04b181da,"{'Space Group': 'P6/mmm', 'Point Group': 'mmm', '_pg_of_sg': '6/mmm'}"
+2024-12-09,G2-8,7b76d7625b,"{'Space Group': 'P-31c', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,7b93990870,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,7c04a82207,"{'Space Group': 'R-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,7dd8a5b405,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,7e2a820caa,"{'Space Group': 'I4/mmm', 'Point Group': '-1', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,7ed4bc83e6,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,8119106059,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,819d74dc2e,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,848526479c,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,84e86b3c3a,"{'Space Group': 'P-3', 'Point Group': '-1', '_pg_of_sg': '-3'}"
+2024-12-09,G2-8,86cf77ab65,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,8753235593,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,87befc63af,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,8901455453,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,894f7a6be3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,89695ab8fb,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,8a5374aff3,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,8a54878fb1,"{'Space Group': 'P321', 'Point Group': '2', '_pg_of_sg': '32'}"
+2024-12-09,G2-8,8abb3aad8d,"{'Space Group': 'Fm-3m', 'Point Group': '4/mmm', '_pg_of_sg': 'm-3m'}"
+2024-12-09,G2-8,8c22889829,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,8dda2641cc,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-12-09,G2-8,8eea0dd8fb,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-12-09,G2-8,8fafe2feae,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,90dbcee8cf,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,9220605906,"{'Space Group': 'Amm2', 'Point Group': 'm', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,95b7015a36,"{'Space Group': 'R-3m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,9661ed3f8d,"{'Space Group': 'C2/m', 'Point Group': '-1', '_pg_of_sg': '2/m'}"
+2024-12-09,G2-8,978caf7a1a,"{'Space Group': 'I4mm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,9938713107,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,9c7d64ad57,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,9c80907cdf,"{'Space Group': 'I4/mmm', 'Point Group': '2/m', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,9cad4d2776,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,9cde2b662a,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,9e143e25d7,"{'Space Group': 'P4_2/mnm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,9eb25eec76,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,9f8f6bda6d,"{'Space Group': 'I4/mmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,9ff1db4aad,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,a08bd70e84,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,a43edd021d,"{'Space Group': 'P4_2nm', 'Point Group': 'mm2', '_pg_of_sg': '4mm'}"
+2024-12-09,G2-8,a4573fd673,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,a46820d3fa,"{'Space Group': 'P-62m', 'Point Group': 'mm2', '_pg_of_sg': '-6m2'}"
+2024-12-09,G2-8,a4f396c0d1,"{'Space Group': 'P-31m', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,a5850e049e,"{'Space Group': 'P4/nmm', 'Point Group': 'mmm', '_pg_of_sg': '4/mmm'}"
+2024-12-09,G2-8,a5c5d29009,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,a7dd96dd70,"{'Space Group': 'Cmmm', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,aa7943cbab,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,ac4ff95d12,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,aca38d78e0,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,acc301a72b,"{'Space Group': 'P-3m1', 'Point Group': '2/m', '_pg_of_sg': '-3m'}"
+2024-12-09,G2-8,ace45748e7,"{'Space Group': 'Imma', 'Point Group': '2/m', '_pg_of_sg': 'mmm'}"
+2024-12-09,G2-8,ae1665f239,"{'Space Group': 'Cmc2_1', 'Point Group': '2', '_pg_of_sg': 'mm2'}"
+2024-12-09,G2-8,aefc54759f,"{'Space Group': 'P-4', 'Point Group': '2', '_pg_of_sg': '-4'}"
+2024-12-09,G4-1,022add7502,"{'rho': 0.594504, 'pair': 'Ce-Mn', 'dmin': 2.104544, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,0c848a55f1,"{'rho': 0.588666, 'pair': 'Ce-Mn', 'dmin': 2.083876, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,0feacec0de,"{'rho': 0.594275, 'pair': 'Ce-Fe', 'dmin': 2.056191, 'dmin_pair': 'Ce-Fe'}"
+2024-12-09,G4-1,1c404ce5af,"{'rho': 0.594511, 'pair': 'Ce-Mn', 'dmin': 2.104567, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,2266f70e24,"{'rho': 0.595735, 'pair': 'Ce-Mn', 'dmin': 2.108903, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,38dea10f14,"{'rho': 0.594319, 'pair': 'Ce-Mn', 'dmin': 2.103888, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,3bec7a89bd,"{'rho': 0.590345, 'pair': 'Ce-Mn', 'dmin': 2.089822, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,444aacbfb4,"{'rho': 0.59788, 'pair': 'Ce-Mn', 'dmin': 2.116496, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,4478f4935a,"{'rho': 0.585823, 'pair': 'Ce-Mn', 'dmin': 2.073812, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,4f9f196c71,"{'rho': 0.591493, 'pair': 'Ce-Mn', 'dmin': 2.093885, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,566d0fdb1c,"{'rho': 0.597648, 'pair': 'Ce-Mn', 'dmin': 2.115675, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,5c82a60711,"{'rho': 0.599764, 'pair': 'Ce-Mn', 'dmin': 2.123165, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,68b08d561a,"{'rho': 0.594255, 'pair': 'Ce-Mn', 'dmin': 2.103664, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,68d158e431,"{'rho': 0.586146, 'pair': 'Ce-Mn', 'dmin': 2.074957, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,697cf10f79,"{'rho': 0.596455, 'pair': 'Ce-Mn', 'dmin': 2.111452, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,8e74599104,"{'rho': 0.593955, 'pair': 'Ce-Mn', 'dmin': 2.102602, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,9d649b0bae,"{'rho': 0.594885, 'pair': 'Ce-Mn', 'dmin': 2.105894, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,ba6ca3fe4f,"{'rho': 0.598341, 'pair': 'Ce-Mn', 'dmin': 2.118127, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,c0a8d22027,"{'rho': 0.596474, 'pair': 'Ce-Mn', 'dmin': 2.111517, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,ca5549f35f,"{'rho': 0.592393, 'pair': 'Ce-Mn', 'dmin': 2.09707, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,de928652e9,"{'rho': 0.593804, 'pair': 'Ce-Mn', 'dmin': 2.102066, 'dmin_pair': 'Ce-Mn'}"
+2024-12-09,G4-1,f1c1c70740,"{'rho': 0.583625, 'pair': 'Ce-Mn', 'dmin': 2.066032, 'dmin_pair': 'Ce-Mn'}"

@@ -26,7 +26,7 @@ def build(versions: dict, r2: pd.DataFrame, cif: pd.DataFrame | None, g3_excepti
         df[f"in_{label}"] = df["material_id"].isin(set(versions[label]["MaterialId"]))
     df["on_hull_pbe"] = df["e_above_hull_all"] <= T.ON_HULL
     df["within_1mev_pbe"] = df["e_above_hull_all"] <= T.WITHIN_1MEV
-    df["below_mp_2021_hull"] = df["e_above_hull_mp"] < -T.ON_HULL
+    df["below_mp_hull"] = df["e_above_hull_mp"] < -T.ON_HULL  # the "...MP" column; its MP snapshot is not documented
     rmap = r2.set_index("MaterialId")[T.ALL]
     rv = df["material_id"].map(rmap)
     df["r2scan"] = rv.map(lambda v: "not_computed" if pd.isna(v) else ("on_hull" if v <= T.ON_HULL else f"above_hull({v:.4g})"))
@@ -42,7 +42,7 @@ def build(versions: dict, r2: pd.DataFrame, cif: pd.DataFrame | None, g3_excepti
 
     def summary(r):
         parts = ["on the Dec-2024 PBE hull" if r.on_hull_pbe else "within 1 meV/atom of the Dec-2024 PBE hull"]
-        parts.append("below the Materials Project 2021 hull" if r.below_mp_2021_hull else "not below the Materials Project 2021 hull alone")
+        parts.append("below the Materials Project hull ('...MP' column)" if r.below_mp_hull else "not below the Materials Project hull alone ('...MP' column)")
         parts.append({"not_computed": "r2SCAN not computed", "on_hull": "on the r2SCAN hull"}.get(r.r2scan, "above the r2SCAN hull"))
         return "; ".join(parts)
     df["claim_holds_under"] = df.apply(summary, axis=1)
@@ -53,7 +53,7 @@ def build(versions: dict, r2: pd.DataFrame, cif: pd.DataFrame | None, g3_excepti
         "cards": len(df),
         "on_hull_pbe": int(df.on_hull_pbe.sum()),
         "within_1mev_not_on_hull": int((df.within_1mev_pbe & ~df.on_hull_pbe).sum()),
-        "below_mp_2021_hull": int(df.below_mp_2021_hull.sum()),
+        "below_mp_hull": int(df.below_mp_hull.sum()),
         "r2scan": {k: int(v) for k, v in df["r2scan"].map(lambda s: s.split("(")[0]).value_counts().items()},
         "geometry": {k: int(v) for k, v in df["geometry"].map(lambda s: s.split("(")[0]).value_counts().items()},
         "table_vs_cif": {k: int(v) for k, v in df["table_vs_cif"].map(lambda s: s.split("(")[0]).value_counts().items()},
