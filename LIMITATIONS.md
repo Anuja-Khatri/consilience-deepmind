@@ -1,0 +1,11 @@
+# Limitations
+
+- **What it checks.** Whether each release's files agree with what the release says about itself: documentation, version notes and headline numbers. It also checks whether the files agree with each other. It does not judge scientific merit, does not recompute DFT, and does not decide whether a material is useful, synthesisable or truly novel.
+- **Novelty against known structures (ICSD) is not checked.** ICSD is not openly available. The per-material claim cards say `not_checkable` for it.
+- **Near-duplicate structures are not analysed here.** Widdowson, Kurlina, Anosova and Kurlin (arXiv 2610.13885, 2026) published that analysis for GNoME with invariant-based methods. Their code is under a non-commercial licence and is not used here.
+- **Covalent-radius test (G4).** It is a coarse plausibility screen, not a physics check. A shortest contact below 60% of the covalent radii sum is flagged for a person to look at. The radii are Cordero et al. (2008); some elements have none, and those structures are reported as not checkable.
+- **Space-group tolerance.** The table's symmetry columns are compared at four preregistered spglib tolerances. The tolerance DeepMind used is not documented, so "reproduced at 0.1 but not at 0.01" is reported as a tolerance difference, not an error.
+- **Headline numbers.** Figures such as "381,000" or "52,000 layered compounds" may rest on definitions or populations that the release does not include. Where the files cannot reproduce a number, the verdict is `not_comparable` or `not_checkable`, with the reason named. It is never "wrong".
+- **Versions.** Results refer to the files pinned in `inputs/MANIFEST.json`. If DeepMind updates a file, `cdm fetch` reports the change and the results need re-running.
+- **Licences.** GNoME data is CC BY-NC 4.0. This repository does not redistribute it. The committed results quote IDs and counts with attribution, and the per-material ledger is generated locally. IMO Bench is CC-BY 4.0.
+- **One checker.** The checks were written by one person. A finding counts only after a second, independent confirmation (`results/VERIFICATION_LOG.md`). This guards against bugs in the checker, but it is not an outside review.
