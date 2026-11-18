@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consilience-deepmind"
+version = "0.1.0"
+description = "Consilience Release Check: every claim a public science release makes about itself, checked against the release's own files, with receipts. Shown on GNoME and IMO Bench."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Anuja Khatri" }]
+dependencies = ["pandas>=2.0", "numpy>=1.24", "pymatgen>=2024.1.1", "pyyaml>=6", "requests>=2.28"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+cdm = "cdm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cdm = ["../../claims/*.yaml"]

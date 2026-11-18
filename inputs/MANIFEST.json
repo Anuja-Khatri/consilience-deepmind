@@ -1,0 +1,152 @@
+{
+  "note": "Pinned inputs. data/ itself is never committed (GNoME data is CC BY-NC 4.0; IMO Bench is CC-BY 4.0).",
+  "files": {
+    "docs/gnome_DATASET.md": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/materials_discovery/main/DATASET.md",
+      "sha256": "9916546878d33c361feb69b55a05102e2fb8b404af9e4e0869cb3920ed897000",
+      "size": 8836,
+      "retrieved": "2026-11-18"
+    },
+    "docs/gnome_README.md": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/materials_discovery/main/README.md",
+      "sha256": "67699d0d7928b23009b804b95dbfd7cd024487e3a6a76fff41b5bb3c2f468c21",
+      "size": 5704,
+      "retrieved": "2026-11-18"
+    },
+    "docs/gnome_blog.html": {
+      "url": "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/",
+      "sha256": "ab0c0481e6f0b50c3589686fbc8d61f9f332b631ab473712b1a49b7705841a8a",
+      "size": 157318,
+      "retrieved": "2026-11-18"
+    },
+    "docs/imobench_README.md": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/README.md",
+      "sha256": "27b7efd180f233aedbee871842699caf1e071dcb58cf9bb38a9b2bf235211cb3",
+      "size": 4065,
+      "retrieved": "2026-11-18"
+    },
+    "gnome/by_id.zip": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/by_id.zip",
+      "sha256": "2020b4a5012c526184be1e3771b69a658d9ab8359fb721fdfbcbc722cbaba397",
+      "size": 455074116,
+      "gcs_generation": "1733766207733573",
+      "gcs_md5": "mfVTE6r3qRLPh/O+NCYyPw==",
+      "gcs_updated": "2024-12-09T17:43:27.801Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/elemental_references.json": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/elemental_references.json",
+      "sha256": "ee7b39e1cd2ea0050415964562decff4496af16a253a180a9da569da944adfef",
+      "size": 1859,
+      "gcs_generation": "1733766212055966",
+      "gcs_md5": "HuIkTXk/HTAD6es6UtFISw==",
+      "gcs_updated": "2024-12-09T17:43:32.102Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/external_materials_summary.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/external_data/external_materials_summary.csv",
+      "sha256": "69e196a0b91acecad3e72bef1d2959e8897fb21ef526fa7891ce494ac7499e80",
+      "size": 5802210,
+      "gcs_generation": "1725385572723387",
+      "gcs_md5": "F0rDMHYAa29MtebBlc9Iwg==",
+      "gcs_updated": "2024-09-03T17:46:12.781Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/legacy/2023-11-29_summary.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/legacy_versions/11_29/11_29_stable_materials_summary.csv",
+      "sha256": "508afd8e8f6716c4761faa68f7a860dc14e41449ce068a05fde0844b94e29fb3",
+      "size": 63414312,
+      "gcs_generation": "1725380721618774",
+      "gcs_md5": "xCZTm1q1i1gVgFzly/+Ofg==",
+      "gcs_updated": "2024-09-03T16:25:21.641Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/legacy/2023-12-01_summary.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/legacy_versions/12_1_23/stable_materials_summary.csv",
+      "sha256": "d05caa7416b3b425b34cfcae527bd5dc007708c7a4885287065a0e6af04f37d0",
+      "size": 66853820,
+      "gcs_generation": "1725380925097133",
+      "gcs_md5": "YJ6GQvJ1GZ3E+V5xtpxlbw==",
+      "gcs_updated": "2024-09-03T16:28:45.126Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/legacy/2024-08-21_summary.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/legacy_versions/8_21_24/stable_materials_summary.csv",
+      "sha256": "b04e56b1fd185ce5c2b1d3cbf12bcca4705e09b4224b139fd9e098948fe2ecf4",
+      "size": 100991334,
+      "gcs_generation": "1733765905061685",
+      "gcs_md5": "08E38isuXGCwGUO8ky5fXw==",
+      "gcs_updated": "2024-12-09T17:38:25.090Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/mp_snapshot_summary.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/external_data/mp_snapshot_summary.csv",
+      "sha256": "ef49401c04c05227e1da5397bb0c3e91f71a9469dc192119f0aff42e73a2835f",
+      "size": 3104484,
+      "gcs_generation": "1725385573052977",
+      "gcs_md5": "cKHHuzj5J1WqoYJoewDLsQ==",
+      "gcs_updated": "2024-09-03T17:46:13.103Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/stable_materials_r2scan.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/stable_materials_r2scan.csv",
+      "sha256": "6a811395b065f43ae7911597405eec0ecfa88251e918f4c0ba8e4e99a75656fd",
+      "size": 22004293,
+      "gcs_generation": "1725381131218346",
+      "gcs_md5": "90NV5Yr34PxKjdBsHM/0JQ==",
+      "gcs_updated": "2024-09-03T16:32:11.243Z",
+      "retrieved": "2026-11-18"
+    },
+    "gnome/stable_materials_summary.csv": {
+      "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/stable_materials_summary.csv",
+      "sha256": "c37bffb9dd6c51d38d259a2d340ecf796194729f656d474828512390db1ff0c9",
+      "size": 151452777,
+      "gcs_generation": "1733766213874196",
+      "gcs_md5": "hbB9J6jZ5rHxlfVneAGuEg==",
+      "gcs_updated": "2024-12-09T17:43:33.922Z",
+      "retrieved": "2026-11-18"
+    },
+    "imobench/answerbench.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/answerbench.csv",
+      "sha256": "37aeca686ce677f93580821cfe16a0c0e45872479a502df43272e099da37d8fa",
+      "size": 169638,
+      "retrieved": "2026-11-18"
+    },
+    "imobench/answerbench_v2.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/answerbench_v2.csv",
+      "sha256": "275877a9d988d85278fad3a5f8a41d7f83393a60bf259531ec0a5161e6b21cf9",
+      "size": 169537,
+      "retrieved": "2026-11-18"
+    },
+    "imobench/gradingbench.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/gradingbench.csv",
+      "sha256": "e85a520c2bbb5a89f2db35088c7935d485922f26cf2bbd04f15e1d967af26cfe",
+      "size": 11111436,
+      "retrieved": "2026-11-18"
+    },
+    "imobench/lean_proof_bench.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/lean_proof_bench.csv",
+      "sha256": "6650004fac2fc246692508a27a0fd35d3bd22c74d3a24d369210d97b70a0dfa7",
+      "size": 260418,
+      "retrieved": "2026-11-18"
+    },
+    "imobench/lean_proof_bench_v2.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/lean_proof_bench_v2.csv",
+      "sha256": "ffc48aecb1290a90582c1b0634f40ea38b86c15891ce081011c5c55905e1c2f3",
+      "size": 260749,
+      "retrieved": "2026-11-18"
+    },
+    "imobench/proofbench.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/proofbench.csv",
+      "sha256": "c03ad2d9788ba147022031d90ecf192d16c038939eb432759914902598a87d6d",
+      "size": 187512,
+      "retrieved": "2026-11-18"
+    },
+    "imobench/proofbench_v2.csv": {
+      "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/imobench/proofbench_v2.csv",
+      "sha256": "aa8b813dbd4068137e3d165e5da228f6e0e1cc85a91c37883e1791b954e43af0",
+      "size": 187512,
+      "retrieved": "2026-11-18"
+    }
+  }
+}
