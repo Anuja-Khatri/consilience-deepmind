@@ -137,8 +137,13 @@ def gnome_section(res, verified) -> tuple[str, list]:
     for label, checks in res["table_checks"].items():
         if label == "2024-12-09":
             continue
-        bad = [f"{c['id']} ({c['n_exceptions']:,})" for c in checks if c["verdict"] != "pass"]
+        bad = [f"{c['id']} ({c['n_exceptions']:,} exceptions" + (f", {c['n_unparseable']} unreadable" if c.get("n_unparseable") else "") + ")"
+               for c in checks if c["verdict"] != "pass"]
         lines.append(f"- {label}: " + (", ".join(bad) if bad else "all checks pass") + ".")
+    lines += ["", "G2-5 differences in earlier releases come before the 21 Nov 2024 note \"Ensure consistency in formation "
+              "energies, provide used elemental references\", so they are expected. G2-11 in the 2023 releases means that "
+              "some compositions appear more than once (the current release has unique compositions). G2-7 \"unreadable\" "
+              "means that the Space Group is missing in that row."]
     lines += ["", "### Every check on the current release", "", _checks_table(cur), "", _checks_table(sc), ""]
     return "\n".join(lines), findings
 

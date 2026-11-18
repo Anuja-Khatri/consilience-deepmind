@@ -177,9 +177,11 @@ Each of the materials gets a claim card saying exactly what its "new stable mate
 
 Earlier releases, checked with the same rules (history, not findings):
 
-- 2023-11-29: G2-5 (69,109), G2-6 (2), G2-7 (0), G2-8 (336), G2-11 (15,005).
-- 2023-12-01: G2-5 (69,072), G2-8 (336), G2-11 (15,003).
-- 2024-08-21: G2-5 (95,862), G2-8 (267).
+- 2023-11-29: G2-5 (69,109 exceptions), G2-6 (2 exceptions), G2-7 (0 exceptions, 2 unreadable), G2-8 (336 exceptions, 2 unreadable), G2-11 (15,005 exceptions).
+- 2023-12-01: G2-5 (69,072 exceptions), G2-8 (336 exceptions), G2-11 (15,003 exceptions).
+- 2024-08-21: G2-5 (95,862 exceptions), G2-8 (267 exceptions).
+
+G2-5 differences in earlier releases come before the 21 Nov 2024 note "Ensure consistency in formation energies, provide used elemental references", so they are expected. G2-11 in the 2023 releases means that some compositions appear more than once (the current release has unique compositions). G2-7 "unreadable" means that the Space Group is missing in that row.
 
 ### Every check on the current release
 
