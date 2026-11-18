@@ -1,0 +1,638 @@
+{
+  "checks": [
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-1:answerbench_v1",
+      "n_checked": 400,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "answerbench_v1: every row has the header's 6 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [
+        {
+          "expected_fields": 6,
+          "field_starts": [
+            "imo-bench-algebra-036",
+            "Find all functions $Y: \\mathbb{R} \\backslash\\{0\\} \\rightarro…",
+            "Algebra",
+            "Functional Equation",
+            "Iran 2002"
+          ],
+          "fields": 5,
+          "id": "imo-bench-algebra-036",
+          "row": 36
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "B1-1:answerbench_v2",
+      "n_checked": 400,
+      "n_exceptions": 1,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "answerbench_v2: every row has the header's 6 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-1:gradingbench",
+      "n_checked": 1000,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "gradingbench: every row has the header's 9 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-1:leanproofbench_v1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "leanproofbench_v1: every row has the header's 9 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-1:leanproofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "leanproofbench_v2: every row has the header's 9 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-1:proofbench_v1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "proofbench_v1: every row has the header's 8 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-1:proofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "proofbench_v2: every row has the header's 8 fields (Python csv, default dialect)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B1-2",
+      "n_checked": 4,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Row counts: AnswerBench 400, ProofBench 60, GradingBench 1000, LeanProofBench 60",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:answerbench_v1",
+      "n_checked": 400,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "answerbench_v1: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:answerbench_v1",
+      "n_checked": 400,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "answerbench_v1: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:answerbench_v2",
+      "n_checked": 400,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "answerbench_v2: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:answerbench_v2",
+      "n_checked": 400,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "answerbench_v2: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:gradingbench",
+      "n_checked": 1000,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "gradingbench: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:gradingbench",
+      "n_checked": 1000,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "gradingbench: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:leanproofbench_v1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "leanproofbench_v1: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:leanproofbench_v1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "leanproofbench_v1: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:leanproofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "leanproofbench_v2: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:leanproofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "leanproofbench_v2: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:proofbench_v1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "proofbench_v1: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:proofbench_v1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "proofbench_v1: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-1:proofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "proofbench_v2: IDs unique and well formed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-2:proofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Short Answer, Solution and Grading guidelines may legitimately be empty",
+      "title": "proofbench_v2: required fields non-empty",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [
+        {
+          "category_as_read": "Functional Equation",
+          "expected": "Algebra",
+          "id": "imo-bench-algebra-036",
+          "problem": "row does not parse (see B1-1)"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "B2-3:answerbench_v2",
+      "n_checked": 400,
+      "n_exceptions": 1,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "AnswerBench v2: Category is one of the four and agrees with the ID prefix",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "field": "Short Answer",
+          "id": "imo-bench-algebra-097",
+          "issues": [
+            "odd number of $"
+          ]
+        },
+        {
+          "field": "Problem",
+          "id": "imo-bench-combinatorics-004",
+          "issues": [
+            "unbalanced braces"
+          ]
+        },
+        {
+          "field": "Short Answer",
+          "id": "imo-bench-geometry-096",
+          "issues": [
+            "odd number of $"
+          ]
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "B2-4:answerbench_v2",
+      "n_checked": 400,
+      "n_exceptions": 3,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "answerbench_v2: $ and braces balanced in Problem and Short Answer (descriptive; each exception read by hand)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-4:proofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "proofbench_v2: $ and braces balanced in Problem and Short Answer (descriptive; each exception read by hand)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B2-4:leanproofbench_v2",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "leanproofbench_v2: $ and braces balanced in Problem and Short Answer (descriptive; each exception read by hand)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B3-1",
+      "n_checked": 60,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Differences found: {'PB-Advanced-010': ['Problem'], 'PB-Basic-028': ['Problem']} (all named in the README unless listed as exceptions)",
+      "title": "ProofBench v2 vs LeanProofBench v2: same IDs; shared fields differ only for IDs the README names",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B3-2",
+      "n_checked": 1000,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Every GradingBench Problem ID exists in ProofBench",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B3-3",
+      "n_checked": 1000,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Equal to ProofBench v1 text: 1000 of 1000; equal to v2 text: 970. Rows whose problem text differs between v1 and v2 (the version matters): {'PB-Advanced-022': 30}",
+      "title": "GradingBench problem text equals ProofBench v1 or v2",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "B4-1",
+      "n_checked": 1000,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Observed mapping: {0: 'Incorrect', 1: 'Partial', 2: 'Partial', 3: 'Partial', 4: 'Almost', 5: 'Almost', 6: 'Almost', 7: 'Correct'}; counts: {'0->Incorrect': 300, '1->Partial': 171, '2->Partial': 46, '3->Partial': 21, '4->Almost': 64, '5->Almost': 57, '6->Almost': 41, '7->Correct': 300}",
+      "title": "GradingBench: points are integers 0-7 and each points value maps to exactly one reward",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [
+        {
+          "fields_in_v1": 6,
+          "fields_in_v2": 5,
+          "file": "answerbench_v2",
+          "id": "imo-bench-algebra-036"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "B5-4",
+      "n_checked": 520,
+      "n_exceptions": 1,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Regressions: rows that parse in the deprecated file but not in the current one",
+      "unparseable": [],
+      "verdict": "exception"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "IMO-AnswerBench has 400 problems",
+      "detail": "answerbench_v2.csv has 400 data rows by line count of the CSV reader; 399 of them parse into the header's fields",
+      "evidence": {
+        "rows": 400
+      },
+      "id": "B-C1",
+      "quote": "400 challenging short-answer problems",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "IMO-ProofBench has 60 problems",
+      "detail": "proofbench_v2.csv has 60 rows",
+      "evidence": {
+        "rows": 60
+      },
+      "id": "B-C2",
+      "quote": "60 proof-based problems",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "IMO-GradingBench has 1,000 gradings",
+      "detail": "gradingbench.csv has 1000 rows",
+      "evidence": {
+        "rows": 1000
+      },
+      "id": "B-C3",
+      "quote": "1000 human gradings",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "ProofBench v2 changed only PB-Advanced-022",
+      "detail": "IDs whose fields differ between proofbench.csv and proofbench_v2.csv: ['PB-Advanced-022']",
+      "evidence": {
+        "changed": [
+          "PB-Advanced-022"
+        ]
+      },
+      "id": "B-C4",
+      "quote": "to fix a typo in PB-Advanced-022",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "AnswerBench v2 changed some problems' statements or answers",
+      "detail": "28 IDs changed, 0 removed, 0 added; 1 could not be compared because the row does not parse in one version (imo-bench-algebra-036; see B1-1 and B5-4)",
+      "evidence": {
+        "added": [],
+        "changed": [
+          "imo-bench-algebra-003",
+          "imo-bench-algebra-033",
+          "imo-bench-algebra-039",
+          "imo-bench-algebra-058",
+          "imo-bench-algebra-081",
+          "imo-bench-algebra-092",
+          "imo-bench-combinatorics-005",
+          "imo-bench-combinatorics-010",
+          "imo-bench-combinatorics-022",
+          "imo-bench-combinatorics-048",
+          "imo-bench-combinatorics-073",
+          "imo-bench-combinatorics-077",
+          "imo-bench-combinatorics-079",
+          "imo-bench-combinatorics-085",
+          "imo-bench-combinatorics-091",
+          "imo-bench-geometry-002",
+          "imo-bench-geometry-004",
+          "imo-bench-geometry-044",
+          "imo-bench-geometry-056",
+          "imo-bench-geometry-078",
+          "imo-bench-geometry-096",
+          "imo-bench-number_theory-003",
+          "imo-bench-number_theory-013",
+          "imo-bench-number_theory-022",
+          "imo-bench-number_theory-031",
+          "imo-bench-number_theory-033",
+          "imo-bench-number_theory-048",
+          "imo-bench-number_theory-055"
+        ],
+        "not_comparable_unparseable": [
+          "imo-bench-algebra-036"
+        ],
+        "removed": []
+      },
+      "id": "B-C5",
+      "quote": "to fix some problems that had ambiguous problem statements or incorrect answers",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "LeanProofBench v2 changed some formalizations",
+      "detail": "4 IDs changed between lean_proof_bench.csv and v2",
+      "evidence": {
+        "added": [],
+        "changed": [
+          "PB-Advanced-004",
+          "PB-Advanced-010",
+          "PB-Advanced-027",
+          "PB-Basic-028"
+        ],
+        "not_comparable_unparseable": [],
+        "removed": []
+      },
+      "id": "B-C6",
+      "quote": "to fix incorrect formalizations",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "The new CSV file updates the statements of PB-Basic-028 and PB-Advanced-010",
+      "detail": "Updated in lean_proof_bench_v2.csv: ['PB-Basic-028', 'PB-Advanced-010']. Changed in proofbench_v2.csv: neither. So ProofBench v2 still carries the original wording of these two problems; only LeanProofBench v2 has the updated wording (the README calls the original readable enough for humans).",
+      "evidence": {
+        "leanproofbench_v2": [
+          "PB-Basic-028",
+          "PB-Advanced-010"
+        ],
+        "proofbench_v2": []
+      },
+      "id": "B-C7",
+      "quote": "have updated their problem descriptions accordingly in the new CSV file",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "matches"
+    },
+    {
+      "claim": "Which ProofBench version GradingBench's problem text follows",
+      "condition": "proofbench_version_not_stated",
+      "detail": "GradingBench text equals ProofBench v1 in 1000 of 1000 rows and v2 in 970. For 30 rows (PB-Advanced-022) the two versions differ, so the version matters; the README does not say which version GradingBench uses.",
+      "evidence": {
+        "equal_v1": 1000,
+        "equal_v2": 970,
+        "rows_where_version_matters": {
+          "PB-Advanced-022": 30
+        }
+      },
+      "id": "B-C8",
+      "quote": "IMO-GradingBench: A dataset of 1000 human gradings",
+      "source": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "verdict": "not_comparable"
+    }
+  ],
+  "inputs": {
+    "README": "27b7efd180f233aedbee871842699caf1e071dcb58cf9bb38a9b2bf235211cb3",
+    "answerbench_v1": "37aeca686ce677f93580821cfe16a0c0e45872479a502df43272e099da37d8fa",
+    "answerbench_v2": "275877a9d988d85278fad3a5f8a41d7f83393a60bf259531ec0a5161e6b21cf9",
+    "gradingbench": "e85a520c2bbb5a89f2db35088c7935d485922f26cf2bbd04f15e1d967af26cfe",
+    "leanproofbench_v1": "6650004fac2fc246692508a27a0fd35d3bd22c74d3a24d369210d97b70a0dfa7",
+    "leanproofbench_v2": "ffc48aecb1290a90582c1b0634f40ea38b86c15891ce081011c5c55905e1c2f3",
+    "proofbench_v1": "c03ad2d9788ba147022031d90ecf192d16c038939eb432759914902598a87d6d",
+    "proofbench_v2": "aa8b813dbd4068137e3d165e5da228f6e0e1cc85a91c37883e1791b954e43af0"
+  },
+  "module": "imobench",
+  "version_diffs": {
+    "answerbench": {
+      "added": [],
+      "changed": [
+        "imo-bench-algebra-003",
+        "imo-bench-algebra-033",
+        "imo-bench-algebra-039",
+        "imo-bench-algebra-058",
+        "imo-bench-algebra-081",
+        "imo-bench-algebra-092",
+        "imo-bench-combinatorics-005",
+        "imo-bench-combinatorics-010",
+        "imo-bench-combinatorics-022",
+        "imo-bench-combinatorics-048",
+        "imo-bench-combinatorics-073",
+        "imo-bench-combinatorics-077",
+        "imo-bench-combinatorics-079",
+        "imo-bench-combinatorics-085",
+        "imo-bench-combinatorics-091",
+        "imo-bench-geometry-002",
+        "imo-bench-geometry-004",
+        "imo-bench-geometry-044",
+        "imo-bench-geometry-056",
+        "imo-bench-geometry-078",
+        "imo-bench-geometry-096",
+        "imo-bench-number_theory-003",
+        "imo-bench-number_theory-013",
+        "imo-bench-number_theory-022",
+        "imo-bench-number_theory-031",
+        "imo-bench-number_theory-033",
+        "imo-bench-number_theory-048",
+        "imo-bench-number_theory-055"
+      ],
+      "not_comparable_unparseable": [
+        "imo-bench-algebra-036"
+      ],
+      "removed": []
+    },
+    "leanproofbench": {
+      "added": [],
+      "changed": [
+        "PB-Advanced-004",
+        "PB-Advanced-010",
+        "PB-Advanced-027",
+        "PB-Basic-028"
+      ],
+      "not_comparable_unparseable": [],
+      "removed": []
+    },
+    "proofbench": {
+      "added": [],
+      "changed": [
+        "PB-Advanced-022"
+      ],
+      "not_comparable_unparseable": [],
+      "removed": []
+    }
+  }
+}

@@ -1,0 +1,106 @@
+# Claims the GNoME release makes about itself, each with the exact quote it rests on.
+# The quote is searched for in the fetched source text at run time; if it is gone, the
+# claim is reported as source_changed. Sources:
+#   readme  = https://github.com/google-deepmind/materials_discovery/blob/main/README.md
+#   dataset = https://github.com/google-deepmind/materials_discovery/blob/main/DATASET.md
+#   blog    = https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/
+- id: G1-01
+  source: readme
+  quote: "381,000 novel stable materials"
+  claim: The release shares about 381,000 novel stable materials.
+  test: count_on_hull
+- id: G1-02
+  source: blog
+  quote: "380,000 are the most stable"
+  claim: About 380,000 of the predictions are the most stable.
+  test: count_on_hull
+- id: G1-03
+  source: readme
+  quote: "for a total of >520,000 materials"
+  claim: The expanded release (within 1 meV/atom of the hull) has more than 520,000 materials.
+  test: count_within_1mev
+- id: G1-04
+  source: dataset
+  quote: "we use a threshold of 5e-5 eV as the threshold for determining"
+  claim: Materials on the hull are those within 5e-5 eV/atom.
+  test: hull_threshold
+- id: G1-05
+  source: dataset
+  quote: "**Density:** density in units Å^3 / atom"
+  claim: The Density column is in Å^3 per atom.
+  test: density_unit
+- id: G1-06
+  source: dataset
+  quote: "**Decomposition Energy Per Atom Relative:** distance to convex hull of all"
+  claim: The column "Decomposition Energy Per Atom Relative" holds the distance to the hull of all entries except the current one.
+  test: relative_column
+- id: G1-07
+  source: dataset
+  quote: "**Decomposition Energy Per Atom:** decomposition energy relative to the"
+  claim: The column "Decomposition Energy Per Atom" is relative to the downloaded Materials Project hull.
+  test: decomposition_definition
+- id: G1-08
+  source: dataset
+  quote: "**Is Train:** in training set for associated machine learning models"
+  claim: 'The "Is Train" column says whether each entry was in the training set.'
+  test: is_train
+- id: G1-09
+  source: readme
+  quote: "only one structure"
+  claim: Only one structure is needed per composition (compositions are unique).
+  test: unique_composition
+- id: G1-10
+  source: dataset
+  quote: "three versions of the compressed directories exist"
+  claim: The compressed structure directories hold the structures for the rows (checked for by_id.zip).
+  test: cif_coverage
+- id: G1-11
+  source: dataset
+  quote: "not all released materials remain stable according to this metric"
+  claim: Under r2SCAN, not all released materials remain stable.
+  test: r2scan_stability
+- id: G1-12
+  source: dataset
+  quote: "Re-introduce paper filters to remove un-physical energies; add 2"
+  claim: The 1 Dec 2023 update removed entries with unphysical energies and added two missing columns.
+  test: note_2023_12_01
+- id: G1-13
+  source: dataset
+  quote: "Adjust threshold to 1meV/atom off the hull significantly"
+  claim: The 21 Aug 2024 update raised the threshold to 1 meV/atom, significantly increasing the number of crystals.
+  test: note_2024_08_21
+- id: G1-14
+  source: dataset
+  quote: "We have updated this csv to ensure minimal overlap with newer"
+  claim: The CSV was updated to minimise overlap with newer versions of external datasets (OQMD, MP; June 2024 snapshots).
+  test: overlap_removal
+- id: G1-15
+  source: blog
+  quote: "52,000 new layered compounds similar to graphene"
+  claim: GNoME found 52,000 new layered compounds similar to graphene.
+  test: layered_count
+- id: G1-16
+  source: blog
+  quote: "the discovery of 2.2 million new crystals"
+  claim: GNoME discovered 2.2 million new crystals.
+  test: not_released_population
+- id: G1-17
+  source: blog
+  quote: "736 of our computational discoveries were independently realized"
+  claim: 736 of the discoveries were independently realised by external teams.
+  test: no_experimental_field
+- id: G1-18
+  source: blog
+  quote: "528 potential lithium ion conductors"
+  claim: GNoME found 528 potential lithium-ion conductors.
+  test: no_conductivity_field
+- id: G1-19
+  source: blog
+  quote: "GNoME expands the number of stable materials known to humanity to 421,000"
+  claim: Stable materials known number 421,000 with GNoME.
+  test: known_stable_total
+- id: G1-20
+  source: blog
+  quote: "improving the discovery rate from under 10% to over 80%"
+  claim: The discovery rate rose from under 10% to over 80%.
+  test: no_candidate_set

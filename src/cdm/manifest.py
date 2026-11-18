@@ -19,6 +19,7 @@ from .receipts import sha256_file
 ROOT = Path(__file__).resolve().parents[2]
 DATA = Path(os.environ.get("CDM_DATA", ROOT / "data"))
 MANIFEST = ROOT / "inputs" / "MANIFEST.json"
+RESULTS = Path(os.environ.get("CDM_RESULTS", ROOT / "results"))
 
 GCS = "https://storage.googleapis.com/gdm_materials_discovery/"
 GCS_META = "https://storage.googleapis.com/storage/v1/b/gdm_materials_discovery/o/"
