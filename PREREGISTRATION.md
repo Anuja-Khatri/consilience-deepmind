@@ -168,3 +168,15 @@ Those tables use their own chain of invariants (RMS on ADA[100], EMD on PDA[100]
 4. Otherwise: `not_comparable(no creation date before the snapshot)`.
 
 **A second claim is added.** GNoME's `DATASET.md` says the current CSV was "updated ... to ensure minimal overlap with newer versions of external datasets such as OQMD and MP, based on snapshots in June 2024". Every same-structure match against MP 2022-10-28 (a subset of MP as of June 2024) is counted against this. The verdict is `not_comparable(no threshold for "minimal")`, and the count is reported.
+
+## Addendum v2.4 for MG-1 (19 November 2026), compute-bound, before any MG result is computed
+
+**Measured before this was written:**
+
+- GNoME pairs with AMD L∞ ≤ 0.001 Å: 2,149.
+- GNoME pairs with AMD L∞ ≤ 0.01 Å: 996,539. Testing every one with StructureMatcher, twice, is about 2 million fits and many hours, so v2.2's "every pair at δ = 0.01" is replaced:
+  - every pair at δ = **0.001** is tested (with species, and species ignored);
+  - at δ = 0.01, a random sample of **2,000 pairs** (seed 7) is tested, and the confirmation rate is reported with a 95% Wilson interval.
+- At δ = 0.05 and 0.1, the number of pairs is first estimated from 2,000 random query points. If the estimate exceeds 30 million, the δ is reported as "not computed (estimated N pairs)".
+
+**Also measured.** Only 20 GNoME entries share a reduced formula with any MP 2022-10-28 entry. This is consistent with DATASET.md's statement that the release was de-overlapped against MP. So MG-2's same-structure test can find at most a handful of conflicts, and the informative novelty measure is the prototype screen and the local novelty distance.
