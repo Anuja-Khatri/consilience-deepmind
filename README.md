@@ -1,52 +1,59 @@
-# Consilience Release Check: GNoME and IMO Bench
+# Consilience Release Check for DeepMind science releases
 
-**Every claim a public science release makes about itself, checked against the release's own files, with a receipt.**
+**Every claim a public science release makes about itself, checked against the evidence shipped with it, with a receipt.**
 
-Shown on two Google DeepMind releases:
+Four modules run on one engine. Each verdict is one of:
 
-- **GNoME**, the materials dataset;
-- **IMO Bench**, the maths reasoning benchmarks.
+- `matches`;
+- `mismatch`;
+- `not_comparable`, with the condition named;
+- `not_checkable`, with the reason.
 
-Both are carefully made, and most checks pass; that is the main result. The few things that do not hold are small, specific and easy to fix. Each was confirmed a second way before being reported.
+Inputs are pinned by hash or commit, and checks are preregistered before the full runs. Every finding is confirmed a second way before it is reported.
+
+| Module | Release | What is checked |
+|---|---|---|
+| **Materials claim gate** | GNoME (554,054 materials), with the Materials Project and the A-Lab | Novelty against known structures; duplicates within the release (our own AMD invariant, confirmed with StructureMatcher); Kurlin et al.'s necessary conditions (bond geometry, radioactive elements); energy comparability; the A-Lab "new materials" claims; plus the v1 checks of every file, column and documented number |
+| **AlphaEvolve problems** | google-deepmind/alphaevolve_repository_of_problems | Each status label against the page's own bounds table and against the paper (transcribed blind to the labels); arithmetic on the pages; links; table structure; every notebook re-run on CPU without network |
+| **Formal Conjectures** | google-deepmind/formal-conjectures | Lean attribute rules, AMS codes, `formal_proof` links, and each Erdős problem's status against the public erdosproblems database |
+| **IMO Bench** | google-deepmind/superhuman | Strict parsing, IDs, categories, LaTeX, grading maps, version diffs |
+
+Most checks pass in every release, and that is the main result. The findings are specific and mostly easy to fix. They are listed for the maintainers, not as criticism.
 
 **Start here:**
 
-- [`results/REPORT.md`](results/REPORT.md): what holds, what doesn't, and what can't be checked, in plain words.
-- [`results/CERTIFICATE_GNOME.md`](results/CERTIFICATE_GNOME.md) and [`results/CERTIFICATE_IMOBENCH.md`](results/CERTIFICATE_IMOBENCH.md): one page each.
-- [`results/VERIFICATION_LOG.md`](results/VERIFICATION_LOG.md): how each finding was double-checked.
-
-## What it does
-
-| | GNoME (files of 9 Dec 2024, plus three earlier releases) | IMO Bench (current and deprecated files) |
-|---|---|---|
-| **Claims against files** | 20 statements from the README, DATASET.md and the launch blog: counts, units, column definitions, version notes. Each is `matches`, `mismatch`, `not_comparable` (with the condition named) or `not_checkable` (with the reason) | 8 statements from the README: counts and version notes |
-| **Internal consistency** | 12 checks on every row of each release, including recomputed density and formation energy, symmetry bookkeeping, hull columns and the release criterion | Strict parsing of every row, IDs, required fields, categories, LaTeX delimiters, GradingBench's points-to-reward mapping |
-| **Table against structure files** | Every one of the 554,054 CIFs: composition, sites, volume, density, space group at four stated tolerances | ProofBench vs LeanProofBench vs GradingBench, and version diffs |
-| **Plausibility** | Shortest interatomic contact against covalent radii, as a coarse screen | — |
-| **Per-item output** | A "new stable material" claim card for each material, stating what the claim rests on: hull version, functional (PBE; r²SCAN where computed), the Materials Project hull column. Novelty against ICSD is `not_checkable` | — |
-
-**How a verdict is made.** Verdicts come from deterministic code. Inputs are pinned by hash in [`inputs/MANIFEST.json`](inputs/MANIFEST.json). The same files always give the same results hash. Every check and threshold was written down in [`PREREGISTRATION.md`](PREREGISTRATION.md) before the full runs.
+- [`results/REPORT.md`](results/REPORT.md): what holds, what doesn't and what can't be checked.
+- `results/CERTIFICATE_*.md`: one page per module.
+- [`results/VERIFICATION_LOG.md`](results/VERIFICATION_LOG.md): how each finding was confirmed.
+- [`PREREGISTRATION.md`](PREREGISTRATION.md): what was fixed in advance, and every disclosed deviation.
+- [`LIMITATIONS.md`](LIMITATIONS.md): what the results do and do not mean. Read it before quoting a number.
 
 ## Run it
 
 ```bash
 pip install -e .
-cdm fetch                 # downloads the public files into data/ (about 1 GB) and checks their hashes
-cdm check imobench        # about a second
-cdm check gnome           # about an hour on 4 cores (most of it is the 554,054 structure files)
-cdm report                # writes results/REPORT.md and the certificates
+cdm fetch                        # public inputs into data/ (about 2 GB), hashes checked
+cdm check imobench               # seconds
+cdm check gnome                  # about an hour on 4 cores
+cdm check formal-conjectures     # about a minute
+python -m cdm.alphaevolve.notebooks 3   # re-runs the 69 notebooks (needs numba, shapely, jax, cma, trimesh, nbformat)
+cdm check alphaevolve            # seconds, after the notebook runs
+python -m cdm.materials.reference mp && python -m cdm.materials.reference dates && python -m cdm.materials.reference gnome
+cdm check materials              # about an hour on 4 cores
+cdm report
 ```
 
 To run the same checks on a candidate release before publishing it, see [`docs/RELEASE_GATE.md`](docs/RELEASE_GATE.md).
 
-## What it does not do
-
-It makes no judgement of scientific merit, recomputes no DFT, does not check novelty against ICSD, and does not repeat the near-duplicate analysis published by Widdowson, Kurlina, Anosova and Kurlin (arXiv 2610.13885). See [`LIMITATIONS.md`](LIMITATIONS.md).
-
-## Licences
+## Licences and credit
 
 - **Code:** Apache-2.0.
-- **GNoME data** (Merchant et al., *Nature* 2023; google-deepmind/materials_discovery): CC BY-NC 4.0. It is **not** redistributed here; committed results quote IDs and counts with attribution.
-- **IMO Bench** (Luong et al., EMNLP 2025; google-deepmind/superhuman): CC-BY 4.0.
+- **GNoME data:** CC BY-NC 4.0, **not** redistributed. Committed results quote IDs and counts with attribution.
+- **Materials Project:** CC BY 4.0.
+- **A-Lab paper and supplement:** Szymanski et al., *Nature* 2023, CC BY 4.0.
+- **IMO Bench:** CC BY 4.0.
+- **Formal Conjectures, teorth/erdosproblems and the AlphaEvolve repositories:** Apache-2.0.
+- **The AlphaEvolve paper** (Georgiev, Gómez-Serrano, Tao, Wagner, arXiv 2511.02864) is quoted for verification.
+- **The AMD invariant** is from Widdowson et al. (2022). The necessary conditions for "new material" claims are from Widdowson, Kurlina, Anosova and Kurlin (2026), whose code is not used.
 
 Part of [The Consilience](https://theconsilience.io): checking AI-generated science against its own evidence.

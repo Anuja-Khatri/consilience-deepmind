@@ -11,3 +11,18 @@
 | Clean copy | fresh `git clone` and fresh virtual environment, same `data/` | — | tests pass; IMO Bench and GNoME `results.json` byte-identical to the committed ones. The structure-file step was reused from `data/derived/`, not re-run, in the clean copy |
 
 Software: Python 3.12, pymatgen and spglib as installed by `pip install -e .` on 18–19 Nov 2026. A different pymatgen or spglib version could change symmetry results at the margins. Re-run G3 if that matters.
+
+## v2 (19 November 2026)
+
+| Step | Where | Time | Result |
+|---|---|---|---|
+| Preregistration v2, addenda v2.1–v2.4 | commits 34ad197, e1a3764, cdb6eff, e995a4e, 113f18e | before the matching full runs | — |
+| New inputs pinned | cloud container | — | formal-conjectures, erdosproblems, alphaevolve_repository_of_problems and alphaevolve_results by commit; AlphaEvolve paper source v1 and v3; MP 2022-10-28 summary and provenance, and MP 2025-09-25 provenance (creation dates), by tree hash; A-Lab supplement, supplementary data, article and correction pages |
+| Formal Conjectures checks | 1 core | about 1 min | 8,814 declarations; FC-5 hand review in `claims/fc5_review.yaml` |
+| AlphaEvolve paper transcription | three blind transcribers, then quote check | — | 67 records, 220 quotes, all found verbatim in the v3 source |
+| AlphaEvolve notebook runs | separate virtual environment (numba 0.68.1, jax 0.12.1, shapely, cma, trimesh, nbformat), 3 processes | about 16 min (one notebook reaches the 900 s limit) | 69 notebooks; logs in `data/derived/alphaevolve_runs/` |
+| MP reference AMD (k = 100) | 2 processes | 253 s | 158,435 entries, 0 failures |
+| GNoME AMD and bond geometry | 3 processes | 810 s | 554,054 CIFs, 0 failures |
+| Materials gate | 3 processes | see below | — |
+
+Software for v2: Python 3.13, pymatgen 2026.10.24, spglib 2.8.0, numpy 2.5.3, scipy 1.18.1, sympy 1.14.0.
