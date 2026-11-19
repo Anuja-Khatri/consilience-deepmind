@@ -1,6 +1,11 @@
 {
   "note": "Pinned inputs. data/ itself is never committed (GNoME data is CC BY-NC 4.0; IMO Bench is CC-BY 4.0).",
   "files": {
+    "alphaevolve-problems": {
+      "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems",
+      "commit": "8f447457957deac61e28bf1676746f0753b3b2f8",
+      "retrieved": "2026-11-19"
+    },
     "docs/gnome_DATASET.md": {
       "url": "https://raw.githubusercontent.com/google-deepmind/materials_discovery/main/DATASET.md",
       "sha256": "9916546878d33c361feb69b55a05102e2fb8b404af9e4e0869cb3920ed897000",
@@ -24,6 +29,16 @@
       "sha256": "27b7efd180f233aedbee871842699caf1e071dcb58cf9bb38a9b2bf235211cb3",
       "size": 4065,
       "retrieved": "2026-11-18"
+    },
+    "erdosproblems": {
+      "url": "https://github.com/teorth/erdosproblems",
+      "commit": "641a78e3debdcbb2d53b936d3c4c7d9528c55a90",
+      "retrieved": "2026-11-19"
+    },
+    "formal-conjectures": {
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "commit": "b576d527b271b936f9e61c0e367c302d7386bc80",
+      "retrieved": "2026-11-19"
     },
     "gnome/by_id.zip": {
       "url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/by_id.zip",

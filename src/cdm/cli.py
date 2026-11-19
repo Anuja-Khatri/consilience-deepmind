@@ -1,4 +1,5 @@
-"""cdm: Consilience Release Check for GNoME and IMO Bench."""
+"""cdm: Consilience Release Check for DeepMind science releases (GNoME, IMO Bench, AlphaEvolve problems,
+Formal Conjectures)."""
 from __future__ import annotations
 
 import argparse
@@ -11,10 +12,10 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="cdm", description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch", help="download inputs into data/ and verify them against inputs/MANIFEST.json")
-    f.add_argument("--only", choices=["gnome", "imobench"])
+    f.add_argument("--only", choices=["gnome", "imobench", "git", "mp", "alab"])
     f.add_argument("--refresh", action="store_true", help="record new hashes instead of refusing")
     c = sub.add_parser("check", help="run one module's checks")
-    c.add_argument("module", choices=["gnome", "imobench"])
+    c.add_argument("module", choices=["gnome", "imobench", "formal-conjectures", "alphaevolve", "materials"])
     c.add_argument("--cif-limit", type=int, default=None, help="GNoME: check only the first N CIFs (sorted by ID)")
     c.add_argument("--workers", type=int, default=4)
     sub.add_parser("report", help="write results/REPORT.md and the certificates")
@@ -27,6 +28,15 @@ def main(argv=None) -> int:
         if args.module == "imobench":
             from .imobench.run import run
             return run()
+        if args.module == "formal-conjectures":
+            from .formalconj.run import run
+            return run()
+        if args.module == "alphaevolve":
+            from .alphaevolve.run import run
+            return run()
+        if args.module == "materials":
+            from .materials.run import run
+            return run(workers=args.workers)
         from .gnome.run import run
         return run(cif_limit=args.cif_limit, workers=args.workers)
     if args.cmd == "report":

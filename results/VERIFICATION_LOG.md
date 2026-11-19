@@ -101,3 +101,39 @@ These are the same counts as G1-01, re-counted above with `csv`. The verdict is 
 - **All 22 share one pattern:** the shortest contact is between Ce and a 3d metal (21 Ce–Mn, 1 Ce–Fe), at 2.06–2.12 Å. That is 58.4–60.0% of the Cordero covalent radii sum (Ce 2.04 Å, Mn 1.50 Å, Fe 1.42 Å). All 22 are on or essentially on the PBE hull.
 - **Second method:** in three of them (022add7502, 0c848a55f1, 0feacec0de), the Ce neighbour lists were recomputed with pymatgen `get_neighbors` (a different code path from the distance matrix). This gives the same shortest contacts: Ce–Mn 2.165 Å (in the full cell, slightly different from the 2.10 Å minimum over all Ce), Ce–Mn 2.084 Å and Ce–Fe 2.056 Å. The next neighbours are at 2.8–3.0 Å.
 - **How to read this:** the values sit just under the preregistered 0.60 threshold, and Ce's large covalent radius affects the ratio. This is a screen, not a physics verdict. The finding is "22 structures share an unusually short Ce–3d-metal contact; worth a look by a materials scientist". It is not "these structures are wrong".
+
+---
+
+# Formal Conjectures (M4)
+
+## FC-1 to FC-4 (attribute rules, AMS codes, formal_proof links, header links): all pass
+
+- **First method:** the regex parser in `src/cdm/formalconj/run.py`, over 8,814 annotated declarations in 1,846 files.
+- **Second method:** an independent line-based reader (it walks up from each `theorem erdos_N` line to the `@[` that opens its attribute block). It found the same main-statement categories and `formal_proof` presence for every Erdős file.
+- **A parser gap found by the second method and fixed before the results were written:** an attribute block followed by a `-- comment` on the same line (for example `ErdosProblems/228.lean`, line 39) was skipped by the first parser. 3 declarations were affected. The fix is in the regex, and the results above include them.
+- **Expected agreement:** the repository's Lean attribute code and the Palomar linter enforce most of FC-1 and FC-3 at build time. A pass here confirms that the metadata a reader sees matches those rules. It is not news.
+
+## FC-5 / FC-C1 (status drift against the Erdős problems database)
+
+- **Preregistered rule:** the main statement is the declaration named `erdos_N`. If there is none, all `erdos_N…` research declarations are used (the "fallback").
+- **First method:** that rule flagged **53** of 1,014 compared problems: 52 where the file tags the statement research solved while the database says open (or open (Lean)), and 1 the other way.
+- **Second method (hand review of all 53):** each flagged file was read at the pinned commit, together with its database entry at the pinned commit. The record for each problem is in `claims/fc5_review.yaml`. The independent line reader above also reproduced exactly the same 44 flags among files that have a declaration named `erdos_N`.
+- **Result of the review:**
+  - **9 withdrawn (rule artifacts).** All 9 came from the fallback, which matched variants or partial results (known bounds such as `erdos_1084.variants.upper_d1`, "f₁(n) = n − 1") instead of the problem's main question. In two cases the main question exists under a name the rule cannot see: `erdos_18a/b/c`, which are research open, and `Erdos304.upper_bound`. These are not reported as findings. **Deviation from the preregistration:** the fallback is kept in the results for transparency, but its flags do not reach the claim. This is disclosed in `PREREGISTRATION.md`.
+  - **38: the file records a resolution.** The docstring of `erdos_N` states the answer and its source: a 2024–2026 paper, a forum proof, or an AI-assisted proof (for example, Erdős 3: "This was proved by an internal OpenAI model in September 2026"). 34 of the 38 also link a formal proof. In every one of these, the database's last status update is earlier than the file's last change.
+  - **5: the file answers a narrower or modified statement.** It says so itself: 604 ("this weak formulation was proved"), 769 and 970 (the "in particular" question was answered; the general question "remains open"), 1033 ("estimating h(n) is still open"), and 1212 ("a strengthened version").
+  - **1: different scope** (321). The database says solved (the asymptotic order is known). The file's main statement asks for the exact value of R(N), which is open.
+- **Context that changes how this should be read:**
+  - The database's README records that, from 6 October 2026, erdosproblems.com no longer displays problem statuses. The database's latest status update in this snapshot is 11 October 2026.
+  - For 522 the database says the status "remains open" because the Lean proof is "not yet digested by a human reader".
+  - So these are **disagreements between two sources that use different standards of evidence and different update rhythms**. They are not errors in either. The useful output is the list itself, with each side's evidence, for the maintainers of both to reconcile.
+- **Not checked:** whether each recorded resolution is mathematically correct. That is outside this tool.
+
+## FC-6 (the database records a Lean proof; the file's main statement links none): 24, descriptive
+
+- **First method:** parser. **Second method:** the independent line reader gives the same 24 problems.
+- Some database entries give a URL for the Lean proof (for example 146, 180, 651, 994, 1129). Those are candidates for a `formal_proof` link. They are not errors.
+
+## FC-7 (coverage): pass
+
+Every database entry marked `formalized: yes` has a file, and no file's entry is marked `formalized: no`.

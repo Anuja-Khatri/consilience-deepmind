@@ -1,0 +1,3723 @@
+{
+  "attribution": "formal-conjectures (Apache-2.0, Google DeepMind and contributors); erdosproblems database (teorth/erdosproblems, Apache-2.0).",
+  "checks": [
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "FC-1",
+      "n_checked": 8814,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "8814 annotated declarations in 1846 files; categories: {'research solved': 3077, 'test': 2847, 'research open': 1905, 'API': 732, 'textbook': 253}",
+      "title": "Attribute rules: one category from the allowed set; research statements have an AMS code; 'question' only on research; formal_proof kind allowed",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "FC-2",
+      "n_checked": 8814,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "AMS codes are MSC2020 top-level classes (the repository's own AMS.lean list)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "FC-3",
+      "n_checked": 1196,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "Palomar links: 41; GitHub links pinned to a commit: 978; following a branch: 157 (descriptive). The repository's own linter enforces the Palomar rule at build time; exceptions here may be test files or parser limits and are checked by hand",
+      "title": "formal_proof links: valid URL, no placeholders; research-solved links are Palomar entries or opted out",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "FC-4",
+      "n_checked": 1018,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Each ErdosProblems/N.lean header links to erdosproblems.com/N",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-12-12",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1033"
+          ],
+          "file_formal_proof": [
+            "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006"
+          ],
+          "file_last_change": "2026-11-11",
+          "file_says": "Let $h(n)$ be such that every graph on $n$ vertices with $>n^2/4$ many edges contains a triangle whose vertices have degrees summing to at least $h(n)$. Estimate $h(n)$. In particular, is it true that $$h(n)\\geq (2(\\sqrt{3}-1)-o(1))n?$$ A conjecture of Bollobás and Erdős. The answer is no. A blow-up of the butterfly graph, posted on the [Erdős problems forum](https://www.erdosproblems.com/forum/th",
+          "file_state": "solved",
+          "id": "1033",
+          "review": {
+            "class": "file_answers_narrower_or_modified_statement",
+            "note": "The file says the 'in particular' question has answer no and that estimating h(n) is still open."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-09-28",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1054.parts.i",
+            "erdos_1054.parts.ii",
+            "erdos_1054.parts.iii"
+          ],
+          "file_formal_proof": [
+            "https://github.com/linrock/math-proofs/blob/0917cd01090b52088aa82b09c8c84689047b8171/erdos-1054/Solution.lean#L103",
+            "https://github.com/linrock/math-proofs/blob/0917cd01090b52088aa82b09c8c84689047b8171/erdos-1054/Solution.lean#L110",
+            "https://github.com/linrock/math-proofs/blob/0917cd01090b52088aa82b09c8c84689047b8171/erdos-1054/Solution.lean#L97"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $f(n)$ be the minimal integer $m$ such that $n$ is the sum of the $k$ smallest divisors of $m$ for some $k\\geq 1$. Is it true that $f(n)=o(n)$? The strong claim that $f(n)=o(n)$ was disproved by Tao in the comments to [468](https://www.erdosproblems.com/468), in which he proves that the upper density of $\\{ n : f(n)\\leq \\delta n\\}$ is $\\ll \\delta^2$.",
+          "file_state": "solved",
+          "id": "1054",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched erdos_1054.parts.i-iii; no declaration named erdos_1054."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-10-17",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1084.variants.upper_d1",
+            "erdos_1084.variants.easy_upper_d2",
+            "erdos_1084.variants.upper_d2",
+            "erdos_1084.variants.triangular_optimal_d2",
+            "erdos_1084.variants.upper_lower_d3"
+          ],
+          "file_formal_proof": [
+            "https://github.com/Sanexxxx777/formal-conjectures/blob/9e4f3845be122a8fa3190d38543ebdd0a6f25605/FormalConjectures/ErdosProblems/1084.lean#L232"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "It is easy to check that $f_1(n) = n - 1$.",
+          "file_state": "solved",
+          "id": "1084",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched only erdos_1084.variants.* (known bounds such as f_1(n) = n - 1)."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-10-18",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1097"
+          ],
+          "file_formal_proof": [
+            "https://github.com/mo271/formal-conjectures/blob/f13dd54b520cdf2136fdd3a04f0f9fa50e311358/FormalConjectures/ErdosProblems/1097.lean#L306"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "The main conjecture: for any finite set of integers $A$ with $|A| = n$, the number of distinct common differences in three-term arithmetic progressions is $O(n^{3/2})$. This conjecture was resolved negatively by showing that the problem is exactly equivalent to Bourgain's sums-differences question [Bo99], which was introduced as an arithmetic path towards the Kakeya conjecture. Under this equivale",
+          "file_state": "solved",
+          "id": "1097",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_1097 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-10-26",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1104.variants.lower",
+            "erdos_1104.variants.upper"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-09-18",
+          "file_says": "Lower bound (Hefty–Horn–King–Pfender 2025). $$ (1 - o(1)) \\sqrt{\\frac{n}{\\log n}} \\le f(n), $$ where $f(n)$ denotes the maximum chromatic number of a triangle-free graph on $n$ vertices, formalized as `triangleFreeMaxChromatic n`.",
+          "file_state": "solved",
+          "id": "1104",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched only erdos_1104.variants.lower / upper (published bounds)."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-01-01",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1133"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-10-14",
+          "file_says": "Let $C>0$. There exists $\\epsilon>0$ such that if $n$ is sufficiently large the following holds. For any $x_1,\\ldots,x_n\\in [-1,1]$ there exist $y_1,\\ldots,y_n\\in [-1,1]$ such that, if $P$ is a polynomial of degree $m<(1+\\epsilon)n$ with $P(x_i)=y_i$ for at least $(1-\\epsilon)n$ many $1\\leq i\\leq n$, then $$\\max_{x\\in [-1,1]}\\lvert P(x)\\rvert >C.$$ Yang [Ya26, Theorem 2.1] proved this, including r",
+          "file_state": "solved",
+          "id": "1133",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_1133 records the answer and its source (no formal_proof link)."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-01-23",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1150"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/Littlewood/Main.lean#L187"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Is there some constant $c > 0$ such that, for all large enough $n$ and all polynomials $P$ of degree $n$ with coefficients in $\\{-1, 1\\}$, $$\\max_{|z|=1} |P(z)| > (1 + c) \\sqrt{n}?$$ No. This was disproved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "1150",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_1150 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2026-01-23",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1177.parts.i",
+            "erdos_1177.parts.ii",
+            "erdos_1177.parts.iii"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-10-23",
+          "file_says": "Let $G$ be a finite $3$-uniform hypergraph, and let $F_G(\\kappa)$ denote the collection of $3$-uniform hypergraphs with chromatic number $\\kappa$ not containing $G$. If $F_G(\\aleph_1)$ is non-empty, then it contains a hypergraph on at most $2^{2^{\\aleph_0}}$ vertices. Li [Li26, Corollary 1.4(1)] proved this.",
+          "file_state": "solved",
+          "id": "1177",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched erdos_1177.parts.i-iii; no declaration named erdos_1177."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-04-04",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1188"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-1188/Research/SparseAsymptotic.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Call a set of distinct integers $1<n_1<\\cdots<n_k$ with associated congruence classes $a_i\\pmod{n_i}$ a distinct covering system if every integer satisfies at least one of these congruences. A minimal distinct covering system is one such that no proper subset forms a covering system. Let $F(x)$ count the number of minimal distinct covering systems with all moduli in $[1,x]$. Estimate $F(x)$. The e",
+          "file_state": "solved",
+          "id": "1188",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_1188 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-04-04",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1207"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-10-14",
+          "file_says": "Let $P_d(n)$ be such that in any set of $n$ points in $\\mathbb{R}^d$ there exist at least $P_d(n)$ many points which do not contain an isosceles triangle. Estimate $P_d(n)$ - in particular, is it true that $$P_2(n)<n^{1-c}$$ for some constant $c>0$? Lee, Pohoata, and Zhu [LPZ26] proved the stated planar bound. Their isosceles-free subsets also exclude degenerate triangles of equally spaced colline",
+          "file_state": "solved",
+          "id": "1207",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_1207 records the answer and its source (no formal_proof link)."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-04-04",
+          "db_state": "open",
+          "declarations": [
+            "erdos_1212"
+          ],
+          "file_formal_proof": [
+            "https://github.com/crabsatellite/erdos-1212-visible-lattice-path/blob/400001f0847afe36a26c588d34445210dbdc116e/kernel/Erdos1212Kernel/AlgebraicCorridorKernelAudit.lean"
+          ],
+          "file_last_change": "2026-11-01",
+          "file_says": "Let $G$ be the graph with vertex set those pairs $(x,y)\\in \\mathbb{N}^2$ with $\\mathrm{gcd}(x,y)=1$, in which we join two vertices if the differ in only one coordinate, and there by $\\pm 1$. Is there a path going to infinity on $G$, say $P$, such that for all $(x,y)\\in P$ both $\\min(x,y)>1$ and at least one of $x$ or $y$ is composite? The weaker version (only $\\min(x,y) > 1$) was solved by C. Stew",
+          "file_state": "solved",
+          "id": "1212",
+          "review": {
+            "class": "file_answers_narrower_or_modified_statement",
+            "note": "The file says a strengthened version of the problem was solved; the formal statement adds a compositeness condition."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_130"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-130/Research/Basic.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $A\\subset\\mathbb{R}^2$ be an infinite set which contains no three points on a line and no four points on a circle. Consider the graph with vertices the points in $A$, where two vertices are joined by an edge if and only if they are an integer distance apart. How large can the chromatic number and clique number of this graph be? In particular, can the chromatic number be infinite? The chromatic",
+          "file_state": "solved",
+          "id": "130",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_130 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_131"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-10-14",
+          "file_says": "Let $F(N)$ be the maximal size of $A \\subseteq \\{1, \\dots, N\\}$ such that no $a \\in A$ divides the sum of any distinct elements of $A \\setminus \\{a\\}$. Is it true that $F(N) > N^{1/2 - o(1)}$? The answer is no, by the bound of Pham and Zakharov [PhZa24] (`erdos_131.variants.pham_zakharov`).",
+          "file_state": "solved",
+          "id": "131",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_131 records the answer and its source (no formal_proof link)."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_138"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/ProgressionColoring/Main.lean#L12"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "In [Er80] Erdős asks whether $$ \\lim_{k \\to \\infty} (W(k))^{1/k} = \\infty $$ Yes. This was proved by an internal OpenAI model in September 2026 [OAI26], which shows $W(k) > k^{k/100000}$ for all large $k$; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "138",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_138 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_172"
+          ],
+          "file_formal_proof": [
+            "https://github.com/cadamcat/hindman-sums-products-lean4/blob/3064cac5f9133a968482886ab1c7a1d69c16207f/audit/Erdos172.lean#L18"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Is it true that in any finite colouring of $\\mathbb{N}$ there exist arbitrarily large finite $A$ such that all sums and products of distinct elements in $A$ are the same colour?",
+          "file_state": "solved",
+          "id": "172",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_172 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_18_upper_bound",
+            "erdos_18_vose"
+          ],
+          "file_formal_proof": [
+            "https://github.com/linrock/math-proofs/blob/b246a4165f55ada0614aa2b85c8bc6381522e808/erdos-18/Solution.lean#L31"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "**Erdős's Theorem.** Erdős proved that $h(n!) < n$ for all $n \\ge 1$.",
+          "file_state": "solved",
+          "id": "18",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Main questions are erdos_18a/b/c (research open); the rule matched erdos_18_upper_bound and erdos_18_vose, which are known results."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_181"
+          ],
+          "file_formal_proof": [
+            "https://github.com/cadamcat/hypercube-ramsey-lean4/blob/ad206e1bf8240c28b538dfe72f10364cbc1591da/HypercubeRamsey/Main.lean#L14"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $Q_n$ be the $n$-dimensional hypercube graph (so that $Q_n$ has $2^n$ vertices and $n2^{n-1}$ edges). Prove that $$R(Q_n) \\ll 2^n.$$",
+          "file_state": "solved",
+          "id": "181",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_181 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_184"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/CycleDecomposition/Main.lean#L207"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Any graph on $n$ vertices can be decomposed into $O(n)$ many edge-disjoint cycles and edges. This was proved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "184",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_184 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_196"
+          ],
+          "file_formal_proof": [
+            "https://github.com/lkruer/conjectures/blob/8ede860e8fc90a300207a2c17e8aefe6167b3086/problems/erdos-196/lean/Erdos196.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Must every permutation of $\\mathbb{N}$ contain a monotone 4-term arithmetic progression? Here a monotone $k$-term arithmetic progression in a permutation $f$ is a set of indices $i_1 < \\cdots < i_k$ such that $f(i_1), \\ldots, f(i_k)$ is an increasing or decreasing arithmetic progression. [DEGS77] showed that every permutation of $\\mathbb{N}$ contains a monotone 3-term arithmetic progression, and t",
+          "file_state": "solved",
+          "id": "196",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_196 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_254"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-254/Research/Basic.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $A\\subseteq \\mathbb{N}$ be such that $\\lvert A\\cap [1,2x]\\rvert -\\lvert A\\cap [1,x]\\rvert \\to \\infty\\textrm{ as }x\\to \\infty$ and $\\sum_{n\\in A} \\{ \\theta n\\}=\\infty$ for every $\\theta\\in (0,1)$, where $\\{x\\}$ is the distance of $x$ from the nearest integer. Then every sufficiently large integer is the sum of distinct elements of $A$.",
+          "file_state": "solved",
+          "id": "254",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_254 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_260"
+          ],
+          "file_formal_proof": [
+            "https://github.com/Hanziwww/erdos260/blob/1f2baf4547f2c2805cdd160611b0b983f43941aa/Erdos260/DeepMind.lean#L92-L132"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $a_1 < a_2 < \\cdots$ be an increasing sequence such that $\\frac{a_n}{n} \\to \\infty$. Is the sum $\\sum_{n}^{\\infty} \\frac{a_n}{2^{a_n}}$ irrational? For a proof, see [Wang, *Sparse Polynomial-Weighted Expansions*] (https://arxiv.org/abs/2606.24972).",
+          "file_state": "solved",
+          "id": "260",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_260 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_267"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-267/Research/Basic.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $F_1=F_2=1$ and $F_{n+1} = F_n + F_{n-1}$ be the Fibonacci sequence. Let $n_1 < n_2 < \\dots$ be an infinite sequence with $\\frac{n_{k+1}}{n_k} \\ge c > 1$. Must $\\sum_k \\frac 1 {F_{n_k}}$ be irrational?",
+          "file_state": "solved",
+          "id": "267",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_267 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_289"
+          ],
+          "file_formal_proof": [
+            "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/289.lean#L9514"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Is it true that, for all sufficiently large $k$, there exist finite intervals $I_1, \\dotsc, I_k \\subset \\mathbb{N}$, distinct, not overlapping or adjacent, with $|I_i| \\geq 2$ for $1 \\leq i \\leq k$ such that $$ 1 = \\sum_{i=1}^k \\sum_{n \\in I_i} \\frac{1}{n}? $$ Here two intervals are adjacent if their union is again an interval, so any two of the $I_i$ must be separated by at least one integer. Thi",
+          "file_state": "solved",
+          "id": "289",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_289 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_3"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "If $A \\subset \\mathbb{N}$ has $\\sum_{n \\in A}\\frac 1 n = \\infty$, then must $A$ contain arbitrarily long arithmetic progressions? Yes. This was proved by an internal OpenAI model in September 2026 [OAI26]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "3",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_3 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_304.variants.upper_1950",
+            "erdos_304.variants.lower_1950",
+            "erdos_304.variants.upper_1985"
+          ],
+          "file_formal_proof": [
+            "https://github.com/thepriceisright/publications/blob/8f055eb3fd1485477c92cbfbdfa4b3c56f192610/erdos/304/Lower1950.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "In 1950, Erdős [Er50c] proved the upper bound $$N(b) \\ll \\log b / \\log \\log b$$. [Er50c] Erdős, P., Az ${1}/{x_1} + {1}/{x_2} + \\ldots + {1}/{x_n} =A/B$ egyenlet eg\\'{E}sz sz\\'{A}m\\'{u} megold\\'{A}sairól. Mat. Lapok (1950), 192-210.",
+          "file_state": "solved",
+          "id": "304",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched only erdos_304.variants.* (1950 and 1985 bounds). The main question is the declaration named upper_bound in namespace Erdos304 (research solved, OpenAI 2026), which the name rule cannot see."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_306"
+          ],
+          "file_formal_proof": [
+            "https://github.com/linrock/math-proofs/blob/e1a5e2a3317007f0e31b98bf2e80383187b31238/erdos-306/Solution.lean#L34"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $\\frac a b\\in \\mathbb{Q}_{>0}$ with $b$ squarefree. Are there integers $1 < n_1 < \\dots < n_k$, each the product of two distinct primes, such that $\\frac{a}{b}=\\frac{1}{n_1}+\\cdots+\\frac{1}{n_k}$? The answer is yes [Li26].",
+          "file_state": "solved",
+          "id": "306",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_306 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "solved",
+          "declarations": [
+            "erdos_321"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-10-15",
+          "file_says": "Let $R(N)$ be the size of the largest $A\\subseteq\\{1, ..., N\\}$ such that all sums $\\sum_{n\\in S} \\frac{1}{n}$ are distinct for $S\\subseteq A$. What is $R(N)$?",
+          "file_state": "open",
+          "id": "321",
+          "review": {
+            "class": "different_scope",
+            "note": "Database: solved (the asymptotic order of R(N) is known). File: the exact value R(N) = answer is stated as research open, with IsTheta/IsBigO variants below it."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_341"
+          ],
+          "file_formal_proof": [
+            "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos341.lean#L12"
+          ],
+          "file_last_change": "2026-11-16",
+          "file_says": "Let $A=\\{a_1 < \\cdots < a_k\\}$ be a finite set of positive integers and extend it to an infinite sequence $\\overline{A}=\\{a_1 < a_2 < \\cdots \\}$ by defining $a_{n+1}$ for $n \\geq k$ to be the least integer exceeding $a_n$ which is not of the form $a_i + a_j$ with $i,j \\leq n$. Is it true that the sequence of differences $a_{m+1}-a_m$ is eventually periodic? This problem is discussed under Problem ",
+          "file_state": "solved",
+          "id": "341",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_341 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_348"
+          ],
+          "file_formal_proof": [],
+          "file_last_change": "2026-10-14",
+          "file_says": "For what values of $0 \\leq m < n$ is there a complete sequence $A = \\{a_1 \\leq a_2 \\leq \\cdots\\}$ of integers such that 1. $A$ remains complete after removing any $m$ elements, but 2. $A$ is not complete after removing any $n$ elements. Geneson [Ge26, Theorem 1] proved that the pairs are exactly those with $m \\leq 1$. Completeness allows finitely many exceptions, and deletions remove indexed occur",
+          "file_state": "solved",
+          "id": "348",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_348 records the answer and its source (no formal_proof link)."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_371"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/JointDickman/PaperMain.lean#L21"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $P(n)$ denote the largest prime factor of $n$. Show that the set of $n$ with $P(n+1) > P(n)$ has density $\\frac{1}{2}$. This was proved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "371",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_371 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_424"
+          ],
+          "file_formal_proof": [
+            "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos424.lean#L6409"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $a_1 = 2$ and $a_2 = 3$ and continue the sequence by appending to $a_1, \\ldots, a_n$ all possible values of $a_i a_j - 1$ with $i \\neq j$. Is it true that the set of integers which eventually appear has positive density? As explained on [erdosproblems.com/424](https://www.erdosproblems.com/424), \"positive density\" here means positive *lower* density: is there $c > 0$ such that for all large $x",
+          "file_state": "solved",
+          "id": "424",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_424 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_431"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Ostmann/Complete.lean#L16"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Are there two infinite sets $A$ and $B$ such that $A+B$ agrees with the primes up to finitely many exceptions? This was disproved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "431",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_431 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_486"
+          ],
+          "file_formal_proof": [
+            "https://github.com/Konamiu/formal-conjectures/blob/c69df0584ca9767090f5a68c8f09f1ff3c93ab80/FormalConjectures/ErdosProblems/486.lean#L39",
+            "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos486.lean#L20"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $A \\subseteq \\mathbb{N}$, and for each $n \\in A$ choose some $X_n \\subseteq \\mathbb{Z}/n\\mathbb{Z}$. Let $B = \\{m \\in \\mathbb{N} : m \\not\\in X_n \\pmod{n} \\text{ for all } n \\in A \\text{ with } m > n\\}$. Must $B$ have a logarithmic density? The set $A$ is encoded by taking $X_n = \\emptyset$ for $n \\notin A$. Only positive moduli $n$ are considered, since $\\mathbb{Z}/0\\mathbb{Z} = \\mathbb{Z}$ wo",
+          "file_state": "solved",
+          "id": "486",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_486 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_489"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-489/F061/Erdos489.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $A\\subseteq \\mathbb{N}$ be a set such that $\\lvert A\\cap [1,x]\\rvert=o(x^{1/2})$. Let $B=\\{ n\\geq 1 : a\\nmid n\\textrm{ for all }a\\in A\\}$. If $B=\\{b_1 < b_2 < \\cdots\\}$ then is it true that $$\\lim_{x \\to \\infty} \\frac{1}{x}\\sum_{b_i < x}(b_{i+1}-b_i)^2$$ exists (and is finite)? For example, when $A=\\{p^2: p\\textrm{ prime}\\}$ then $B$ is the set of squarefree numbers, and the existence of this ",
+          "file_state": "solved",
+          "id": "489",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_489 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_520"
+          ],
+          "file_formal_proof": [
+            "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos520.lean#L24"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $f$ be a Rademacher multiplicative function. Does there exist some constant $c > 0$ such that, almost surely, $$ \\limsup_{N \\to \\infty} \\frac{\\sum_{m \\leq N} f(m)}{\\sqrt{N \\log \\log N}} = c? $$ The answer is no: Høystad [Hø26] (with GPT-5.6 Pro and Claude) proved, following the Halász–Lau–Tenenbaum–Wu–Caich martingale approach with Harper's low-moment estimates [Ha13], that almost surely $\\sum",
+          "file_state": "solved",
+          "id": "520",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_520 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_521"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-521/Research/LateFourthFinal.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $(\\epsilon_k)_{k\\geq 0}$ be independently uniformly chosen at random from $\\{-1,1\\}$. If $R_n$ counts the number of real roots of $f_n(z)=\\sum_{0\\leq k\\leq n}\\epsilon_k z^k$ then is it true that, almost surely, $$\\lim_{n\\to \\infty}\\frac{R_n}{\\log n}=\\frac{2}{\\pi}?$$ The answer is no: this almost-sure limit fails. This result was obtained first by others, who deserve the credit for the problem;",
+          "file_state": "solved",
+          "id": "521",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_521 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-09-25",
+          "db_state": "open (Lean)",
+          "declarations": [
+            "erdos_522"
+          ],
+          "file_formal_proof": [
+            "https://github.com/KitaKen1/erdos-522-strong-law/blob/9374493206d192708ef50f90f2752aa0dc690e16/lean/Erdos522StrongLawFC.lean#L9086-L9089",
+            "https://github.com/chreia/erdos-522/blob/57af1556d1b40f37d09d1270495acc0f282ff0fc/lean/Erdos522/Bridge/FormalConjectures.lean#L238-L253",
+            "https://github.com/chreia/erdos-522/blob/b3c1d7c089fcada59cc48cf664cd3d02157407ca/lean/Erdos522/Probability/IndependentCoefficientRadialLaws.lean#L39-L47"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $f(z)=\\sum_{0\\leq k\\leq n} \\epsilon_k z^k$ be a random polynomial, where $\\epsilon_k\\in \\{-1,1\\}$ independently uniformly at random for $0\\leq k\\leq n$. Is it true that, if $R_n$ is the number of roots of $f(z)$ in $\\{ z\\in \\mathbb{C} : \\lvert z\\rvert \\leq 1\\}$, then $$ \\frac{R_n}{n/2}\\to 1 $$ almost surely? There is some ambiguity as to whether the intended coefficient set is $\\{-1, 1\\}$ or $",
+          "file_state": "solved",
+          "id": "522",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_522 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-09-11",
+          "db_state": "open (Lean)",
+          "declarations": [
+            "erdos_550"
+          ],
+          "file_formal_proof": [
+            "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos550/Main.lean#L80"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $m_1\\leq\\cdots\\leq m_k$ and $n$ be sufficiently large. If $T$ is a tree on $n$ vertices and $G$ is the complete multipartite graph with vertex class sizes $m_1,\\ldots,m_k$ then prove that $$R(T,G)\\leq (\\chi(G)-1)(R(T,K_{m_1,m_2})-1)+m_1.$$ This problem is #16 in Ramsey Theory in the graphs problem collection. Li [Li26] proved this, combining an off-Turán tree-embedding theorem with a compactne",
+          "file_state": "solved",
+          "id": "550",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_550 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_604"
+          ],
+          "file_formal_proof": [
+            "https://github.com/MendozaLab/erdos-experiments/blob/09f72c57ed2d98906b9cf03bff2091f6fe73807f/proofs/erdos604/Erdos604Proof/ExternalApplication.lean#L17"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Given $n$ distinct points $A\\subset\\mathbb{R}^2$, must there be a point $x\\in A$ such that $$\\#\\{ d(x,y) : y \\in A\\} \\gg n^{1-o(1)}?$$ This is the pinned distance problem, a stronger form of Problem 89. Here $n^{1-o(1)}$ means: for every $\\varepsilon > 0$ and all large $n$, the bound is at least $n^{1-\\varepsilon}$. We do not count the distance $d(x, x) = 0$; this changes the count by one. This we",
+          "file_state": "solved",
+          "id": "604",
+          "review": {
+            "class": "file_answers_narrower_or_modified_statement",
+            "note": "The file states that this 'weak formulation' (n^{1-o(1)}) was proved; the docstring calls the problem a stronger form of Problem 89."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_655"
+          ],
+          "file_formal_proof": [
+            "https://github.com/AlperTheKing/formal-conjectures/blob/4aaaf544b6ed0ef22580787a8d8a19e85dc49556/FormalConjectures/ErdosProblems/655.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $x_1,\\ldots,x_n\\in \\mathbb{R}^2$ be such that no circle whose centre is one of the $x_i$ contains three other points. Are there at least $$(1+c)\\frac{n}{2}$$ distinct distances determined between the $x_i$, for some constant $c>0$ and all $n$ sufficiently large? The answer is **no**: as Zach Hunter observed, the regular `n`-gon (`n` points equally spaced on a circle) is valid and determines on",
+          "file_state": "solved",
+          "id": "655",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_655 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_684.upper_bound",
+            "erdos_684.lower_bound"
+          ],
+          "file_formal_proof": [
+            "https://github.com/AItoBit/erdos-684-elementary-bounds/blob/a59cf65171b19dc7785b767d3b88ad8ef754f3eb/Erdos684/Lower.lean",
+            "https://github.com/AItoBit/erdos-684-elementary-bounds/blob/a59cf65171b19dc7785b767d3b88ad8ef754f3eb/Solution.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $f(n)$ be the smallest $0 \\leq k \\leq n$ for which the factor of $\\binom{n}{k}$ supported on primes at most $k$ exceeds $n^2$. Give bounds for $f(n)$. An internal OpenAI model [APSSV26] has given an elementary argument which shows $f(n) \\ll (\\log n)^2$. This statement gives the nonoptimal constant $514$. The existence formulation avoids defining the minimum for small inputs.",
+          "file_state": "solved",
+          "id": "684",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched erdos_684.upper_bound / lower_bound (bounds), not a declaration named erdos_684."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_689"
+          ],
+          "file_formal_proof": [
+            "https://github.com/linrock/math-proofs/blob/54f272582dd71321ab9d458663d675edd3d0a463/erdos-689/Solution.lean#L18"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let `n` be sufficiently large. Is there some choice of congruence class `a_p` for all primes `2 ≤ p ≤ n` such that every integer in `[1,n]` satisfies at least two of the congruences `≡ a_p (mod p)`? Yes: this follows from the greedy-matching reduction of Chojecki [Ch26] combined with an unconditional Fourier-analytic proof of the required three-prime counting estimate.",
+          "file_state": "solved",
+          "id": "689",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_689 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_769"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-769/Research/Solution.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $c(n)$ be minimal such that if $k\\geq c(n)$ then the $n$-dimensional unit cube can be decomposed into $k$ homothetic $n$-dimensional cubes. Give good bounds for $c(n)$ — in particular, is it true that $c(n)\\gg n^n$? The `c(n) \\gg n^n` conjecture is **false**: for odd `n`, one can tile the unit `n`-cube into `k` homothetic cubes for every `k ≥ U(n)` with `U(n)/n^n → 0`, so `c(n)/n^n → 0` along ",
+          "file_state": "solved",
+          "id": "769",
+          "review": {
+            "class": "file_answers_narrower_or_modified_statement",
+            "note": "The file says the c(n) >> n^n conjecture is false, and that good bounds for c(n) in general remain open."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_796"
+          ],
+          "file_formal_proof": [
+            "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-796/Research/CanonicalTail.lean"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $k\\geq 2$ and let $g_k(n)$ be the largest possible size of $A\\subseteq \\{1,\\ldots,n\\}$ such that every $m$ has $<k$ solutions to $m=a_1a_2$ with $a_1<a_2\\in A$. Is it true that $$g_3(n)=\\frac{\\log\\log n}{\\log n}n+(c+o(1))\\frac{n}{\\log n}$$ for some constant $c$? The answer is yes: the rescaled error `normalizedError` converges.",
+          "file_state": "solved",
+          "id": "796",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_796 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_817"
+          ],
+          "file_formal_proof": [
+            "https://zenodo.org/records/22638810"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $k \\geq 3$. Define $g_k(n)$ to be the minimal $N$ such that $\\{1, ..., N\\}$ contains some $A$ of size $|A| = n$ such that $$ \\langle A\\rangle = \\left\\{\\sum_{a \\in A} \\epsilon_a a : \\epsilon_a \\in\\{0, 1\\}\\right\\} $$ contains no non-trivial $k$-term arithmetic progression. Estimate $g_k(n)$. In particular, is it true that $$ g_3(n) \\gg 3^n $$ The answer is no: Costa [Co26, Corollary 1.2] proved ",
+          "file_state": "solved",
+          "id": "817",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_817 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_821"
+          ],
+          "file_formal_proof": [
+            "https://github.com/cadamcat/totient-fibers-lean4/blob/dfce35707a67fce7362cb2bd95af8b80a0b0373e/Erdos821/Theorem.lean#L18"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Is it true that, for every $\\epsilon>0$, there exist infinitely many $n$ such that $g(n) > n^{1-\\epsilon}$? This was proved in [OpenAI26]; see the linked formal proof for more explanations.",
+          "file_state": "solved",
+          "id": "821",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_821 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_824"
+          ],
+          "file_formal_proof": [
+            "https://github.com/cadamcat/equal-divisor-sums-lean4/blob/6280393739de142f3c54160ce7083110ed55f194/Erdos824/Theorem.lean#L17"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $h(x)$ count the number of integers $1\\leq a<b<x$ such that $(a,b)=1$ and $\\sigma(a)=\\sigma(b)$, where $\\sigma$ is the sum of divisors function. Is it true that $h(x)>x^{2-o(1)}$? That is, is it true that for every $\\epsilon > 0$ we have $h(x) > x^{2-\\epsilon}$ for all large $x$? According to erdosproblems.com, Erdős [Er74b] proved that $\\limsup h(x)/x = \\infty$ and claimed a similar proof for",
+          "file_state": "solved",
+          "id": "824",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_824 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_836.parts.i",
+            "erdos_836.parts.ii"
+          ],
+          "file_formal_proof": [
+            "https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33",
+            "https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L41"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $r\\geq 2$ and let $G$ be an intersecting $r$-uniform hypergraph with chromatic number $3$. Must $G$ contain $O(r^2)$ many vertices? Vertices are counted in the union of the edges, so isolated vertices are excluded. Alon has provided a counterexample to the first question: this hypergraph is intersecting, its chromatic number is $3$, and it has $\\asymp 4^r/\\sqrt{r}$ many vertices.",
+          "file_state": "solved",
+          "id": "836",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched erdos_836.parts.i / parts.ii; no declaration named erdos_836."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_952"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/GaussianMoat/Main.lean#L102"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Is there an infinite sequence of distinct Gaussian primes $x_1,x_2,\\ldots$ such that $\\lvert x_{n+1}-x_n\\rvert \\ll 1$? No. This was disproved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "952",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_952 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_968"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/PrimeGaps/RatioCorollary.lean#L30"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Does the set `{n | u n < u (n+1)}` have positive lower density? Yes. This was proved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof.",
+          "file_state": "solved",
+          "id": "968",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_968 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_970"
+          ],
+          "file_formal_proof": [
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Jacobsthal/Conclusions/QuadraticBound.lean#L13"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let $h(k)$ be Jacobsthal's function, defined to as the minimal $m$ such that, if $n$ has at most $k$ prime factors, then in any set of $m$ consecutive integers there exists an integer coprime to $n$. Determine the order of magnitude of $h(k)$. In particular, is it true that $$h(k) \\ll k^2?$$ The bound $h(k) \\ll k^2$ was proved by an internal OpenAI model in September 2026 [OAI26a]; see the linked ",
+          "file_state": "solved",
+          "id": "970",
+          "review": {
+            "class": "file_answers_narrower_or_modified_statement",
+            "note": "The file says h(k) << k^2 was proved and that the order of magnitude of h(k) remains open."
+          }
+        },
+        {
+          "basis": "main statement erdos_N",
+          "db_last_update": "2026-10-11",
+          "db_state": "open (Lean)",
+          "declarations": [
+            "erdos_973"
+          ],
+          "file_formal_proof": [
+            "https://github.com/linrock/math-proofs/blob/1571a487465fb6a87f92dcc46f1bd71b0846c413/erdos-973/Solution.lean#L47"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Does there exist a constant $C>1$ such that, for every $n\\geq 2$, there exists a sequence $z_i\\in \\mathbb{C}$ with $z_1=1$ and $\\lvert z_i\\rvert \\geq 1$ for all $1\\leq i\\leq n$ with $\\max_{2\\leq k\\leq n+1}\\left\\lvert \\sum_{1\\leq i\\leq n}z_i^k\\right\\rvert < C^{-n}$? This is Problem 7.3 in [Ha74], where it is attributed to Erdős. The answer is no, by Luo, Yang and Zhu [LYZ26] (and via the residual-p",
+          "file_state": "solved",
+          "id": "973",
+          "review": {
+            "class": "file_records_resolution",
+            "note": "The docstring of erdos_973 records the answer and its source and the attribute links a formal proof."
+          }
+        },
+        {
+          "basis": "preregistered fallback (erdos_N... declarations)",
+          "db_last_update": "2025-08-31",
+          "db_state": "open",
+          "declarations": [
+            "erdos_978.variants.sub_one",
+            "erdos_978.parts.i",
+            "erdos_978.variants.sub_two",
+            "erdos_978.variants.allow_fixed_divisors",
+            "erdos_978.parts.ii",
+            "erdos_978.parts.iii"
+          ],
+          "file_formal_proof": [
+            "https://github.com/mo271/formal-conjectures/blob/3b5d6ac2555cd63b83d418c29ff040876be9dee0/FormalConjectures/ErdosProblems/978.lean#L64",
+            "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/PowerFree/Main.lean#L144"
+          ],
+          "file_last_change": "2026-10-29",
+          "file_says": "Let `f ∈ ℤ[X]` be an irreducible polynomial with positive leading coefficient. Suppose that the degree `k` of `f` is larger than `2` and is not equal to a power of `2`. Then the set of `n` such that `f n` is `(k - 1)`-th power free is infinite, and this is proved in [Er53].",
+          "file_state": "solved",
+          "id": "978",
+          "review": {
+            "class": "withdrawn_rule_artifact",
+            "note": "Matched a mix of erdos_978.variants.* and erdos_978.parts.*; no declaration named erdos_978."
+          }
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "FC-5",
+      "n_checked": 1014,
+      "n_exceptions": 53,
+      "n_unparseable": 0,
+      "note": "compared: 1014 (843 on the main statement erdos_N, the rest on the preregistered fallback); flagged by the preregistered rule: 53; not comparable: 141. Hand review of every flag: {'file_records_resolution': 38, 'withdrawn_rule_artifact': 9, 'file_answers_narrower_or_modified_statement': 5, 'different_scope': 1}",
+      "title": "Erdős status drift: the file's research category agrees with the erdosproblems.com database status",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "db_formal_status": "Lean",
+          "db_state": "solved (Lean)",
+          "file_state": "solved",
+          "id": "1026"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "1128"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "1129"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "146"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "180"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "228"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "239"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "285"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "316"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "384"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "open (Lean)",
+          "file_state": "open",
+          "id": "390"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "399"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "405"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "433"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "481"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "651"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "659"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "solved (Lean)",
+          "file_state": "solved",
+          "id": "694"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "solved (Lean)",
+          "file_state": "solved",
+          "id": "696"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "716"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "756"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "proved (Lean)",
+          "file_state": "solved",
+          "id": "793"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "90"
+        },
+        {
+          "db_formal_status": "Lean",
+          "db_state": "disproved (Lean)",
+          "file_state": "solved",
+          "id": "994"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "FC-6",
+      "n_checked": 1014,
+      "n_exceptions": 24,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Formal-proof drift (descriptive): the database records a Lean proof but the file's main statement has no formal_proof link",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "FC-7",
+      "n_checked": 1221,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Coverage: database 'formalized: yes' without a file here, and files whose database entry says 'formalized: no' (descriptive)",
+      "unparseable": [],
+      "verdict": "pass"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Problems whose status changed are re-tagged (CONTRIBUTING.md asks contributors to do this)",
+      "detail": "After hand review: 43 Erdős files tag the main statement research solved while the database records the problem as open-like, and 1 the reverse. These are disagreements between two sources, each with its evidence; most files record a 2026 resolution after the database's last status update. 9 preregistered flags were withdrawn as rule artifacts; 141 problems could not be compared (reasons listed).",
+      "evidence": {
+        "open_but_solved": [
+          "321"
+        ],
+        "solved_but_open": [
+          "3",
+          "130",
+          "131",
+          "138",
+          "172",
+          "181",
+          "184",
+          "196",
+          "254",
+          "260",
+          "267",
+          "289",
+          "306",
+          "341",
+          "348",
+          "371",
+          "424",
+          "431",
+          "486",
+          "489",
+          "520",
+          "521",
+          "522",
+          "550",
+          "604",
+          "655",
+          "689",
+          "769",
+          "796",
+          "817",
+          "821",
+          "824",
+          "952",
+          "968",
+          "970",
+          "973",
+          "1033",
+          "1097",
+          "1133",
+          "1150",
+          "1188",
+          "1207",
+          "1212"
+        ]
+      },
+      "id": "FC-C1",
+      "quote": "Mark a problem as solved",
+      "source": "https://github.com/google-deepmind/formal-conjectures",
+      "verdict": "mismatch"
+    }
+  ],
+  "inputs": {
+    "erdosproblems": "641a78e3debdcbb2d53b936d3c4c7d9528c55a90",
+    "formal-conjectures": "b576d527b271b936f9e61c0e367c302d7386bc80"
+  },
+  "module": "formal_conjectures",
+  "not_comparable": [
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_7"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is there a covering system all of whose moduli are odd (and greater than 1)?",
+      "file_state": "open",
+      "id": "7",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_12.parts.i",
+        "erdos_12.parts.ii",
+        "erdos_12.parts.iii",
+        "erdos_12.variants.erdos_sarkozy_density_0",
+        "erdos_12.variants.erdos_sarkozy",
+        "erdos_12.variants.example",
+        "erdos_12.variants.schoen",
+        "erdos_12.variants.baier"
+      ],
+      "file_formal_proof": [
+        "https://github.com/mo271/formal-conjectures/blob/118a6a60df73a9f47d6c89f3cdb3786eaa2e8d0a/FormalConjectures/ErdosProblems/12.lean#L740",
+        "https://github.com/mo271/formal-conjectures/blob/8d872b465955e46e2d28bc165d186ea41fd0da9e/FormalConjectures/ErdosProblems/12.lean#L810"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $A$ be an infinite set such that there are no distinct $a,b,c \\in A$ such that $a \\mid (b+c)$ and $b,c > a$. Is there such an $A$ with $\\liminf \\frac{|A \\cap \\{1, \\dotsc, N\\}|}{N^{1/2}} > 0$ ? The DeepMind prover agent has found a formal proof of this statement.",
+      "file_state": "mixed",
+      "id": "12",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "decidable",
+      "declarations": [
+        "erdos_19"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "If $G$ is an edge-disjoint union of $n$ copies of $K_n$, then is $\\chi(G) = n$?",
+      "file_state": "open",
+      "id": "19",
+      "reason": "database state 'decidable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_23"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Can every triangle-free graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?",
+      "file_state": "open",
+      "id": "23",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_64"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Does every finite graph with minimum degree at least $3$ contain a cycle of length $2^k$ for some $k \\geq 2$?",
+      "file_state": "open",
+      "id": "64",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_65.parts.i",
+        "erdos_65.parts.ii",
+        "erdos_65.variants.liu_montgomery"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $G$ be a graph with $n$ vertices and $kn$ edges, and $a_1<a_2<\\cdots$ be the lengths of cycles in $G$. Assume $n>0$. Is it true that $$\\sum\\frac{1}{a_i}\\gg \\log k?$$ Gyárfás, Komlós, and Szemerédi [GKS84] have proved that this sum is $\\gg \\log k$, so that only the second question remains. The bound is stated for all sufficiently large $k$: [GKS84, Theorem 4'] proves it for $k \\geq b$, where $b",
+      "file_state": "mixed",
+      "id": "65",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_80.parts.i",
+        "erdos_80.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $c>0$ and let $f_c(n)$ be the maximal $m$ such that every graph $G$ with $n$ vertices and at least $cn^2$ edges, where each edge is contained in at least one triangle, must contain a book of size $m$, that is, an edge shared by at least $m$ different triangles. Estimate $f_c(n)$. In particular, is it true that $f_c(n)>n^\\epsilon$ for some $\\epsilon>0$? The answer is no. Fox and Loh [FoLo12] pr",
+      "file_state": "mixed",
+      "id": "80",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_97"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Does every convex polygon have a vertex with no other 4 vertices equidistant from it?",
+      "file_state": "open",
+      "id": "97",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_107"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $f(n)$ be minimal such that any $f(n)$ points in $ℝ^2$, no three on a line, contain $n$ points which form the vertices of a convex $n$-gon. Prove that $f(n) = 2^{n-2} + 1$.",
+      "file_state": "open",
+      "id": "107",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-12-28",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_114"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "If $p(z) \\in \\mathbb{C}[z]$ is a monic polynomial of degree $n$, is the length of the curve $\\{z \\in \\mathbb{C} : \\lvert p(z)\\rvert = 1\\}$ maximised when $p(z) = z^n - 1$? We require $n \\geq 1$. For $n = 0$ the only monic polynomial is $1$, whose level set is all of $\\mathbb{C}$, while $z^0 - 1 = 0$ has an empty level set.",
+      "file_state": "open",
+      "id": "114",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "id": "124",
+      "reason": "no research statement named erdos_N found"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-10-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_128"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let G be a graph with n vertices such that every induced subgraph on ≥ $n/2$ vertices has more than $n^2/50$ edges. Must G contain a triangle?",
+      "file_state": "open",
+      "id": "128",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_143.parts.i",
+        "erdos_143.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-09",
+      "file_says": "Does this imply that $$ \\liminf \\frac{|A \\cap [1,x]|}{x} = 0? $$ The answer is yes: Koukoulopoulos, Lamzouri and Lichtman proved that every such $A$ satisfies $\\sum_{x \\in A,\\, x < n} \\frac{1}{x} = o(\\log n)$ ([arXiv:2502.09539](https://arxiv.org/abs/2502.09539), Theorem 1), and this implies $\\liminf \\frac{|A \\cap [1,x]|}{x} = 0$ by partial summation.",
+      "file_state": "mixed",
+      "id": "143",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_160.known_upper",
+        "erdos_160.better_upper",
+        "erdos_160.better_lower",
+        "erdos_160.variants.known_lower"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-15",
+      "file_says": "On [Mathoverflow](https://mathoverflow.net/a/410815) user [leechlattice](https://mathoverflow.net/users/125498/leechlattice) shows that $h(n) \\ll n^{\\frac 2 3}$.",
+      "file_state": "mixed",
+      "id": "160",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_168.parts.i",
+        "erdos_168.parts.ii",
+        "erdos_168.variants.limit_exists"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "What is the limit $F(N)/N$ as $N \\to \\infty$?",
+      "file_state": "mixed",
+      "id": "168",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "id": "170",
+      "reason": "no research statement named erdos_N found"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-01-10",
+      "db_state": "disproved (Lean)",
+      "declarations": [
+        "erdos_205.parts.i",
+        "erdos_205.parts.ii",
+        "erdos_205.parts.iii",
+        "erdos_205.variants.many_prime_factors",
+        "erdos_205.variants.odd_counterexamples"
+      ],
+      "file_formal_proof": [
+        "https://github.com/plby/lean-proofs/blob/main/src/v4.29.1/ErdosProblems/Erdos205.lean"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is it true that all sufficiently large $n$ can be written as $2^k+m$ for some $k\\geq 0$, where $\\Omega(m)<\\log\\log m$? (Here $\\Omega(m)$ is the number of prime divisors of $m$ counted with multiplicity.) Barreto and Leeham, using ChatGPT and Aristotle, have proved a negative answer, which was quantified by Tao and Alexeev (see the comments): in fact there are infinitely many $n$ such that, for all",
+      "file_state": "mixed",
+      "id": "205",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-09-28",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_242"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "For every $n>2$ there exist distinct integers $1 ≤ x < y < z$ such that $\\frac 4 n = \\frac 1 x + \\frac 1 y + \\frac 1 z$.",
+      "file_state": "open",
+      "id": "242",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_261.parts.i",
+        "erdos_261.variants.le_10000",
+        "erdos_261.parts.ii",
+        "erdos_261.parts.iii",
+        "erdos_261.variants.two_representations"
+      ],
+      "file_formal_proof": [
+        "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos261_erdos_261_parts_i.lean#L102",
+        "https://github.com/g8r-b8/erdos261-lean/blob/976bddf21eafc93ea86a7a1bfd92b847070a6f31/Erdos261.lean#L87",
+        "https://github.com/linrock/math-proofs/blob/b53791ff6294b4b90e3653970367f127a52fd16e/erdos-261/Solution.lean#L85"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Are there infinitely many positive integers $n$ such that there exist some $t \\ge 2$ and distinct integers $a_1, \\ldots, a_t \\ge 1$ satisfying $$\\frac{n}{2^n} = \\sum_{1 \\le k \\le t} \\frac{a_k}{2^{a_k}}?$$ In [Er88c], Erdős notes that Cusick had a simple proof that infinitely many such $n$ exist.",
+      "file_state": "mixed",
+      "id": "261",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_263.parts.i",
+        "erdos_263.parts.ii",
+        "erdos_263.variants.folklore",
+        "erdos_263.variants.sub_doubly_exponential",
+        "erdos_263.variants.super_doubly_exponential",
+        "erdos_263.variants.super_doubly_exponential_eventual",
+        "erdos_263.variants.doubly_exponential_all_but_countable"
+      ],
+      "file_formal_proof": [
+        "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos263_erdos_263_variants_folklore.lean#L399",
+        "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos263_erdos_263_variants_super_doubly_exponential_eventual.lean#L515",
+        "https://github.com/arex1337/erdos-263-lean/blob/95de79a5cd49050df80e95be6cfc161580830799/Erdos263/Folklore.lean#L700"
+      ],
+      "file_last_change": "2026-11-01",
+      "file_says": "Is $a_n = 2^{2^n}$ an irrationality sequence in the above sense?",
+      "file_state": "mixed",
+      "id": "263",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_264.parts.i",
+        "erdos_264.parts.ii",
+        "erdos_264.variants.example",
+        "erdos_264.variants.ko_tao_neg",
+        "erdos_264.variants.ko_tao_pos"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is $2^n$ an example of an irrationality sequence? Kovač and Tao proved that it is not [KoTa24] [KoTa24] Kovač, V. and Tao T., On several irrationality problems for Ahmes series. arXiv:2406.17593 (2024).",
+      "file_state": "mixed",
+      "id": "264",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_269.variants.rational",
+        "erdos_269.variants.irrational",
+        "erdos_269.variants.infinite"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $P$ be a finite set of primes with $|P| \\ge 2$ and let $\\{a_1 < a_2 < \\dots\\}$ be the set of positive integers whose prime factors are all in $P$. Is the sum $$ \\sum_{n=1}^\\infty \\frac{1}{[a_1,\\ldots,a_n]} $$ rational?",
+      "file_state": "mixed",
+      "id": "269",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-12-05",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_287"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $k\\geq2$. Is it true that, for any distinct integers $1 < n_1 < \\cdots < n_k$ such that $\\sum_{i=1}^k \\frac{1}{n_i} = 1$, we must have $\\max(n_{i+1} - n_i) \\geq 3$?",
+      "file_state": "open",
+      "id": "287",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_291.parts.i",
+        "erdos_291.parts.ii",
+        "erdos_291.variants.steinerberger_generalization",
+        "erdos_291.variants.shiu_heuristic_asymptotic",
+        "erdos_291.variants.shiu_heuristic_density_zero",
+        "erdos_291.variants.wu_yan"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $n\\geq 1$ and define $L_n$ to be the least common multiple of $\\{1,\\ldots,n\\}$ and $a_n$ by $\\sum_{1\\leq k\\leq n}\\frac{1}{k}=\\frac{a_n}{L_n}$. Is it true that $(a_n,L_n)=1$ occurs for infinitely many $n$?",
+      "file_state": "mixed",
+      "id": "291",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_302.parts.i",
+        "erdos_302.parts.ii",
+        "erdos_302.variants.lower_half",
+        "erdos_302.variants.lower_five_eighths",
+        "erdos_302.variants.upper_nine_tenths",
+        "erdos_302.variants.upper_0_8461739827964010"
+      ],
+      "file_formal_proof": [
+        "https://github.com/KitaKen1/erdos-302-upper-bound/blob/9447ceb/lean/Erdos302ReflectiveUpperFC.lean#L92-L99"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $f(N)$ be the size of the largest $A\\subseteq \\{1,\\ldots,N\\}$ such that there are no solutions to $$\\frac{1}{a}= \\frac{1}{b}+\\frac{1}{c}$$ with distinct $a,b,c\\in A$? Estimate $f(N)$. The colouring version of this is [303], which was solved by Brown and Rödl [BrRo91].",
+      "file_state": "mixed",
+      "id": "302",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-09-09",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_307"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Are there two finite set of primes $P$ and $Q$ such that $$ 1 = \\left( \\sum_{p \\in P} \\frac{1}{p} \\right) \\left( \\sum_{q \\in Q} \\frac{1}{q} \\right) $$ ? Asked by Barbeau [Ba76]. [Ba76] Barbeau, E. J., _Computer challenge corner: Problem 477: A brute force program._",
+      "file_state": "open",
+      "id": "307",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "proved",
+      "declarations": [
+        "erdos_308.parts.i",
+        "erdos_308.parts.ii",
+        "erdos_308.variants.shape",
+        "erdos_308.variants.croot",
+        "erdos_308.variants.all_N"
+      ],
+      "file_formal_proof": [
+        "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos308.lean#L458"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $N\\geq 1$. What is the smallest integer not representable as the sum of distinct unit fractions with denominators from $\\{1,\\ldots,N\\}$? This was essentially solved by Croot [Cr99] (see `erdos_308.variants.croot`); in particular, for all sufficiently large $N$, the smallest such integer is either $m_N$ or $m_N+1$, where $m_N=\\lfloor \\sum_{n\\leq N}\\frac{1}{n}\\rfloor$.",
+      "file_state": "mixed",
+      "id": "308",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_323.parts.i",
+        "erdos_323.parts.ii",
+        "erdos_323.variants.k_eq_2",
+        "erdos_323.variants.k_gt_2"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is it true that $f_{k,k}(x) \\gg_\\epsilon x^{1-\\epsilon}$ for all $\\epsilon>0$? This would have significant applications to Waring's problem. Erdős and Graham describe this as 'unattackable by the methods at our disposal'.",
+      "file_state": "mixed",
+      "id": "323",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_354.parts.i",
+        "erdos_354.parts.ii"
+      ],
+      "file_formal_proof": [
+        "https://github.com/Andrewyzzz/erdos354/blob/c735d9389a79a2aa20fc04103d8890dd330b531e/formalization/Dyadic354/UpstreamBridge.lean#L34"
+      ],
+      "file_last_change": "2026-11-05",
+      "file_says": "Let $\\alpha,\\beta\\in \\mathbb{R}_{>0}$ such that $\\alpha/\\beta$ is irrational. Is the multiset $$\\{ \\lfloor \\alpha\\rfloor,\\lfloor 2\\alpha\\rfloor,\\lfloor 4\\alpha\\rfloor,\\ldots\\}\\cup \\{ \\lfloor \\beta\\rfloor,\\lfloor 2\\beta\\rfloor,\\lfloor 4\\beta\\rfloor,\\ldots\\}$$ complete? Yu and Chen [YC26] prove an affirmative answer. They also prove that the set of nonzero values remains complete after deletion of a",
+      "file_state": "mixed",
+      "id": "354",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_357.parts.i",
+        "erdos_357.parts.ii.bigO_version",
+        "erdos_357.parts.ii.bigO_version_symm",
+        "erdos_357.parts.ii.bigTheta_version",
+        "erdos_357.parts.ii.littleO_version",
+        "erdos_357.parts.ii.littleO_version_symm",
+        "erdos_357.variants.weisenberg",
+        "erdos_357.variants.infinite_set_lower_density",
+        "erdos_357.variants.infinite_set_density",
+        "erdos_357.variants.infinite_set_sum",
+        "erdos_357.variants.hegyvari",
+        "erdos_357.variants.monotone.parts.i",
+        "erdos_357.variants.monotone.parts.ii.bigO_version",
+        "erdos_357.variants.monotone.parts.ii.bigO_version_symm",
+        "erdos_357.variants.monotone.parts.ii.bigTheta_version",
+        "erdos_357.variants.monotone.parts.ii.littleO_version",
+        "erdos_357.variants.monotone.parts.ii.littleO_version_symm"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-15",
+      "file_says": "Let $f(n)$ be the maximal $k$ such that there exist integers $1 \\le a_1 < \\dotsc < a_k \\le n$ such that all sums of the shape $\\sum_{u \\le i \\le v} a_i$ are distinct. Is $f(n)=o(n)$?",
+      "file_state": "mixed",
+      "id": "357",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-08-23",
+      "db_state": "proved (Lean)",
+      "declarations": [
+        "erdos_358.parts.i",
+        "erdos_358.parts.ii",
+        "erdos_358.variants.prime_set",
+        "erdos_358.variants.prime_set_density_representation",
+        "erdos_358.variants.one_le"
+      ],
+      "file_formal_proof": [
+        "https://github.com/plby/lean-proofs/blob/1268917deaaaa0d674f651287027baa26cea9920/src/latest/ErdosProblems/Erdos358.lean#L9111",
+        "https://github.com/plby/lean-proofs/blob/1268917deaaaa0d674f651287027baa26cea9920/src/latest/ErdosProblems/Erdos358.lean#L9115"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $A=\\{a_1 < \\cdots\\}$ be an infinite sequence of integers. Let $f(n)$ count the number of solutions to $$n=\\sum_{u\\leq i\\leq v}a_i.$$ Is there such an $A$ for which $f(n)\\to \\infty$ as $n\\to \\infty$? Tao [Ta26] constructed such a sequence with $f(n) \\gg \\log n$ for all sufficiently large $n$.",
+      "file_state": "mixed",
+      "id": "358",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_364"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "There is no consecutive triple of powerful numbers.",
+      "file_state": "open",
+      "id": "364",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-09-20",
+      "db_state": "open",
+      "declarations": [
+        "erdos_365.parts.i",
+        "erdos_365.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Do all pairs of consecutive powerful numbers $n$ and $n+1$ come from solutions to Pell equations? In other words, must either $n$ or $n+1$ be a square? The answer to the first question is no: Golomb [Go70] observed that both $12167=23^3$ and $12168=2^3 3^2 13^2$ are powerful. We require $n>0$ since `Nat.Powerful` also includes $0$.",
+      "file_state": "mixed",
+      "id": "365",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_366"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Are there any $2$-full $n$ such that $n+1$ is $3$-full?",
+      "file_state": "open",
+      "id": "366",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_367.parts.i",
+        "erdos_367.parts.ii",
+        "erdos_367.variants.k_le_two",
+        "erdos_367.variants.k_ge_three_lower",
+        "erdos_367.variants.higher_full_parts"
+      ],
+      "file_formal_proof": [
+        "https://github.com/kusasyu36/erdos367-higher-full-parts/blob/9c995fbb1ec62bd675ac9bc162f9e2337d6db4f9/Erdos367HigherFullParts.lean#L57"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $B_2(n)$ be the $2$-full part of $n$ (that is, $B_2(n)=n/n'$ where $n'$ is the product of all primes that divide $n$ exactly once). Is it true that, for every fixed $k \\geq 1$, $\\prod_{n \\leq m < n+k} B_2(m) \\ll n^{2+o(1)}$?",
+      "file_state": "mixed",
+      "id": "367",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_368.lower_bound",
+        "erdos_368.upper_bound",
+        "erdos_368.variants.tendsto",
+        "erdos_368.variants.subpower"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-08",
+      "file_says": "How large is the largest prime factor of $n(n+1)$? The truth is probably $F(n)\\gg (\\log n)^2$ for all $n$.",
+      "file_state": "mixed",
+      "id": "368",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_375"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is `Erdos375Prop` true?",
+      "file_state": "open",
+      "id": "375",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_382.parts.i",
+        "erdos_382.parts.ii",
+        "erdos_382.variants.ramachandra"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-20",
+      "file_says": "Let $u \\leq v$ be such that the largest prime dividing $\\prod_{u \\leq m \\leq v} m$ appears with exponent at least $2$. Is it true that $v - u = v^{o(1)}$? We read this as: for every $\\epsilon > 0$, every such pair with $v$ large enough satisfies $v - u \\leq v^{\\epsilon}$. Cambie observed that this question reduces to old conjectures on gaps between primes; for example, it follows from Cramér's con",
+      "file_state": "mixed",
+      "id": "382",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-28",
+      "db_state": "open",
+      "declarations": [
+        "erdos_394.parts.i",
+        "erdos_394.parts.ii",
+        "erdos_394.variants.hall_bound",
+        "erdos_394.variants.hall_conjecture",
+        "erdos_394.variants.lower_bound",
+        "erdos_394.variants.factorial_gap_conjecture",
+        "erdos_394.variants.factorial_gap_10"
+      ],
+      "file_formal_proof": [
+        "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-394/Research/DenseHierarchyLittleO.lean",
+        "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-394/Research/FirstQuestion.lean"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is it true that $\\sum_{n\\leq x}t_2(n)\\ll \\frac{x^2}{(\\log x)^c}$ for some $c>0$?",
+      "file_state": "mixed",
+      "id": "394",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_398"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "**Brocard's Problem** Does $n! + 1 = m^2$ have integer solutions other than $n = 4, 5, 7$?",
+      "file_state": "open",
+      "id": "398",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_400.parts.i",
+        "erdos_400.parts.ii",
+        "erdos_400.variants.upper_bound"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Can one show that $\\sum_{n\\leq x}g_k(n) \\sim c_k x\\log x$ for some constant $c_k$?",
+      "file_state": "mixed",
+      "id": "400",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_408.parts.i",
+        "erdos_408.parts.ii",
+        "erdos_408.variants.pillai",
+        "erdos_408.variants.ford_konyagin_luca"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $\\phi(n)$ be the Euler totient function and $\\phi_k(n)$ be the iterated $\\phi$ function, so that $\\phi_1(n)=\\phi(n)$ and $\\phi_k(n)=\\phi(\\phi_{k-1}(n))$. Let $$f(n) = \\min\\{k : \\phi_k(n)=1\\}.$$ Does $f(n)/\\log n$ have a distribution function? We ask for a distribution function $F$ (non-decreasing, with $F(-\\infty) = 0$ and $F(+\\infty) = 1$) such that, for every continuity point $c$ of $F$, the",
+      "file_state": "mixed",
+      "id": "408",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_413.parts.i",
+        "erdos_413.variants.hasPosDensity_barrier_expProd",
+        "erdos_413.variants.bigOmega",
+        "erdos_413.variants.bigOmega_largest_barrier_lt_100k",
+        "erdos_413.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Are there infinitely many barriers for `ω`?",
+      "file_state": "mixed",
+      "id": "413",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_416.parts.i",
+        "erdos_416.variants.regularly_varying",
+        "erdos_416.parts.ii",
+        "erdos_416.variants.Pillai",
+        "erdos_416.variants.Erdos",
+        "erdos_416.variants.Maier_Pomerance",
+        "erdos_416.variants.Ford"
+      ],
+      "file_formal_proof": [
+        "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/TotientAsymptotic/UnconditionalMain.lean#L12"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let `V(x)` count the number of `n≤x` such that `ϕ(m)=n` is solvable. Does `V(2x)/V(x)→2` ? Yes. This was proved by an internal OpenAI model in September 2026 [OAI26a]; see the linked Lean proof, which gives `V(cx)/V(x)→c` for every fixed `c>0`.",
+      "file_state": "mixed",
+      "id": "416",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_420.parts.i",
+        "erdos_420.parts.ii",
+        "erdos_420.parts.iii",
+        "erdos_420.variants.log_frequently_lt_two",
+        "erdos_420.variants.rankin_frequently_lt_two",
+        "erdos_420.variants.pow_four_ninths"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-17",
+      "file_says": "If $\\tau(n)$ counts the number of divisors of $n$ then let $$F(f,n)=\\frac{\\tau((n+\\lfloor f(n)\\rfloor)!)}{\\tau(n!)}.$$ Is it true that $$\\lim_{n\\to \\infty}F((\\log n)^C,n)=\\infty$$ for large $C$? \"For large $C$\" means for all sufficiently large real $C$. Since $(\\log n)^C$ increases with $C$ for $n \\geq 3$ and $F(f,n)$ is nondecreasing in $f(n)$, this is equivalent to asking for one such $C$.",
+      "file_state": "mixed",
+      "id": "420",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_436.parts.i",
+        "erdos_436.parts.ii",
+        "erdos_436.variants.two_two",
+        "erdos_436.variants.three_two",
+        "erdos_436.variants.four_two",
+        "erdos_436.variants.five_two",
+        "erdos_436.variants.six_two",
+        "erdos_436.variants.seven_two",
+        "erdos_436.variants.three_three",
+        "erdos_436.variants.even_three",
+        "erdos_436.variants.ge_four"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-19",
+      "file_says": "If $p$ is a prime and $k, m \\geq 2$, let $r(k, m, p)$ be the minimal $r$ such that $r, r + 1, \\ldots, r + m - 1$ are all $k$th power residues modulo $p$, and let $\\Lambda(k, m) = \\limsup_{p \\to \\infty} r(k, m, p)$. Is $\\Lambda(k, 2)$ finite for all $k$? A question of Lehmer and Lehmer [LeLe62]. Hildebrand [Hi91] proved that $\\Lambda(k, 2)$ is finite for all $k \\geq 2$.",
+      "file_state": "mixed",
+      "id": "436",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_456.parts.i",
+        "erdos_456.parts.ii",
+        "erdos_456.parts.iii",
+        "erdos_456.variants.linniks_theorem",
+        "erdos_456.variants.infinitely_many_n",
+        "erdos_456.variants.m_div_n"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is it true that $m_n<p_n$ for almost all $n$?",
+      "file_state": "mixed",
+      "id": "456",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_458"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $\\operatorname{lcm}(1, \\dots, n)$ denote the least common multiple of $\\{1, \\dots, n\\}$. Let $p_k$ be the $k$-th prime. Is it true that for all $k \\geq 1$, $\\operatorname{lcm}(1, \\dots, p_{k+1}-1) < p_k \\cdot \\operatorname{lcm}(1, \\dots, p_k)$?",
+      "file_state": "open",
+      "id": "458",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_470.parts.i",
+        "erdos_470.parts.ii",
+        "erdos_470.variants.weird_pos_density",
+        "erdos_470.variants.prime_gap_imp_inf_prim_weird",
+        "erdos_470.variants.odd_weird_10_pow_21",
+        "erdos_470.variants.odd_weird_prime_div",
+        "erdos_470.variants.abundancy_index"
+      ],
+      "file_formal_proof": [
+        "https://github.com/HowieHwong/lean-erdos-proofs/blob/40216cfee225ec5c9f122a48703e671a9f47db90/Erdos/P470.lean#L88"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Are there any odd weird numbers?",
+      "file_state": "mixed",
+      "id": "470",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2026-03-29",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_488"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $A$ be a finite set and $$B=\\{ n \\geq 1 : a\\mid n\\textrm{ for some }a\\in A\\}.$$ Is it true that, for every $m>n\\geq \\max(A)$, $$\\frac{\\lvert B\\cap [1,m]\\rvert }{m}< 2\\frac{\\lvert B\\cap [1,n]\\rvert}{n}?$$",
+      "file_state": "open",
+      "id": "488",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2026-09-03",
+      "db_state": "not disprovable",
+      "declarations": [
+        "erdos_501"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "For every $x \\in \\mathbb{R}$ let $A_x \\subset \\mathbb{R}$ be a bounded set with outer measure $< 1$. Must there exist an infinite independent set, that is, some infinite $X \\subseteq \\mathbb{R}$ such that $x \\notin A_y$ for all $x \\neq y \\in X$? If the sets $A_x$ are closed and have measure $< 1$, then must there exist an independent set of size $3$? Known results: Erdős–Hajnal [ErHa60] proved the",
+      "file_state": "open",
+      "id": "501",
+      "reason": "database state 'not disprovable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "decidable",
+      "declarations": [
+        "erdos_506"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-13",
+      "file_says": "What is the minimum number of circles determined by any $n$ points in $\\mathbb{R}^2$, not all on a circle? There is clearly some non-degeneracy condition intended here - probably either that not all the points are on a line, or the stronger condition that no three points are on a line. The answer is known for $n > 393$ (see `erdos_506.variants.large_n`) but the problem appears to remain open for s",
+      "file_state": "open",
+      "id": "506",
+      "reason": "database state 'decidable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_507.equivalent",
+        "erdos_507.lower",
+        "erdos_507.upper",
+        "erdos_507.variants.upper_trivial",
+        "erdos_507.variants.lower_erdos",
+        "erdos_507.variants.lower_kps82",
+        "erdos_507.variants.upper_cpz24"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-15",
+      "file_says": "Let $\\alpha(n)$ be such that every set of $n$ points in the unit disk contains three points which determine a triangle of area at most $\\alpha(n)$. Estimate $\\alpha(n)$.",
+      "file_state": "mixed",
+      "id": "507",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "id": "508",
+      "reason": "no research statement named erdos_N found"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "solved",
+      "declarations": [
+        "erdos_542.parts.i",
+        "erdos_542.variants.sharp",
+        "erdos_542.parts.ii",
+        "erdos_542.variants.schinzel_szekeres",
+        "erdos_542.variants.log_power",
+        "erdos_542.variants.chen",
+        "erdos_542.variants.one_add_little_o",
+        "erdos_542.variants.only_two"
+      ],
+      "file_formal_proof": [
+        "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos542.lean#L2114"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is it true that if $A\\subseteq\\{1,\\ldots,n\\}$ is a set such that $[a,b]>n$ for all $a\\neq b$, where $[a,b]$ is the least common multiple, then $$\\sum_{a\\in A}\\frac{1}{a}\\leq \\frac{31}{30}?$$ The answer is yes, proved by Schinzel and Szekeres [ScSz59]. The bound is best possible as $A=\\{2,3,5\\}$ demonstrates.",
+      "file_state": "mixed",
+      "id": "542",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "decidable",
+      "declarations": [
+        "erdos_551"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "Prove that $$R(C_k,K_n)=(k-1)(n-1)+1$$ for $k\\geq n\\geq 3$ (except when $n=k=3$). Asked by Erdős, Faudree, Rousseau, and Schelp. This problem is #18 in Ramsey Theory in the graphs problem collection.",
+      "file_state": "open",
+      "id": "551",
+      "reason": "database state 'decidable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_552.parts.i",
+        "erdos_552.parts.ii",
+        "erdos_552.variants.succ_le_add_two"
+      ],
+      "file_formal_proof": [
+        "https://github.com/agnt-gg/erdos-lean/blob/8e5972f4e6787049b168e5350b1a2badc9eb8bcd/Erdos/Erdos552.lean#L292"
+      ],
+      "file_last_change": "2026-11-13",
+      "file_says": "Determine the Ramsey number $$R(C_4, S_n),$$ where $S_n=K_{1,n}$ is the star on $n+1$ vertices. A problem of Burr, Erdős, Faudree, Rousseau, and Schelp [BEFRS89]. This problem is #19 in Ramsey Theory in the graphs problem collection.",
+      "file_state": "mixed",
+      "id": "552",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "decidable",
+      "declarations": [
+        "erdos_556"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-11",
+      "file_says": "Erdős Problem 556 (Bondy–Erdős): for all $n \\ge 4$, $$R(C_n; 3) \\le 4n - 3.$$ The case $n = 3$ is excluded since $R(K_3; 3) = 17$.",
+      "file_state": "open",
+      "id": "556",
+      "reason": "database state 'decidable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_583"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "Every connected graph on $n$ vertices can be partitioned into at most $\\lceil n/2\\rceil$ edge-disjoint paths. A problem of Erdős and Gallai.",
+      "file_state": "open",
+      "id": "583",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_600.parts.i",
+        "erdos_600.parts.ii",
+        "erdos_600.variants.ruzsa_szemeredi_upper_bound"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $r \\geq 2$. Is it true that $e(n,r+1) - e(n,r) \\to \\infty$ as $n \\to \\infty$?",
+      "file_state": "mixed",
+      "id": "600",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_611.parts.i",
+        "erdos_611.parts.ii",
+        "erdos_611.variants.bollobas_erdos",
+        "erdos_611.variants.bollobas_erdos_sharp"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "For a graph $G$ let $\\tau(G)$ denote the minimal number of vertices that include at least one from each maximal clique of $G$. Is it true that if all maximal cliques in $G$ have at least $cn$ vertices then $\\tau(G) = o_c(n)$? Here $n$ is the number of vertices, and $o_c(n)$ is uniform over all such graphs on $n$ vertices. $\\tau(G)$ is `SimpleGraph.cliqueTransversalNumber`, which (as in Erdős Probl",
+      "file_state": "mixed",
+      "id": "611",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_617"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "Let $r\\geq 3$. If the edges of $K_{r^2+1}$ are $r$-coloured then there exist $r+1$ vertices with at least one colour missing on the edges of the induced $K_{r+1}$. In other words, there is no balanced colouring. A conjecture of Erdős and Gyárfás [ErGy99].",
+      "file_state": "open",
+      "id": "617",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_626.parts.i",
+        "erdos_626.variants.kostochka",
+        "erdos_626.variants.erdos_upper",
+        "erdos_626.parts.ii",
+        "erdos_626.variants.h_lower",
+        "erdos_626.variants.h_upper_odd",
+        "erdos_626.variants.h_odd_conjecture",
+        "erdos_626.variants.h_even_conjecture"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-17",
+      "file_says": "Let $k \\geq 4$ and let $g_k(n)$ denote the largest $m$ such that there is a graph on $n$ vertices with chromatic number $k$ and girth $> m$ (i.e. containing no cycle of length $\\leq m$). Does $$\\lim_{n\\to\\infty}\\frac{g_k(n)}{\\log n}$$ exist? By `Erdos626.erdos_626.variants.kostochka` and `Erdos626.erdos_626.variants.erdos_upper`, the limit, if it exists, is a positive real number.",
+      "file_state": "mixed",
+      "id": "626",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_628"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "Let $G$ be a graph with chromatic number $k$ containing no $K_k$. If $a,b\\geq 2$ and $a+b=k+1$ then must there exist two disjoint subgraphs of $G$ with chromatic numbers $\\geq a$ and $\\geq b$ respectively?",
+      "file_state": "open",
+      "id": "628",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_643.parts.i",
+        "erdos_643.parts.ii",
+        "erdos_643.variants.exact_t_ge_four"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-22",
+      "file_says": "Let $f(n;t)$ be minimal such that if a $t$-uniform hypergraph on $n$ vertices contains at least $f(n;t)$ edges then there must be four edges $A,B,C,D$ such that $$A\\cup B= C\\cup D$$ and $$A\\cap B=C\\cap D=\\emptyset.$$ Estimate $f(n;t)$ - in particular, is it true that for $t\\geq 3$ $$f(n;t)=(1+o(1))\\binom{n}{t-1}?$$",
+      "file_state": "mixed",
+      "id": "643",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_647"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $\\tau(n)$ count the number of divisors of $n$. Is there some $n > 24$ such that $$ \\max_{m < n}(m + \\tau(m)) \\leq n + 2? $$",
+      "file_state": "open",
+      "id": "647",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_654.parts.i",
+        "erdos_654.parts.ii",
+        "erdos_654.variants.feng",
+        "erdos_654.variants.general_position",
+        "erdos_654.variants.general_position_one_sub_eps",
+        "erdos_654.variants.erdos_pach"
+      ],
+      "file_formal_proof": [
+        "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-02-000006"
+      ],
+      "file_last_change": "2026-11-09",
+      "file_says": "Let $f(n)$ be such that, given any $x_1,\\ldots,x_n\\in \\mathbb{R}^2$ with no four points on a circle, there exists some $x_i$ with at least $f(n)$ many distinct distances to the other $x_j$. Is it true that $f(n) > (1-o(1))n$? Erdős asks this in [Er97e]. The answer is no: Aletheia [Fe26] constructed, for every $m \\geq 10$, a set of $n = 4m$ points with no four on a circle such that every point has ",
+      "file_state": "mixed",
+      "id": "654",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_668.parts.i",
+        "erdos_668.parts.ii",
+        "erdos_668.variants.four_points"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is it true that the number of incongruent sets of $n$ points in $\\mathbb{R}^2$ which maximise the number of unit distances tends to infinity as $n\\to\\infty$? The actual maximal number of unit distances is the subject of [Erdős Problem 90](https://www.erdosproblems.com/90). Two sets of points are congruent if an isometry of the plane maps one onto the other.",
+      "file_state": "mixed",
+      "id": "668",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_669.parts.i",
+        "erdos_669.parts.ii",
+        "erdos_669.variants.exactly_le_atLeast",
+        "erdos_669.variants.k_two",
+        "erdos_669.variants.burr_grunbaum_sloane_exactly",
+        "erdos_669.variants.burr_grunbaum_sloane_atLeast",
+        "erdos_669.variants.upper_bound",
+        "erdos_669.variants.limit_le"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-22",
+      "file_says": "Let $F_k(n)$ be minimal such that for any $n$ points in $\\mathbb{R}^2$ there exist at most $F_k(n)$ many distinct lines passing through at least $k$ of the points, and $f_k(n)$ similarly but with lines passing through exactly $k$ points. Estimate $f_k(n)$ and $F_k(n)$ - in particular, determine $\\lim F_k(n)/n^2$ and $\\lim f_k(n)/n^2$. This part asks for $\\lim F_k(n)/n^2$ for $k \\geq 3$ (the case $",
+      "file_state": "mixed",
+      "id": "669",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_672"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Can the product of an arithmetic progression of positive integers $n, n + d, ..., n + (k - 1)d$ of length $k ≥ 4$, with $(n, d) = 1$, be a perfect power? Erdős believed not, i.e. that `Erdos672With k l` holds for all $k ≥ 4$ and $l > 1$.",
+      "file_state": "open",
+      "id": "672",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_675.parts.i",
+        "erdos_675.parts.ii",
+        "erdos_675.parts.iii",
+        "erdos_675.variants.squarefree",
+        "erdos_675.variants.brun"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-30",
+      "file_says": "A set $A \\subseteq \\mathbb{N}$ has the translation property if, for every $n$, there is an integer $t_n \\geq 1$ such that, for all $1 \\leq a \\leq n$, $a \\in A$ if and only if $a + t_n \\in A$. Does the set of sums of two squares $\\{x^2 + y^2 : x, y \\in \\mathbb{N}\\}$ have the translation property?",
+      "file_state": "mixed",
+      "id": "675",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_679.parts.i",
+        "erdos_679.parts.ii"
+      ],
+      "file_formal_proof": [
+        "https://github.com/AItoBit/erdos-679-additive-refutation/blob/4a53d358d1b7ade35d6f696f501c99b4d88c9e4c/Solution.lean"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $\\epsilon>0$ and $\\omega(n)$ count the number of distinct prime factors of $n$. Are there infinitely many values of $n$ such that $$\\omega(n-k) < (1+\\epsilon)\\frac{\\log k}{\\log\\log k}$$ for all $k<n$ which are sufficiently large depending on $\\epsilon$ only?",
+      "file_state": "mixed",
+      "id": "679",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_687.parts.i",
+        "erdos_687.parts.ii",
+        "erdos_687.parts.iii",
+        "erdos_687.variants.iwaniec",
+        "erdos_687.variants.fgkmt",
+        "erdos_687.variants.maier_pomerance"
+      ],
+      "file_formal_proof": [
+        "https://github.com/30k30/scholia/blob/b072c89c3edac06521868e32cc15b2bc91bd8533/erdos-687/glue/JacobsthalTo687.lean#L325"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $Y(x)$ be the maximal $y$ such that there exists a choice of congruence classes $a_p$ for all primes $p\\leq x$ such that every integer in $[1,y]$ is congruent to at least one of the $a_p\\pmod{p}$. Give good estimates for $Y(x)$. We formalise this as determining $Y(x)$ up to constant factors.",
+      "file_state": "mixed",
+      "id": "687",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_688.parts.i",
+        "erdos_688.parts.ii",
+        "erdos_688.variants.lglglg_over_lglg_is_big_o"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Estimate $\\epsilon_n$.",
+      "file_state": "mixed",
+      "id": "688",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-04-02",
+      "db_state": "disproved (Lean)",
+      "declarations": [
+        "erdos_692.parts.i",
+        "erdos_692.parts.ii",
+        "erdos_692.variants.erdos_upper_bound",
+        "erdos_692.variants.cambie_three",
+        "erdos_692.variants.cambie_local_maxima"
+      ],
+      "file_formal_proof": [
+        "https://gist.githubusercontent.com/pitmonticone/96516af9100a37a1da81908dc0b0410c/raw/a1d6ca7f3835c58b257e5e715c8fdf3a224e1bd0/Erdos692.lean",
+        "https://github.com/linrock/math-proofs/blob/b8e7531a14cbe5c18ea1ae2e9e85b811bc3c7a46/erdos-692/Solution.lean#L26"
+      ],
+      "file_last_change": "2026-11-16",
+      "file_says": "Let $\\delta_1(n,m)$ be the density of the set of integers with exactly one divisor in $(n,m)$. Is $\\delta_1(n,m)$ unimodular for $m>n+1$ (i.e. increases until some $m$ then decreases thereafter)? Cambie has calculated that unimodularity fails even for $n=2$ and $n=3$. This was formalized in Lean by Monticone using Aristotle.",
+      "file_state": "mixed",
+      "id": "692",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_699"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "**Erdős Problem 699.** Is it true that for every $1 \\le i < j \\le n / 2$ there exists a prime $p \\ge i$ with $p \\mid \\gcd\\big(\\binom{n}{i}, \\binom{n}{j}\\big)$?",
+      "file_state": "open",
+      "id": "699",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_700.parts.i",
+        "erdos_700.variants.prime_power_divisor",
+        "erdos_700.parts.ii",
+        "erdos_700.parts.iii",
+        "erdos_700.variants.prime_pow",
+        "erdos_700.variants.prime_mul"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $f(n) = \\min_{1 < k \\le n/2} \\gcd(n, \\binom{n}{k})$ and let $P(n)$ be the largest prime dividing $n$. **(a)** Characterise those composite $n$ such that $f(n) = n/P(n)$. Erdős–Szekeres [ErSz78] note that $f(n) = n/P(n)$ when $n$ is a product of two primes (`erdos_700.variants.prime_mul`), with $n = 30$ a further example. The characterisation itself is open; we state it as the (unknown) set of ",
+      "file_state": "mixed",
+      "id": "700",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_704.parts.i",
+        "erdos_704.parts.ii",
+        "erdos_704.variants.frankl_wilson",
+        "erdos_704.variants.raigorodskii",
+        "erdos_704.variants.davies_lower",
+        "erdos_704.variants.larman_rogers",
+        "erdos_704.variants.davies_upper",
+        "erdos_704.variants.larman_rogers_conjecture"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-19",
+      "file_says": "Does $\\chi(G_n)$ grow exponentially in $n$? Yes: Frankl and Wilson [FrWi81] proved an exponential lower bound and Larman and Rogers [LaRo72] proved an exponential upper bound. Here exponential growth means that there are constants $1 < c \\leq C$ such that $c^n \\leq \\chi(G_n) \\leq C^n$ for all large $n$.",
+      "file_state": "mixed",
+      "id": "704",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_711.parts.i",
+        "erdos_711.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $f(n,m)$ be minimal such that $(m,m+f(n,m))$ contains distinct integers $a_1,\\ldots,a_n$ with $k \\mid a_k$ for $1 \\leq k \\leq n$. Prove that $\\max_m f(n,m) \\leq n^{1+o(1)}$.",
+      "file_state": "mixed",
+      "id": "711",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_723"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "If there is a finite projective plane of order $n$ then must $n$ be a prime power?",
+      "file_state": "open",
+      "id": "723",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "proved",
+      "declarations": [
+        "erdos_732.parts.i",
+        "erdos_732.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-15",
+      "file_says": "Call a sequence $1< X_1\\leq \\cdots \\leq X_m\\leq n$ block-compatible if there is a pairwise balanced block design $A_1,\\ldots,A_m\\subseteq \\{1,\\ldots,n\\}$ such that $\\lvert A_i\\rvert=X_i$ for $1\\leq i\\leq m$. (A pairwise block design means that every pair in $\\{1,\\ldots,n\\}$ is contained in exactly one of the $A_i$.) Are there necessary and sufficient conditions for $(X_i)$ to be block-compatible? ",
+      "file_state": "mixed",
+      "id": "732",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-10-01",
+      "db_state": "not provable",
+      "declarations": [
+        "erdos_739"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-12",
+      "file_says": "Let $\\mathfrak{m}$ be an infinite cardinal and $G$ be a graph with chromatic number $\\mathfrak{m}$. Is it true that, for every infinite cardinal $\\mathfrak{n}< \\mathfrak{m}$, there exists a subgraph of $G$ with chromatic number $\\mathfrak{n}$? A question of Galvin [Ga73]. Komjáth [Ko88b] proved it is consistent that $2^{\\aleph_0}=2^{\\aleph_1}=2^{\\aleph_2}=\\aleph_3$ and that there exist graphs whic",
+      "file_state": "open",
+      "id": "739",
+      "reason": "database state 'not provable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "solved (Lean)",
+      "declarations": [
+        "erdos_741.parts.i",
+        "erdos_741.variants.lower",
+        "erdos_741.variants.exact_density",
+        "erdos_741.parts.ii"
+      ],
+      "file_formal_proof": [
+        "https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228",
+        "https://github.com/mo271/formal-conjectures/blob/486bc8afae062b6711cd16d3466d651ee2880a52/FormalConjectures/ErdosProblems/741.lean#L1449",
+        "https://github.com/mo271/formal-conjectures/blob/486bc8afae062b6711cd16d3466d651ee2880a52/FormalConjectures/ErdosProblems/741.lean#L1629"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $A\\subseteq \\mathbb{N}$ be such that $A+A$ has positive upper density. Can one always decompose $A=A_1\\sqcup A_2$ such that $A_1+A_1$ and $A_2+A_2$ both have positive upper density? This was proved by the DeepMind prover agent.",
+      "file_state": "mixed",
+      "id": "741",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "decidable",
+      "declarations": [
+        "erdos_742"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "**Murty-Simon Conjecture** Let $G$ be a graph on $n$ vertices with diameter $2$ such that deleting any edge increases the diameter. Is it true that $G$ has at most $\\lfloor n^2 / 4 \\rfloor$ edges? Equality is conjectured to hold for the complete balanced bipartite graph $K_{\\lceil n/2 \\rceil, \\lfloor n/2 \\rfloor}$. The conjecture is resolved up to a finite check: Fan [Fa87] verified it for $n \\leq",
+      "file_state": "open",
+      "id": "742",
+      "reason": "database state 'decidable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_743"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $T_2,\\ldots,T_n$ be a collection of trees such that $T_k$ has $k$ vertices. Can we always write $K_n$ as the edge disjoint union of the $T_k$? A conjecture of Gyárfás, known as the tree packing conjecture. We state it as a packing. For every $n$ and all trees $T_k$ on the vertex set `Fin k`, $2 \\leq k \\leq n$, there are injective maps $f_k : \\{0, \\ldots, k - 1\\} \\to \\{0, \\ldots, n - 1\\}$ such ",
+      "file_state": "open",
+      "id": "743",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_761.parts.i",
+        "erdos_761.parts.ii",
+        "erdos_761.variants.parts_ii_imp_i"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-22",
+      "file_says": "The dichromatic number of $G$, denoted by $\\delta(G)$, is the minimum number $k$ of colours required such that, in any orientation of the edges of $G$, there is a $k$-colouring of the vertices of $G$ such that there are no monochromatic oriented cycles. Must a graph with large chromatic number have large dichromatic number? This question is due to Erdős and Neumann-Lara. We read it for finite grap",
+      "file_state": "mixed",
+      "id": "761",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_766.parts.i",
+        "erdos_766.parts.ii",
+        "erdos_766.variants.dirac_erdos",
+        "erdos_766.variants.minExtremalNumber_estimate",
+        "erdos_766.variants.minExtremalNumber_strictMonoOn"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-19",
+      "file_says": "Let $f(n;k,l)=\\min \\mathrm{ex}(n;G)$, where $G$ ranges over all graphs with $k$ vertices and $l$ edges. Give good estimates for $f(n;k,l)$ in the range $k<l\\leq k^2/4$. In [Er64c, p. 33] this question is asked for $f_1(n;k,l)$ (`Erdos766.forcingNumber`), which forces at least one graph with $k$ vertices and $l$ edges rather than one fixed graph; we follow the source. The question for the function ",
+      "file_state": "mixed",
+      "id": "766",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_779"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-18",
+      "file_says": "A Conjecture of Marian Deaconescu, see p.120 in https://doi.org/10.2307/2975810 [Needed to index shift in order to avoid trivial case $n = 0$, where the conjecture is trivially false.]",
+      "file_state": "open",
+      "id": "779",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_782.parts.i",
+        "erdos_782.parts.ii",
+        "erdos_782.variants.no_four_term_ap",
+        "erdos_782.variants.dietmann_elsholtz"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-26",
+      "file_says": "Do the squares contain arbitrarily long quasi-progressions? That is, does there exist some constant $C>0$ such that, for any $k$, the squares contain a sequence $x_1,\\ldots,x_k$ where, for some $d$ and all $1\\leq i<k$, $$x_i+d\\leq x_{i+1}\\leq x_i+d+C.$$ A question of Brown, Erdős, and Freedman [BEF90]. This is the first question. Here $C$ and $d$ are positive integers; $d\\geq 1$ excludes constant ",
+      "file_state": "mixed",
+      "id": "782",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_786.parts.i",
+        "erdos_786.parts.ii",
+        "erdos_786.parts.i.selfridge"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $\\epsilon > 0$. Is there some set $A\\subset\\mathbb{N}$ of density $> 1 - \\epsilon$ such that $a_1\\cdots a_r = b_1\\cdots b_s$ with $a_i, b_j\\in A$ can only hold when $r = s$?",
+      "file_state": "mixed",
+      "id": "786",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_805.parts.i",
+        "erdos_805.parts.ii",
+        "erdos_805.variants.alon_sudakov",
+        "erdos_805.variants.alon_bucic_sudakov"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-26",
+      "file_says": "For which functions $g(n)$ with $n>g(n)\\geq (\\log n)^2$ is there a graph on $n$ vertices in which every induced subgraph on $g(n)$ vertices contains a clique of size $\\geq \\log n$ and an independent set of size $\\geq \\log n$? In particular, is there such a graph for $g(n)=(\\log n)^3$? This is the first part. A problem of Erdős and Hajnal [Er91]; see also [erdosproblems.com/804](https://www.erdospr",
+      "file_state": "mixed",
+      "id": "805",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_812.parts.i",
+        "erdos_812.parts.ii",
+        "erdos_812.variants.lower_bound"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is it true that $\\frac{R(n+1)}{R(n)}\\geq 1+c$ for some constant $c>0$, for all large $n$?",
+      "file_state": "mixed",
+      "id": "812",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_830.parts.i",
+        "erdos_830.parts.ii",
+        "erdos_830.variants.erdos",
+        "erdos_830.variants.pomerance",
+        "erdos_830.variants.pomerance_stronger"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "**Erdos Problem 830, Part 1** We say that $a,b\\in \\mathbb{N}$ are an amicable pair if $\\sigma(a)=\\sigma(b)=a+b$. Are there infinitely many amicable pairs?",
+      "file_state": "mixed",
+      "id": "830",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "verifiable",
+      "declarations": [
+        "erdos_835"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-09",
+      "file_says": "Does there exist a $k>2$ such that the $k$-sized subsets of {1,...,2k} can be coloured with $k+1$ colours such that for every $A\\subset \\{1,\\ldots,2k\\}$ with $\\lvert A\\rvert=k+1$ all $k+1$ colours appear among the $k$-sized subsets of $A$?",
+      "file_state": "open",
+      "id": "835",
+      "reason": "database state 'verifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_838.parts.i",
+        "erdos_838.parts.ii",
+        "erdos_838.variants.erdos_bounds"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $f(n)$ be maximal such that any $n$ points in $\\mathbb{R}^2$, with no three on a line, determine at least $f(n)$ different convex subsets. Estimate $f(n)$ - in particular, does there exist a constant $c$ such that $$\\lim \\frac{\\log f(n)}{(\\log n)^2}=c?$$ A question of Erdős and Hammer [Er78c, pp. 52-53]. This is the first part. We read \"estimate\" as asking for an asymptotic formula for $\\log f",
+      "file_state": "mixed",
+      "id": "838",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-10-19",
+      "db_state": "decidable",
+      "declarations": [
+        "erdos_848"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is the maximum size of a set $A ⊆ \\{1, \\dots, N\\}$ such that $ab + 1$ is never squarefree (for all $a, b ∈ A$) achieved by taking those $n ≡ 7 \\pmod{25}$? This asks whether `Erdos848 N` holds for all $N$ (formulated using `A ⊆ Finset.range N`). This was solved for all sufficiently large $N$ by Sawhney in this note. In fact, Sawhney proves something slightly stronger, that there exists some constan",
+      "file_state": "solved",
+      "id": "848",
+      "reason": "database state 'decidable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_852.parts.i",
+        "erdos_852.parts.ii",
+        "erdos_852.variants.tendsto_atTop"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $d_n = p_{n+1} - p_n$, where $p_n$ is the $n$th prime. Let $h(x)$ be maximal such that for some $n < x$ the numbers $d_n, d_{n+1}, \\ldots, d_{n+h(x)-1}$ are all distinct [Er85c]. Estimate $h(x)$. In particular, is it true that $$h(x) > (\\log x)^c$$ for some constant $c > 0$? The statement avoids defining $h$. Since $h(x)$ is the longest such run, $h(x) > y$ holds exactly when some $n < x$ star",
+      "file_state": "mixed",
+      "id": "852",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_872.parts.i",
+        "erdos_872.parts.ii",
+        "erdos_872.variants.prime_question"
+      ],
+      "file_formal_proof": [
+        "https://github.com/ilpauzner/formal-conjectures/blob/d9299da16287d2347e375d9eec253eec455bae75/FormalConjectures/ErdosProblems/872.lean#L1180",
+        "https://github.com/mnn31/erdos-lean/blob/5cb725981b3ad137103ef908eb6ecff9e7ed9bdf/ErdosLean/Erdos872.lean#L114"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Erdős Problem 872, part (i) (weak form): there exists a constant $\\epsilon > 0$ such that the game length is at least $\\epsilon \\cdot n$ for all sufficiently large $n$.",
+      "file_state": "mixed",
+      "id": "872",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_876.parts.i",
+        "erdos_876.parts.ii",
+        "erdos_876.variants.density_zero",
+        "erdos_876.variants.recip_sum_lt",
+        "erdos_876.variants.recip_sum_bounds",
+        "erdos_876.variants.dem_ratio",
+        "erdos_876.variants.dem_polynomial"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $A=\\{a_1<a_2<\\cdots\\}\\subset \\mathbb{N}$ be an infinite sum-free set - that is, there are no solutions to $$a=b_1+\\cdots+b_r$$ with $b_1<\\cdots<b_r<a\\in A$. How small can $a_{n+1}-a_n$ be? Is it possible that $a_{n+1}-a_n<n$? The gap question is discussed by Erdős in [Er98]. We state the second question. The inequality $a_{n+1}-a_n<n$ is required for all large $n$, because it fails for $n=1$. ",
+      "file_state": "mixed",
+      "id": "876",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_878.parts.i",
+        "erdos_878.parts.ii",
+        "erdos_878.parts.iii_all",
+        "erdos_878.parts.iii_eventually",
+        "erdos_878.parts.iv",
+        "erdos_878.parts.v",
+        "erdos_878.parts.vi",
+        "erdos_878.variants.second_question_subsequence",
+        "erdos_878.variants.proposed_first_question_sharp",
+        "erdos_878.variants.H_div_self_limsup_infinite",
+        "erdos_878.variants.H_div_self_liminf_finite",
+        "erdos_878.variants.H_upper_triple_log",
+        "erdos_878.variants.H_lower_quadruple_log_infinitely_often",
+        "erdos_878.variants.original_formula_17"
+      ],
+      "file_formal_proof": [
+        "https://github.com/KitaKen1/erdos-878-lean/blob/d4a8eecf0606b3eee7342c2040a31c8c30eb5d76/lean/Erdos878/FixedLoss.lean#L120",
+        "https://github.com/KitaKen1/erdos-878-lean/blob/d4a8eecf0606b3eee7342c2040a31c8c30eb5d76/lean/Erdos878/Formula17.lean#L192",
+        "https://github.com/KitaKen1/erdos-878-lean/blob/d4a8eecf0606b3eee7342c2040a31c8c30eb5d76/lean/Erdos878/SharpFirstAsymptotic.lean#L168",
+        "https://github.com/KitaKen1/erdos-878-lean/blob/d4a8eecf0606b3eee7342c2040a31c8c30eb5d76/lean/Erdos878/TrackBEndpointParameters.lean#L630",
+        "https://github.com/ilpauzner/formal-conjectures/blob/b7742e7d900ca30503c0dd4c940625a6d9cf0a0c/FormalConjectures/ErdosProblems/878.lean#L435"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is it true that, for almost all $n$, $f(n)=o(n\\log\\log n)$ and $F(n)\\gg n\\log\\log n$? The answer is yes; a Lean proof is given in [Ki26].",
+      "file_state": "mixed",
+      "id": "878",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_883.parts.i",
+        "erdos_883.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "For $A\\subseteq \\{1,\\ldots,n\\}$ let $G(A)$ be the graph with vertex set $A$, where two integers are joined by an edge if they are coprime. Is it true that if $$|A| > \\lfloor n/2 \\rfloor + \\lfloor n/3 \\rfloor - \\lfloor n/6 \\rfloor$$ then $G(A)$ contains all odd cycles of length $\\leq n/3 + 1$? A problem of Erdős and Sárközy [ErSa97].",
+      "file_state": "mixed",
+      "id": "883",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_887.parts.i",
+        "erdos_887.parts.ii",
+        "erdos_887.variants.rosenfeld_infinite",
+        "erdos_887.variants.rosenfeld_4"
+      ],
+      "file_formal_proof": [
+        "https://github.com/mnn31/erdos-lean/blob/5cb725981b3ad137103ef908eb6ecff9e7ed9bdf/ErdosLean/Erdos887.lean#L538"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is there an absolute constant $K$ such that, for every $C > 0$, if $n$ is sufficiently large then $n$ has at most $K$ divisors in $(n^{\\frac{1}{2}}, n^{\\frac{1}{2}} + C n^{\\frac{1}{4}})$.",
+      "file_state": "mixed",
+      "id": "887",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_890.parts.a",
+        "erdos_890.parts.b",
+        "erdos_890.variants.liminf_lower_bound",
+        "erdos_890.variants.omega_limsup"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "If $\\omega_k(n)$ counts the number of distinct prime factors of $n$ which are $>k$, then is it true that, for every $k\\geq 1$, $$\\liminf_{n\\to \\infty}\\sum_{0\\leq i < k}\\omega_k(n+i)\\leq k?$$",
+      "file_state": "mixed",
+      "id": "890",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-12-27",
+      "db_state": "disproved (Lean)",
+      "declarations": [
+        "erdos_897.parts.i",
+        "erdos_897.parts.ii",
+        "erdos_897.variants.log_growth",
+        "erdos_897.variants.parts.i",
+        "erdos_897.variants.parts.ii"
+      ],
+      "file_formal_proof": [
+        "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos491.lean#L34",
+        "https://github.com/plby/lean-proofs/blob/main/src/v4.24.0/ErdosProblems/Erdos897.lean"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $f(n)$ be an additive function (so that $f(ab)=f(a)+f(b)$ if $(a,b)=1$ such that $\\limsup_{p,k} f(p^k) / \\log(p^k) = ∞$. Is it true that $\\limsup_n (f(n+1)−f(n))/ \\log n = ∞$? The answer is no; this follows from a construction of Wirsing [Wi81], rediscovered by Archivara [Ar25] and formalised in Lean by Aristotle [ArWu25].",
+      "file_state": "mixed",
+      "id": "897",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "disproved",
+      "declarations": [
+        "erdos_910.parts.i",
+        "erdos_910.parts.ii",
+        "erdos_910.variants.rudin_CH"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-03",
+      "file_says": "Does every connected set in $\\mathbb{R}^n$ contain a connected subset which is not a point and not homeomorphic to the original set? Asked by Erdős [Er44, p. 445], see also [Er82e, p. 77]. Following [Er44, pp. 443 and 445], a single point is not a connected set, so $X$ is required to have more than one point. Erdős [Er82e, p. 77] reports that Rudin, assuming the continuum hypothesis, found counter",
+      "file_state": "mixed",
+      "id": "910",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_917.parts.i",
+        "erdos_917.parts.ii",
+        "erdos_917.parts.iii",
+        "erdos_917.variants.lower_construction",
+        "erdos_917.variants.not_asymptotic",
+        "erdos_917.variants.three_dvd",
+        "erdos_917.variants.dirac",
+        "erdos_917.variants.erdos_three_dvd",
+        "erdos_917.variants.stiebitz_upper",
+        "erdos_917.variants.luo_ma_yang"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $k\\geq 4$ and $f_k(n)$ be the largest number of edges in a graph on $n$ vertices which has chromatic number $k$ and is critical (i.e. deleting any edge reduces the chromatic number). Is it true that $$f_k(n) \\gg_k n^2?$$ This is the first part. It was proved by Toft [To70]. We read $\\gg_k$ as: for each $k$ there is $c > 0$ with $f_k(n) \\geq cn^2$ for all large $n$.",
+      "file_state": "mixed",
+      "id": "917",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_918.parts.i",
+        "erdos_918.parts.ii",
+        "erdos_918.variants.all_subgraphs.parts.i",
+        "erdos_918.variants.all_subgraphs.parts.ii",
+        "erdos_918.variants.erdos_hajnal"
+      ],
+      "file_formal_proof": [
+        "https://github.com/linrock/math-proofs/blob/82c9238052cac467baaf930d5dbe8ae6191a574c/erdos-918/Solution.lean#L56"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Is there a graph with $\\aleph_2$ vertices and chromatic number $\\aleph_2$ such that every subgraph on $\\aleph_1$ vertices has chromatic number $\\leq\\aleph_0$?",
+      "file_state": "mixed",
+      "id": "918",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_929.parts.i",
+        "erdos_929.parts.ii",
+        "erdos_929.variants.rosser"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $k\\geq 2$ be large and let $S(k)$ be the minimal $x$ such that there is a positive density set of $n$ where $$n+1,n+2,\\ldots,n+k$$ are all divisible by primes $\\leq x$. Estimate $S(k)$ - in particular, is it true that $S(k)\\geq k^{1-o(1)}$? A problem of Erdős [Er76d, p. 26]. This is the first part. We read \"estimate\" as $S(k) = \\Theta(\\text{answer})$ as $k \\to \\infty$.",
+      "file_state": "mixed",
+      "id": "929",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-09-04",
+      "db_state": "open",
+      "declarations": [
+        "erdos_935.parts.i",
+        "erdos_935.parts.ii",
+        "erdos_935.parts.iii",
+        "erdos_935.variants.mahler",
+        "erdos_935.variants.ell_two"
+      ],
+      "file_formal_proof": [
+        "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000027"
+      ],
+      "file_last_change": "2026-11-15",
+      "file_says": "For any integer $n=\\prod p^{k_p}$ let $Q_2(n)$ be the powerful part of $n$, so that $$Q_2(n) = \\prod_{\\substack{p\\\\ k_p\\geq 2}}p^{k_p}.$$ Is it true that, for every $\\epsilon>0$ and $\\ell\\geq 1$, if $n$ is sufficiently large then $$Q_2(n(n+1)\\cdots(n+\\ell))<n^{2+\\epsilon}?$$ A problem of Erdős [Er76d, p. 32], who writes that if this is true then it seems very difficult to prove. This is the first ",
+      "file_state": "mixed",
+      "id": "935",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_950.parts.i",
+        "erdos_950.parts.ii",
+        "erdos_950.parts.iii",
+        "erdos_950.variants.debruijn_erdos_turan",
+        "erdos_950.variants.weaker_pi",
+        "erdos_950.variants.weaker_pi_implies_f",
+        "erdos_950.variants.sum_primes"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Is it true that $\\liminf f(n)=1$?",
+      "file_state": "mixed",
+      "id": "950",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_963.parts.i",
+        "erdos_963.parts.ii",
+        "erdos_963.variants.greedy",
+        "erdos_963.variants.positive"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-09",
+      "file_says": "Let $f(n)$ be the maximal $k$ such that in any set $A\\subset \\mathbb{R}$ of size $n$ there is a subset $B\\subseteq A$ of size $\\lvert B\\rvert\\geq k$ which is dissociated that is, the sums $\\sum_{b\\in S}b$ are distinct for all $S\\subseteq B$. Estimate $f(n)$ - in particular, is it true that $f(n)\\geq \\lfloor \\log_2 n\\rfloor$? This is the first part, a problem of Erdős [Er65, p. 188]. We read \"estim",
+      "file_state": "mixed",
+      "id": "963",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-08-31",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_982"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "If $n$ distinct points in $\\mathbb{R}^2$ form a convex polygon then some vertex has at least $\\lfloor\\frac{n}{2}\\rfloor$ different distances to other vertices.",
+      "file_state": "open",
+      "id": "982",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-08-31",
+      "db_state": "open",
+      "declarations": [
+        "erdos_983.parts.i",
+        "erdos_983.parts.ii",
+        "erdos_983.variants.upper_bound",
+        "erdos_983.variants.erdos_straus"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-11",
+      "file_says": "Let $n\\geq 2$ and $\\pi(n)<k\\leq n$. Let $f(k,n)$ be the smallest integer $r$ such that in any $A\\subseteq \\{1,\\ldots,n\\}$ of size $\\lvert A\\rvert=k$ there exist primes $p_1,\\ldots,p_r$ such that $>r$ many $a\\in A$ are only divisible by primes from $\\{p_1,\\ldots,p_r\\}$. Is it true that $$2\\pi(n^{1/2})-f(\\pi(n)+1,n)\\to \\infty$$ as $n\\to \\infty$? This is the first part. The primes may depend on $A$. ",
+      "file_state": "mixed",
+      "id": "983",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-09-10",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1013.parts.i",
+        "erdos_1013.parts.ii",
+        "erdos_1013.variants.graver_yackel",
+        "erdos_1013.variants.lower",
+        "erdos_1013.variants.upper"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-22",
+      "file_says": "Let $h_3(k)$ be the minimal $n$ such that there exists a triangle-free graph on $n$ vertices with chromatic number $k$. Find an asymptotic for $h_3(k)$, and also prove $$\\lim_{k\\to \\infty}\\frac{h_3(k+1)}{h_3(k)}=1.$$ This is the first part.",
+      "file_state": "mixed",
+      "id": "1013",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-09-12",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_1020"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-07",
+      "file_says": "Let $f(n;r,k)$ be the maximal number of edges in an $r$-uniform hypergraph which contains no set of $k$ many independent edges. For all $r\\geq 3$, $$f(n;r,k)=\\max\\left(\\binom{rk-1}{r}, \\binom{n}{r}-\\binom{n-k+1}{r}\\right).$$ Note: the source states the formula with no range on `n` or `k`, but some restriction is needed: e.g. for `r = 3`, `k = 2`, `n = 4` no two disjoint triples fit in `4` vertices",
+      "file_state": "open",
+      "id": "1020",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-09-15",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1038.parts.i",
+        "erdos_1038.parts.ii",
+        "erdos_1038.variants.inf_upperBound",
+        "erdos_1038.variants.inf_lowerBound"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "What is the infimum of `|{x ∈ ℝ : |f x| < 1}|` over all nonconstant monic polynomials `f` such that all of its roots are real and contained in `[-1,1]`?",
+      "file_state": "mixed",
+      "id": "1038",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-09-15",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_1041"
+      ],
+      "file_formal_proof": [
+        "https://github.com/wcook04/plectis-erdos-lean/blob/587c48f213106c20ba2cdf3d585700c1394fc44f/verification/FC1041HausdorffCounterexample/lean/ErdosProblems/Erdos1041/Counterexample/HausdorffLength.lean#L449-L454"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $$ f(z) = \\prod_{i=1}^{n} (z - z_i) \\in \\mathbb{C}[x] $$ with $|z_i| < 1$ for all $i$. Conjecture: Must there always exist a path of length less than 2 in $$ \\{ z \\in \\mathbb{C} \\mid |f(z)| < 1 \\} $$ which connects two of the roots of $f$? The answer is negative. ani gave a counterexample of degree seven on the [Erdős problems forum](https://www.erdosproblems.com/forum/thread/1041) on 7 Septem",
+      "file_state": "solved",
+      "id": "1041",
+      "reason": "database state 'falsifiable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-09-15",
+      "db_state": "proved",
+      "declarations": [
+        "erdos_1042.parts.i",
+        "erdos_1042.variants.chebyshev_segment",
+        "erdos_1042.variants.universal",
+        "erdos_1042.parts.ii",
+        "erdos_1042.variants.connected_le_quarter"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-09",
+      "file_says": "Let $F\\subset\\mathbb{C}$ be a closed set of transfinite diameter $1$ which is not contained in any closed disc of radius $1$. If $f(z)=\\prod_{i=1}^n(z-z_i)\\in\\mathbb{C}[x]$ with all $z_i\\in F$ then can $$\\{ z: \\lvert f(z)\\rvert < 1\\}$$ have $n$ connected components? A problem of Erdős, Herzog, and Piranian [EHP58, p. 139, Problem 6], who proved that if $F$ is the disc of radius $1$ then this set c",
+      "file_state": "mixed",
+      "id": "1042",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-09-28",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1062.parts.ii",
+        "erdos_1062.variants.lower_bound",
+        "erdos_1062.variants.lebensold_bounds"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Erdős asked whether the limiting density `f n / n` exists and, if so, whether it is irrational.",
+      "file_state": "mixed",
+      "id": "1062",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-01",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1063.better_upper",
+        "erdos_1063.variants.subexponential_upper_bound",
+        "erdos_1063.variants.exists_exception",
+        "erdos_1063.variants.small_values",
+        "erdos_1063.variants.monier_upper_bound",
+        "erdos_1063.variants.cambie_upper_bound",
+        "erdos_1063.variants.exp_upper_bound"
+      ],
+      "file_formal_proof": [
+        "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/1063.lean#L5524",
+        "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/1063.lean#L5533",
+        "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/1063.lean#L5537",
+        "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/1063.lean#L5541",
+        "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/1063.lean#L5545"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Estimate $n_k$ by finding a better upper bound than Cambie's $n_k \\leq k \\cdot \\operatorname{lcm}(1, \\dotsc, k-1)$. The comparator takes its least common multiple in `ℕ` and casts the result. Writing the ascription as `((… ).lcm (fun n : ℕ => n) : ℝ)` instead puts it on the `Finset.lcm` application, so the coercion lands on `n` and the `lcm` is taken in `ℝ`, where `lcm` of non-zero elements is `1`",
+      "file_state": "mixed",
+      "id": "1063",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-05",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1070.parts.i",
+        "erdos_1070.parts.ii",
+        "erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki_graphs",
+        "erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $f(n)$ be maximal such that, given any $n$ points in $\\mathbb{R}^2$, there exist $f(n)$ points such that no two are distance $1$ apart. Estimate $f(n)$. In particular, is it true that $f(n)\\geq n/4$? This is the first part, a problem of Erdős [Er87b, p. 171]. Since $f(n)=\\Theta(n)$ is already known, we ask for $\\lim f(n)/n$. The limit exists by Fekete's lemma, since placing two configurations ",
+      "file_state": "mixed",
+      "id": "1070",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-05",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1074.parts.i",
+        "erdos_1074.parts.ii",
+        "erdos_1074.parts.iii",
+        "erdos_1074.parts.iv",
+        "erdos_1074.variants.EHSNumbers_infinite",
+        "erdos_1074.variants.PillaiPrimes_infinite",
+        "erdos_1074.variants.EHSNumbers_one"
+      ],
+      "file_formal_proof": [
+        "https://github.com/anatoliiohorodnyk/lean-fc-proofs/blob/5da9642575b26c2c816a49bcb56b33fed5456619/Proofs/T_Erdos1074_erdos_1074_variants_PillaiPrimes_infinite.lean#L178",
+        "https://github.com/mzhorvath1/formal-conjectures/blob/3dec597bd1a73778760b761712a1fc5fb24bc5d7/FormalConjectures/ErdosProblems/1074.lean#L99"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $S$ be the set of all $m\\geq 1$ such that there exists a prime $p\\not\\equiv 1\\pmod{m}$ such that $m! + 1 \\equiv 0\\pmod{p}$. Does $$ \\lim\\frac{|S\\cap[1, x]|}{x} $$ exist?",
+      "file_state": "mixed",
+      "id": "1074",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-17",
+      "db_state": "falsifiable",
+      "declarations": [
+        "erdos_1082.parts.i",
+        "erdos_1082.parts.ii"
+      ],
+      "file_formal_proof": [
+        "https://github.com/google-deepmind/formal-conjectures/blob/0aca4d71095301c0fd2dca32611b7addb2ea735c/FormalConjectures/ErdosProblems/1082.lean#L291"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $A\\subset \\mathbb{R}^2$ be a set of $n$ points with no three on a line. Does $A$ determine at least $\\lfloor n/2\\rfloor$ distinct distances?",
+      "file_state": "mixed",
+      "id": "1082",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-17",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1085.variants.lower_d2",
+        "erdos_1085.variants.upper_d2",
+        "erdos_1085.variants.lower_d3",
+        "erdos_1085.variants.upper_d3",
+        "erdos_1085.variants.lower_d4_lenz",
+        "erdos_1085.variants.upper_d4_erdos",
+        "erdos_1085.variants.upper_lower_d5_odd"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Erdős showed $f_2(n) > n^{1+c/\\log\\log n}$ for some $c > 0$.",
+      "file_state": "mixed",
+      "id": "1085",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "id": "1092",
+      "reason": "no research statement named erdos_N found"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-18",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1095.variants.lower_solved",
+        "erdos_1095.variants.upper_conjecture",
+        "erdos_1095.variants.lower_conjecture",
+        "erdos_1095.variants.log_equivalent"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-09-30",
+      "file_says": "The current record is $g(k) \\gg \\exp(c(\\log k)^2)$ for some $c>0$, due to Konyagin [Ko99b]. -",
+      "file_state": "mixed",
+      "id": "1095",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-10-19",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1100.parts.i",
+        "erdos_1100.parts.ii",
+        "erdos_1100.parts.iii",
+        "erdos_1100.variants.eq_omega",
+        "erdos_1100.variants.erdos_hall",
+        "erdos_1100.variants.erdos_tenenbaum_max",
+        "erdos_1100.variants.normal_order",
+        "erdos_1100.variants.erdos_simonovits",
+        "erdos_1100.variants.erdos_tenenbaum_g"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-03",
+      "file_says": "If $1=d_1<\\cdots<d_{\\tau(n)}=n$ are the divisors of $n$, then let $\\tau_\\perp(n)$ count the number of $i$ for which $(d_i,d_{i+1})=1$. Is it true that $\\tau_\\perp(n)/\\omega(n)\\to \\infty$ for almost all $n$? This is the first part, asked by Erdős and Hall [ErHa78, p. 483]. We read it as: for every $C$ the set of $n$ with $\\tau_\\perp(n)\\leq C\\omega(n)$ has natural density $0$. This is equivalent to ",
+      "file_state": "mixed",
+      "id": "1100",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2025-11-17",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1106.parts.i",
+        "erdos_1106.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-21",
+      "file_says": "Let $p(n)$ be the partition number of $n$ and $F(n)$ be the number of distinct prime factors of $\\prod_{i= 1} ^ {n} p(n)$, then $F(n)$ tends to infinity when $n$ tends to infinity. The answer is yes: Schinzel and Wirsing [ScWi87] proved $F(n) \\gg \\log n$.",
+      "file_state": "mixed",
+      "id": "1106",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2025-12-30",
+      "db_state": "independent",
+      "declarations": [
+        "erdos_1119"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $\\mathfrak{m}$ be an infinite cardinal with $\\aleph_0 < \\mathfrak{m} < \\mathfrak{c} = 2^{\\aleph_0}$. Let $\\{f_\\alpha\\}$ be a family of entire functions such that, for every $z_0 \\in \\mathbb{C}$, there are at most $\\mathfrak{m}$ distinct values of $f_\\alpha(z_0)$. Must $\\{f_\\alpha\\}$ have cardinality at most $\\mathfrak{m}$? This is Problem 2.46 in [Ha74], where it is attributed to Erdős. The qu",
+      "file_state": "solved",
+      "id": "1119",
+      "reason": "database state 'independent' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-01-01",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1132.parts.i",
+        "erdos_1132.parts.ii",
+        "erdos_1132.variants.erdos_max",
+        "erdos_1132.variants.tao"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-09",
+      "file_says": "For $x_1,\\ldots,x_n\\in [-1,1]$ let $$l_k(x)=\\frac{\\prod_{i\\neq k}(x-x_i)}{\\prod_{i\\neq k}(x_k-x_i)},$$ which are such that $l_k(x_k)=1$ and $l_k(x_i)=0$ for $i\\neq k$. Let $x_1,x_2,\\ldots\\in [-1,1]$ be an infinite sequence, and let $$L_n(x) = \\sum_{1\\leq k\\leq n}\\lvert l_k(x)\\rvert,$$ where each $l_k(x)$ is defined above with respect to $x_1,\\ldots,x_n$. Must there exist $x\\in (-1,1)$ such that $$",
+      "file_state": "mixed",
+      "id": "1132",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-01-24",
+      "db_state": "not disprovable",
+      "declarations": [
+        "erdos_1154.parts.i",
+        "erdos_1154.parts.ii",
+        "erdos_1154.variants.group",
+        "erdos_1154.variants.analytic_ring",
+        "erdos_1154.variants.continuumHypothesis_field"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Does there exist, for every $\\alpha \\in [0, 1]$, a ring in $\\mathbb{R}$ with Hausdorff dimension $\\alpha$?",
+      "file_state": "mixed",
+      "id": "1154",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2026-01-24",
+      "db_state": "not disprovable",
+      "declarations": [
+        "erdos_1169"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-23",
+      "file_says": "Is it true that $\\omega_1^2 \\not\\to (\\omega_1^2, 3)^2$? A problem of Erdős and Hajnal. Hajnal [Ha71] proved this assuming the continuum hypothesis. The source's displayed relation has blue target $3$; its introductory $k$ does not occur in that relation. See also [erdosproblems.com/592](https://www.erdosproblems.com/592).",
+      "file_state": "open",
+      "id": "1169",
+      "reason": "database state 'not disprovable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2026-09-05",
+      "db_state": "not disprovable",
+      "declarations": [
+        "erdos_1171"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-23",
+      "file_says": "**Erdős Problem 1171.** Is it true that for all finite $k < \\omega$, $$\\omega_1^2 \\to (\\omega_1 \\cdot \\omega, \\underbrace{3, \\ldots, 3}_{k})^2_{k+1}?$$ In any $(k+1)$-coloring of the pairs of the complete graph on $\\omega_1^2$, either there is a color-0 set of order type $\\omega_1 \\cdot \\omega$, or there is a monochromatic triangle $K_3$ in some non-zero color. The case $k = 1$ (`erdos_1171.varian",
+      "file_state": "open",
+      "id": "1171",
+      "reason": "database state 'not disprovable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-03-19",
+      "db_state": "not disprovable",
+      "declarations": [
+        "erdos_1174.parts.i",
+        "erdos_1174.parts.ii"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-22",
+      "file_says": "**Erdős Problem 1174, part (i)** [Va99, 7.91]. A problem of Erdős and Hajnal: does there exist a graph $G$ with no $K_4$ such that every edge colouring of $G$ with countably many colours contains a monochromatic $K_3$? For simplicity the colourings are given on all unordered pairs $\\operatorname{Sym}_2(V)$; only the values on the edges of $G$ matter, since a monochromatic triangle is witnessed by ",
+      "file_state": "open",
+      "id": "1174",
+      "reason": "database state 'not disprovable' has no open/solved mapping"
+    },
+    {
+      "basis": "main statement erdos_N",
+      "db_last_update": "2026-03-18",
+      "db_state": "not disprovable",
+      "declarations": [
+        "erdos_1176"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-14",
+      "file_says": "Let $G$ be a graph with chromatic number $\\aleph_1$. Is it true that there is a colouring of the edges with $\\aleph_1$ many colours such that, in any countable colouring of the vertices, there exists a vertex colour containing all edge colours? A problem of Erdős, Galvin, and Hajnal. The consistency of this was proved by Hajnal and Komjáth.",
+      "file_state": "open",
+      "id": "1176",
+      "reason": "database state 'not disprovable' has no open/solved mapping"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-03-07",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1182.parts.i",
+        "erdos_1182.parts.ii",
+        "erdos_1182.parts.iii",
+        "erdos_1182.variants.chvatal",
+        "erdos_1182.variants.F_ge_pred",
+        "erdos_1182.variants.befrs_lower",
+        "erdos_1182.variants.befrs_upper",
+        "erdos_1182.variants.brandt",
+        "erdos_1182.variants.nikiforov_rousseau",
+        "erdos_1182.variants.brandt_expects",
+        "erdos_1182.variants.f_lower",
+        "erdos_1182.variants.f_upper",
+        "erdos_1182.variants.small_values"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-03",
+      "file_says": "Let $f(n)$ be maximal such that there is a connected graph $G$ with $n$ vertices and $f(n)$ edges such that $$R(K_3,G)= 2n-1.$$ Let $F(n)$ be maximal such that every connected graph $G$ with $n$ vertices and $\\leq F(n)$ edges has $$R(K_3,G)= 2n-1.$$ Estimate $f(n)$ and $F(n)$. In particular, is it true that $F(n)/n\\to \\infty$? This is the first part: estimate $f(n)$. The problem is due to Burr, Er",
+      "file_state": "mixed",
+      "id": "1182",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-04-04",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1189.parts.i",
+        "erdos_1189.parts.ii",
+        "erdos_1189.parts.iii",
+        "erdos_1189.parts.iv",
+        "erdos_1189.variants.sun",
+        "erdos_1189.variants.simpson",
+        "erdos_1189.variants.bbmst"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-26",
+      "file_says": "Call a set of distinct integers $1<n_1<\\cdots<n_k$ a covering set if there is a choice of $a_i\\pmod{n_i}$ for $1\\leq i\\leq k$ such that every integer satisfies at least one of these congruences. A set is an irreducible covering set if no proper subset is a covering set. How many irreducible covering sets of size $k$ are there? This is the first part of the questions of Erdős [Er80, p. 95]. We read",
+      "file_state": "mixed",
+      "id": "1189",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-04-04",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1191.parts.i",
+        "erdos_1191.parts.ii",
+        "erdos_1191.variants.liminf_le"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-19",
+      "file_says": "Let $A\\subset\\mathbb{N}$ be an infinite Sidon set. Is it true that $$\\liminf_{x\\to \\infty} \\frac{\\lvert A\\cap [1,x]\\rvert}{x^{1/2}}(\\log x)^{1/2}=0?$$ Here $x$ runs over $\\mathbb{N}$ and the $\\liminf$ is taken in `ℝ≥0∞`, so that it is $\\infty$ rather than $0$ when the sequence tends to infinity.",
+      "file_state": "mixed",
+      "id": "1191",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-04-04",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1204.parts.i",
+        "erdos_1204.parts.ii",
+        "erdos_1204.variants.A_lower",
+        "erdos_1204.variants.A_upper",
+        "erdos_1204.variants.B_upper"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-10-22",
+      "file_says": "We call a sequence of integers $0\\leq a_1<\\cdots <a_k$ admissible if it is missing at least one congruence class modulo every prime $p$. Let $A(k)=\\min a_k$. Estimate $A(k)$ - in particular, is it true that $$A(k)\\sim k\\log k?$$",
+      "file_state": "mixed",
+      "id": "1204",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-04-04",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1209.parts.i",
+        "erdos_1209.parts.ii",
+        "erdos_1209.parts.iii.a",
+        "erdos_1209.parts.iii.b",
+        "erdos_1209.parts.iii.c",
+        "erdos_1209.parts.iii.d"
+      ],
+      "file_formal_proof": [
+        "https://github.com/ebarschkis/ErdosProblem/blob/main/Problem1209/Formalization.lean"
+      ],
+      "file_last_change": "2026-10-29",
+      "file_says": "Let $A=\\{a_1<a_2<\\cdots\\}$ be a sequence of integers which tends to infinity sufficiently fast. If there is an $n$ such that all $n+a_k$ are primes then must there exist infinitely many such $n$? Erdős [Er80] wrote 'unless I overlook a trivial way of getting a counterexample these questions are quite hopeless'. There is indeed a trivial counterexample (a variant of the construction in [erdosproble",
+      "file_state": "mixed",
+      "id": "1209",
+      "reason": "mixed statuses in the file"
+    },
+    {
+      "basis": "preregistered fallback (erdos_N... declarations)",
+      "db_last_update": "2026-09-12",
+      "db_state": "open",
+      "declarations": [
+        "erdos_1221.parts.i",
+        "erdos_1221.parts.ii",
+        "erdos_1221.parts.iii",
+        "erdos_1221.variants.r_one",
+        "erdos_1221.variants.bigLambda_ge",
+        "erdos_1221.variants.smallLambda_le",
+        "erdos_1221.variants.mu_ge"
+      ],
+      "file_formal_proof": [],
+      "file_last_change": "2026-11-03",
+      "file_says": "Let $a=(a_1,\\ldots,a_n)$ be points, ordered consecutively, around the circle (normalised to have circumference $1$). Let $$M_r(a)=\\max_r \\lvert a_{i+r}-a_i\\rvert$$ and $$m_r(a)=\\min_r \\lvert a_{i+r}-a_i\\rvert,$$ where the indices are interpreted in a cyclic fashion and the distance is around the circle (in other words, the maximum and minimum distance between $r$-consecutive points). Let $$\\Lambda",
+      "file_state": "mixed",
+      "id": "1221",
+      "reason": "mixed statuses in the file"
+    }
+  ]
+}

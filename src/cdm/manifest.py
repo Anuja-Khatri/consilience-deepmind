@@ -55,6 +55,13 @@ INPUTS = {
     "docs/imobench_README.md": ("url", RAW_SUPERHUMAN + "README.md"),
 }
 
+# Git repositories, pinned by commit (anonymous reads of public repositories).
+GIT_INPUTS = {
+    "formal-conjectures": "https://github.com/google-deepmind/formal-conjectures",
+    "erdosproblems": "https://github.com/teorth/erdosproblems",
+    "alphaevolve-problems": "https://github.com/google-deepmind/alphaevolve_repository_of_problems",
+}
+
 # Web pages change for reasons unrelated to the claims (scripts, layout), so their hashes are
 # recorded but a change only produces a warning; claims are re-read from the text each run.
 SOFT = {"docs/gnome_blog.html"}
@@ -97,7 +104,7 @@ def load() -> dict:
 def fetch(only: str | None = None, refresh: bool = False, log=print) -> int:
     """Download what is missing and verify everything. Returns the number of hard mismatches."""
     manifest = load()
-    entries = manifest.get("files", {})
+    entries = dict(manifest.get("files", {}))
     bad = 0
     for name, (kind, src) in INPUTS.items():
         if only and not name.startswith(only) and not (only == "gnome" and name.startswith("docs/gnome")) \
@@ -133,6 +140,26 @@ def fetch(only: str | None = None, refresh: bool = False, log=print) -> int:
         if refresh or not old:
             rec["retrieved"] = dt.date.today().isoformat()
             entries[name] = rec
+    import subprocess
+    for name, url in GIT_INPUTS.items():
+        if only and only not in ("git", name):
+            continue
+        dest = path(name)
+        if not dest.exists():
+            log(f"cloning {name}")
+            subprocess.run(["git", "clone", "-q", "--filter=blob:none", url, str(dest)], check=True,
+                           env={**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"})
+        old = entries.get(name, {})
+        if old.get("commit") and not refresh:
+            subprocess.run(["git", "-C", str(dest), "checkout", "-q", old["commit"]], check=True)
+        head = subprocess.run(["git", "-C", str(dest), "rev-parse", "HEAD"], capture_output=True, text=True,
+                              check=True).stdout.strip()
+        if old.get("commit") and old["commit"] != head and not refresh:
+            log(f"ERROR {name}: checkout is at {head[:12]}, manifest pins {old['commit'][:12]}")
+            bad += 1
+            continue
+        if refresh or not old:
+            entries[name] = {"url": url, "commit": head, "retrieved": dt.date.today().isoformat()}
     if refresh or entries != manifest.get("files"):
         MANIFEST.parent.mkdir(parents=True, exist_ok=True)
         MANIFEST.write_text(json.dumps({"note": "Pinned inputs. data/ itself is never committed "

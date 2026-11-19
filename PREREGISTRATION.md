@@ -76,3 +76,8 @@ Written and committed **before** any full run of modules M1 v2, M3 or M4. Defini
 | Bond geometry | pairs within 1.25 × covalent sum; flags: minimum ratio < 0.60, or > 25% of bonds deviating by > 0.30 |
 | Radioactive | Tc, Pm, and Z ≥ 84 |
 | Verification | every reported finding is confirmed a second way (`results/VERIFICATION_LOG.md`) |
+
+## Deviation after the M4 run (19 November 2026)
+
+- **FC-5 fallback.** When a file has no declaration named `erdos_N`, the preregistered rule used all `erdos_N…` research declarations. Hand review showed that all 9 of its flags were variants or partial results, not the problem's main question. Those flags are kept in `results/formal_conjectures/results.json` with the review class `withdrawn_rule_artifact`, but they do not count towards claim FC-C1. **FC-6** now reads only the main statement, as its definition in `docs/SPEC_V2.md` says.
+- **Parser fix.** An attribute block followed by a same-line `--` comment was skipped. Found by the second method; 3 declarations were affected. Fixed before the results were written.
