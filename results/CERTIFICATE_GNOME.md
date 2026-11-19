@@ -24,6 +24,6 @@ Issued by Consilience Release Check. Every statement below is reproducible from 
 
 **Findings:** G2-8, G4-1, G1-01, G1-02, G1-05, G1-06, G1-07, G1-15, G1-19 (details in REPORT.md).
 
-**Re-run:** `pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm report`
+**Re-run:** `pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm check formal-conjectures && cdm check alphaevolve && cdm check materials && cdm report`
 
 **Results hash:** `a2a03077503e8dd885f55fe19522559479211c6608098851f8154e3d18206ca5`

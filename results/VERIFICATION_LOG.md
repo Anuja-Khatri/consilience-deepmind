@@ -229,3 +229,76 @@ Each mismatch was then recomputed outside the notebook, with our own code:
 - `rudin_problem/rudin_problem.ipynb` is headed "## 58. Rudin problem for polynomials"; that problem is page 57.
 
 Both are confirmed against the page titles.
+
+---
+
+# Materials claim gate (M1 v2)
+
+## MG-2 / MG-C1 (novelty): 3 released GNoME materials are the same structure as MP entries from 2016
+
+- **First method:**
+  - same reduced formula, AMD L∞ ≤ 0.1 Å, then StructureMatcher with default tolerances;
+  - 6 candidate pairs, 5 matches;
+  - dated by tier (addendum v2.3): 3 conflicts (tier 2, MP entries created 2016-04-20) and 2 not comparable.
+- **Second method:**
+  - StructureMatcher with **strict** tolerances (ltol 0.1, stol 0.15, angle_tol 2) on the three pairs: all match;
+  - RMS displacement (default matcher): 0.0011, 0.0058 and 0.0015 (normalised units);
+  - creation dates read from both provenance collections (2022 and 2025): both give 2016-04-20 where present.
+
+  | GNoME ID | Formula | MP ID | Note |
+  |---|---|---|---|
+  | `348bf12c8b` | LuMn₂SiC | mp-1205785 | e_above_hull 0 in MP |
+  | `8a2692b9bd` | LuFe₂SiC | mp-1207076 | |
+  | `aefbbe1d24` | LuMnB₄ | mp-1210864 | **deprecated** in MP 2022-10-28 |
+
+- **Conclusion.** 3 of 554,054 entries (0.0005%) duplicate a structure that MP held in 2016. One of the three MP entries is deprecated, so it may not have been in GNoME's comparison set. None of the three is ICSD-linked. This is a very small number, and the main result is the opposite: the release is almost entirely free of same-composition overlap with MP. Only 20 entries share a reduced formula with any MP 2022 entry, consistent with DATASET.md's de-overlap statement.
+
+## MG-2 (prototypes and local novelty distance)
+
+- **Screen.** Density-normalised AMD ≤ 0.01 to an MP entry of a different formula: 196,129 entries.
+- **Second method.** StructureMatcher with `FrameworkComparator` (species ignored, scaling allowed) on a 2,000-pair random sample (seed 7): agreement about 94% (exact count in results.json).
+- **Reading.** About a third of the released materials share a structure type with a known MP entry of different chemistry. This is expected for element-substitution discovery and is not a fault. It is the "local novelty distance" Kurlin et al. ask to be reported. Their Table 7 finds 78% of GNoME2 within 0.05 Å of an MP structure (EMD on PDA). Our raw-AMD nearest-MP distance is ≤ 0.05 Å for 37%. The metrics differ, so the numbers are not comparable directly.
+
+## MG-1 (duplicates): an independent replication of Widdowson et al. 2026
+
+- **Pairs with AMD L∞ ≤ 0.001 Å: 2,149, all tested.**
+  - With species, StructureMatcher confirms **0**.
+  - With species ignored, it confirms **2,144**.
+  - No pair has the same reduced formula. So these are not duplicate materials. They are **different compositions with the same geometry**, mostly rare-earth or Y substitutions (e.g. `239b079769` Tb₃DyY₆(CoBi₂)₂ and `7641191701` Gd₃DyY₆(CoBi₂)₂, with lattice parameters identical to 4 decimals).
+- **Exploratory, not preregistered: AMD L∞ ≤ 1e-5 Å.** 845 pairs, forming 600 groups that cover 1,301 entries.
+- **Widdowson et al.'s Table 6 (GNoME2, geometric matches) reports 613 groups / 1,328 entries at 1e-4 Å, and no geochemical match up to 1e-2.** Two different invariant chains give the same picture, within a few percent at the tightest thresholds.
+- **Why it may matter.** Different elements with interatomic distances identical to 1e-5 Å suggest geometries that relaxation did not change. This is the point Widdowson et al. raise. We report it as a question, not an error.
+- **At δ = 0.01 Å.** 996,539 AMD-candidate pairs. In a 2,000-pair sample, 1,999 are confirmed with species ignored and 0 with species. Groups at this δ are AMD candidates (an upper bound): 35,020 groups covering 213,007 entries.
+
+## MG-3 (bond geometry)
+
+- **22 short contacts** (minimum ratio < 0.60): the same 22 Ce–Mn/Fe structures as v1 G4-1, already verified above.
+- **3 "deviating" structures** (> 25% of bonds off by > 0.30): `5e86e3413d` PuClO₃, `7c606fcf2c` NpO₂F₃ and `f36112ebcb` NpTlCl₃O₂. In every case the deviating bonds are actinide–oxygen bonds at ratio ≈ 0.69. These are actinyl multiple bonds (O=Np=O, O=Pu=O), which single-bond covalent radii do not describe.
+- **Not a finding.** A known limit of the screen, reported as such.
+
+## MG-4 (radioactive elements)
+
+81,669 entries (14.7%) contain Tc, Pm or an element with Z ≥ 84. Recounted from the reduced formulas with a different parser (pymatgen `Composition`), giving the same total. Widdowson et al. count 108,020 for GNoME2 because they also include Bi.
+
+## AL-C1 (the GNoME blog's A-Lab sentence)
+
+- **First method.** Text extracted from the pinned blog HTML: "successfully synthesized more than 41 new materials".
+- **Second method.** Read in the page source; and the Author Correction page (published 19 Jan 2026) read in full. It says: "the original claims of material novelty were subject to misinterpretation—their intention was to indicate that the materials were new to the prediction platform, not necessarily new to science", and "36 of its 40 reported successes".
+- **The corrected abstract on the article page.** "realized 36 compounds from a set of 57 targets".
+- **Supporting per-target evidence.** The supplement's own literature table (Supplementary Table 3, the January 2026 file) lists prior reports for 33 of the 35 targets marked Success.
+- **Conclusion.** The blog text predates the correction and now disagrees with it.
+
+## AL-C2 (article page metadata)
+
+The `og:description` meta tag of the article page (used for link previews) reads "...synthesized 41 novel compounds from a set of 58 targets...". The visible, corrected abstract on the same page says 36 of 57. This is publisher metadata; it is noted for the authors, not as a DeepMind item.
+
+## MG-6 (A-Lab targets: is each one new to science?)
+
+- **First method.** Each target's block is parsed from Supplementary Table 3 of the A-Lab supplement (the January 2026 file), together with the outcomes in the supplementary data file ("20230502 Synthesis Results with Recipes.csv", updated June 2025).
+- **Second method.** A direct count in the raw supplement text:
+  - "No literature found" appears 13 times, matching the 13 targets the parser classes as having no literature;
+  - the table carries 35 distinct ICSD codes and 3 MPDS codes.
+- **Result.**
+  - Of the 35 targets marked Success or Success (offline), the supplement itself lists prior literature for 33. Only CaNi(PO₃)₄ and KBaPrWO₆ have none.
+  - In MP 2022-10-28, all 57 targets exist, and 56 carry `theoretical = True` with no ICSD link.
+- **Reading.** This is consistent with the 2026 correction ("new to the prediction platform, not necessarily new to science"). It also measures a limit of our own gate: MP's ICSD links did not see these literature reports.

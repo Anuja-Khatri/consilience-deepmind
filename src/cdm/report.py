@@ -36,6 +36,16 @@ def _verified_ids() -> set:
     return ids
 
 
+def _verified_headings() -> list:
+    p = R / "VERIFICATION_LOG.md"
+    return [line for line in p.read_text(encoding="utf-8").splitlines() if line.startswith("## ")] if p.exists() else []
+
+
+def _is_verified(cid: str, headings: list) -> bool:
+    import re
+    return any(re.search(rf"(?<![\w-]){re.escape(cid)}(?![\w])", h) for h in headings)
+
+
 def _pct(a, b):
     return f"{100 * a / b:.1f}%" if b else "n/a"
 
@@ -154,19 +164,36 @@ def module_section(title, intro, res, verified) -> tuple[str, list]:
     lines = [f"## {title}", "", intro, "", f"Results hash: `{_hash(res)[:16]}…`", "", "### Checks", "",
              _checks_table(res["checks"]), ""]
     for c in res["checks"]:
-        if c.get("note"):
-            lines += [f"- **{c['id']}**: {c['note']}"]
+        note = c.get("note") or ""
+        if note.startswith("{"):
+            data = json.loads(note)
+            lines += [f"- **{c['id']}** (counts):", "", "| Set | δ or test | Pairs | Confirmed | Groups (size ≥ 2) | Entries in "
+                      "groups | Largest group |", "|---|---|---|---|---|---|---|"]
+            for setname, d in data.items():
+                for key, v in d.items():
+                    if not isinstance(v, dict):
+                        continue
+                    if "not_computed" in v:
+                        lines.append(f"| {setname} | {key} | not computed: {v['not_computed']} | | | | |")
+                        continue
+                    conf = (f"{v['confirmed']:,} of {v['tested']:,} (95% CI {v['wilson95'][0]:.3f}–{v['wilson95'][1]:.3f})"
+                            if "tested" in v else (f"{v['confirmed_framework']:,} (species ignored)"
+                                                   if "confirmed_framework" in v else "AMD candidates"))
+                    lines.append(f"| {setname} | {key} | {v.get('pairs', '')} | {conf} | "
+                                 f"{v.get('groups_size_ge2', '')} | {v.get('entries_in_groups', '')} | "
+                                 f"{v.get('largest_group', '')} |")
+            lines.append("")
+        elif note:
+            lines += [f"- **{c['id']}**: {note}"]
     lines += ["", "### Claims", "", _claims_table(res["claims"]), ""]
     findings = []
+    heads = _verified_headings()
     for c in res["claims"]:
         if c["verdict"] == "mismatch":
-            tag = c["id"] if c["id"] in verified or any(v.startswith(c["id"]) for v in verified) else \
-                f"{c['id']} (NOT YET VERIFIED)"
-            findings.append(tag)
+            findings.append(c["id"] if _is_verified(c["id"], heads) else f"{c['id']} (NOT YET VERIFIED)")
     for c in res["checks"]:
         if c["verdict"] == "exception" and c.get("role", "finding") == "finding":
-            ok = any(v.startswith(c["id"]) for v in verified)
-            findings.append(c["id"] if ok else f"{c['id']} (NOT YET VERIFIED)")
+            findings.append(c["id"] if _is_verified(c["id"], heads) else f"{c['id']} (NOT YET VERIFIED)")
     return "\n".join(lines), findings
 
 

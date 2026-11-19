@@ -23,6 +23,6 @@ Software: Python 3.12, pymatgen and spglib as installed by `pip install -e .` on
 | AlphaEvolve notebook runs | separate virtual environment (numba 0.68.1, jax 0.12.1, shapely, cma, trimesh, nbformat), 3 processes | about 16 min (one notebook reaches the 900 s limit) | 69 notebooks; logs in `data/derived/alphaevolve_runs/` |
 | MP reference AMD (k = 100) | 2 processes | 253 s | 158,435 entries, 0 failures |
 | GNoME AMD and bond geometry | 3 processes | 810 s | 554,054 CIFs, 0 failures |
-| Materials gate | 3 processes | see below | — |
+| Materials gate (final run) | 4 processes (StructureMatcher), 1 core for the nearest-neighbour search | 2,515 s | results hash `91199909bcdf7947…`; an earlier run with the same method (before two reporting fields and the exploratory 1e-5 step were added) gave the same counts |
 
 Software for v2: Python 3.13, pymatgen 2026.10.24, spglib 2.8.0, numpy 2.5.3, scipy 1.18.1, sympy 1.14.0.

@@ -17,6 +17,6 @@ Issued by Consilience Release Check. Every statement below is reproducible from 
 
 **Findings:** B1-1:answerbench_v2, B2-3:answerbench_v2, B2-4:answerbench_v2, B5-4, B-C8 (details in REPORT.md).
 
-**Re-run:** `pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm report`
+**Re-run:** `pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm check formal-conjectures && cdm check alphaevolve && cdm check materials && cdm report`
 
 **Results hash:** `c80d6551ef09a67e8f184782abe7621dc2a316d4942f2dff001a7b5f0b2ef1f8`

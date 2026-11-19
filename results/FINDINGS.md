@@ -1,6 +1,68 @@
 ## The findings in plain words
 
-Each item below was confirmed a second way (`VERIFICATION_LOG.md`). They are ordered by how useful a fix would be.
+Each item below was confirmed a second way (`VERIFICATION_LOG.md`). Within each module they are ordered by how useful a fix would be.
+
+### Materials claim gate (GNoME with the Materials Project and the A-Lab)
+
+1. **The GNoME blog's A-Lab sentence predates the A-Lab paper's correction.** The blog says the A-Lab "successfully synthesized more than 41 new materials". The paper's Author Correction (19 Jan 2026) reports 36 of 40 reported successes, and says "novel" meant new to the prediction platform, not to science. The A-Lab's own supplementary literature table lists prior reports for 33 of the 35 targets marked as made. (AL-C1; the article page's link-preview metadata also still says 41 of 58, AL-C2, a publisher item)
+2. **De-overlap with the Materials Project holds, with three exceptions.**
+   - Only 20 of 554,054 entries share a reduced formula with any MP 2022 entry, consistent with DATASET.md's statement.
+   - Three are the same structure as MP entries created in 2016: LuMn₂SiC, LuFe₂SiC and LuMnB₄; the last MP entry is now deprecated.
+
+   (MG-2, MG-C1, MG-C2)
+3. **Identical geometry across different elements.** 600 groups (1,301 entries) have interatomic distances identical to 1e-5 Å although their compositions differ, mostly rare-earth substitutions. Widdowson et al. (2026) report the same scale with different invariants: 613 groups and 1,328 entries at their tightest geometric threshold. No two entries are the same material (no species-preserving match at any threshold tested). The open question is only whether those geometries were relaxed individually. (MG-1)
+4. **For information:**
+   - about a third of the entries (196,129) share a structure type with a known MP compound of different chemistry (screen confirmed in 94% of a sample);
+   - 14.7% contain an element with no stable isotope;
+   - the bond-geometry screen flags only the 22 Ce–Mn/Fe contacts below and 3 actinyl compounds whose short Np=O / Pu=O bonds are real chemistry.
+
+   (MG-2, MG-3, MG-4)
+
+### AlphaEvolve problem repository
+
+1. **Six status labels disagree with the evidence beside them.** `status.json` was last changed on 13 Nov 2025.
+   - Problems 2 and 5 say `world_record`, but each page's own table now lists a better 2026 bound by others.
+   - Problems 3 and 36 say `former_record`, but the paper reports later AlphaEvolve results that go past the outside improvements (3: C ≥ 0.961, which the page table omits).
+   - Problems 19 and 63 say `matched_optimal` where the paper describes a conjectured optimum or a match within 1.5%.
+
+   (AE-2a, AE-2b)
+2. **Shipped constructions that differ from the paper.**
+   - Tammes, N = 50, 100 and 200: the shipped configurations score below the paper's table, e.g. 0.25816 vs 0.26082 for N = 200.
+   - The 2-D Kakeya parallelograms for n = 16 and 32 have larger union area than Keich's construction, against the paper's "better union area".
+
+   Both were recomputed independently. (AE-6)
+3. **Unlinked draft notebooks whose own checks contradict their comments** (they may be work in progress):
+   - the "evolved" Erdős-discrepancy sequence has discrepancy 67, not 2 (its longest valid prefix is 8);
+   - both Furstenberg–Sárközy "optimal" subsets fail the notebook's check;
+   - the 10-squares layout overlaps;
+   - the "beat the average" measure scores 0.282, not ≥ 0.389.
+
+   Two block-stacking notebooks print a failing check only because the check scores the initial program; their evolved code is correct. (AE-6)
+4. **Small fixes:**
+   - "π/2 = 1.57059" on page 2 (π/2 = 1.5708);
+   - a misnested table row;
+   - a duplicate page 68;
+   - 7 code cells that cannot run in any Python (a missing operator, a missing `def`, unterminated strings, `Tuple`/`Any` from `collections.abc`);
+   - two notebook headings with the wrong problem number.
+
+   (AE-3, AE-5, AE-1, AE-6a, AE-7)
+
+**Holds:**
+
+- every repository link resolves;
+- 15 notebooks reproduce the paper's values (minimum overlap, autocorrelation bounds, kissing number 593, sum-difference exponents, spherical designs, packings, Heilbronn areas and more).
+
+### Formal Conjectures
+
+1. **24 Lean proofs recorded in the public Erdős database are not linked as `formal_proof`** on the main statement. These are candidates to add. (FC-6)
+2. **43 status disagreements with the Erdős database, read one by one:**
+   - 38 files record a resolution with its source (mostly from 2026), while the database still says open (the database's latest status update in this snapshot is 11 Oct 2026, just after erdosproblems.com stopped displaying statuses on 6 Oct 2026);
+   - 5 tag a narrower statement, and say so;
+   - 1 is a difference in what counts as solved.
+
+   These are disagreements between two sources, for both maintainers. (FC-5, FC-C1)
+
+**Holds:** all attribute rules, AMS codes, `formal_proof` URLs and Palomar links, and header links, over 8,814 declarations.
 
 ### GNoME (files of 9 Dec 2024)
 

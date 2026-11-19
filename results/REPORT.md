@@ -1,4 +1,4 @@
-# Consilience Release Check: GNoME and IMO Bench
+# Consilience Release Check: DeepMind science releases
 
 Every claim each release makes about itself, checked against the release's own files. Verdicts come from deterministic code; every input is pinned by hash; each finding below was checked again by hand or by a second method (`results/VERIFICATION_LOG.md`).
 
@@ -6,7 +6,69 @@ Both releases are carefully made. Most checks pass, and that is the main result.
 
 ## The findings in plain words
 
-Each item below was confirmed a second way (`VERIFICATION_LOG.md`). They are ordered by how useful a fix would be.
+Each item below was confirmed a second way (`VERIFICATION_LOG.md`). Within each module they are ordered by how useful a fix would be.
+
+### Materials claim gate (GNoME with the Materials Project and the A-Lab)
+
+1. **The GNoME blog's A-Lab sentence predates the A-Lab paper's correction.** The blog says the A-Lab "successfully synthesized more than 41 new materials". The paper's Author Correction (19 Jan 2026) reports 36 of 40 reported successes, and says "novel" meant new to the prediction platform, not to science. The A-Lab's own supplementary literature table lists prior reports for 33 of the 35 targets marked as made. (AL-C1; the article page's link-preview metadata also still says 41 of 58, AL-C2, a publisher item)
+2. **De-overlap with the Materials Project holds, with three exceptions.**
+   - Only 20 of 554,054 entries share a reduced formula with any MP 2022 entry, consistent with DATASET.md's statement.
+   - Three are the same structure as MP entries created in 2016: LuMn₂SiC, LuFe₂SiC and LuMnB₄; the last MP entry is now deprecated.
+
+   (MG-2, MG-C1, MG-C2)
+3. **Identical geometry across different elements.** 600 groups (1,301 entries) have interatomic distances identical to 1e-5 Å although their compositions differ, mostly rare-earth substitutions. Widdowson et al. (2026) report the same scale with different invariants: 613 groups and 1,328 entries at their tightest geometric threshold. No two entries are the same material (no species-preserving match at any threshold tested). The open question is only whether those geometries were relaxed individually. (MG-1)
+4. **For information:**
+   - about a third of the entries (196,129) share a structure type with a known MP compound of different chemistry (screen confirmed in 94% of a sample);
+   - 14.7% contain an element with no stable isotope;
+   - the bond-geometry screen flags only the 22 Ce–Mn/Fe contacts below and 3 actinyl compounds whose short Np=O / Pu=O bonds are real chemistry.
+
+   (MG-2, MG-3, MG-4)
+
+### AlphaEvolve problem repository
+
+1. **Six status labels disagree with the evidence beside them.** `status.json` was last changed on 13 Nov 2025.
+   - Problems 2 and 5 say `world_record`, but each page's own table now lists a better 2026 bound by others.
+   - Problems 3 and 36 say `former_record`, but the paper reports later AlphaEvolve results that go past the outside improvements (3: C ≥ 0.961, which the page table omits).
+   - Problems 19 and 63 say `matched_optimal` where the paper describes a conjectured optimum or a match within 1.5%.
+
+   (AE-2a, AE-2b)
+2. **Shipped constructions that differ from the paper.**
+   - Tammes, N = 50, 100 and 200: the shipped configurations score below the paper's table, e.g. 0.25816 vs 0.26082 for N = 200.
+   - The 2-D Kakeya parallelograms for n = 16 and 32 have larger union area than Keich's construction, against the paper's "better union area".
+
+   Both were recomputed independently. (AE-6)
+3. **Unlinked draft notebooks whose own checks contradict their comments** (they may be work in progress):
+   - the "evolved" Erdős-discrepancy sequence has discrepancy 67, not 2 (its longest valid prefix is 8);
+   - both Furstenberg–Sárközy "optimal" subsets fail the notebook's check;
+   - the 10-squares layout overlaps;
+   - the "beat the average" measure scores 0.282, not ≥ 0.389.
+
+   Two block-stacking notebooks print a failing check only because the check scores the initial program; their evolved code is correct. (AE-6)
+4. **Small fixes:**
+   - "π/2 = 1.57059" on page 2 (π/2 = 1.5708);
+   - a misnested table row;
+   - a duplicate page 68;
+   - 7 code cells that cannot run in any Python (a missing operator, a missing `def`, unterminated strings, `Tuple`/`Any` from `collections.abc`);
+   - two notebook headings with the wrong problem number.
+
+   (AE-3, AE-5, AE-1, AE-6a, AE-7)
+
+**Holds:**
+
+- every repository link resolves;
+- 15 notebooks reproduce the paper's values (minimum overlap, autocorrelation bounds, kissing number 593, sum-difference exponents, spherical designs, packings, Heilbronn areas and more).
+
+### Formal Conjectures
+
+1. **24 Lean proofs recorded in the public Erdős database are not linked as `formal_proof`** on the main statement. These are candidates to add. (FC-6)
+2. **43 status disagreements with the Erdős database, read one by one:**
+   - 38 files record a resolution with its source (mostly from 2026), while the database still says open (the database's latest status update in this snapshot is 11 Oct 2026, just after erdosproblems.com stopped displaying statuses on 6 Oct 2026);
+   - 5 tag a narrower statement, and say so;
+   - 1 is a difference in what counts as solved.
+
+   These are disagreements between two sources, for both maintainers. (FC-5, FC-C1)
+
+**Holds:** all attribute rules, AMS codes, `formal_proof` URLs and Palomar links, and header links, over 8,814 declarations.
 
 ### GNoME (files of 9 Dec 2024)
 
@@ -210,11 +272,120 @@ G2-5 differences in earlier releases come before the 21 Nov 2024 note "Ensure co
 | G3-6 | Where Point Group disagrees with Space Group (G2-8): does the structure file reproduce the listed Point Group at a tight (0.01) or loose (0.1) tolerance? | 288 | 0 |
 | G4-1 | Shortest interatomic distance at least 0.6 of the covalent radii sum (Cordero 2008), including each atom's own periodic image | 554,054 | 22 |
 
+## Formal Conjectures (google-deepmind/formal-conjectures)
+
+Lean statement metadata, and each Erdős problem's research status against the public erdosproblems database (teorth/erdosproblems). Every status disagreement was read by hand (`claims/fc5_review.yaml`).
+
+Results hash: `e9d9a98539d3cfa9…`
+
+### Checks
+
+| Check | What | Checked | Exceptions |
+|---|---|---|---|
+| FC-1 | Attribute rules: one category from the allowed set; research statements have an AMS code; 'question' only on research; formal_proof kind allowed | 8,814 | 0 |
+| FC-2 | AMS codes are MSC2020 top-level classes (the repository's own AMS.lean list) | 8,814 | 0 |
+| FC-3 | formal_proof links: valid URL, no placeholders; research-solved links are Palomar entries or opted out | 1,196 | 0 |
+| FC-4 | Each ErdosProblems/N.lean header links to erdosproblems.com/N | 1,018 | 0 |
+| FC-5 | Erdős status drift: the file's research category agrees with the erdosproblems.com database status | 1,014 | 53 |
+| FC-6 | Formal-proof drift (descriptive): the database records a Lean proof but the file's main statement has no formal_proof link | 1,014 | 24 |
+| FC-7 | Coverage: database 'formalized: yes' without a file here, and files whose database entry says 'formalized: no' (descriptive) | 1,221 | 0 |
+
+- **FC-1**: 8814 annotated declarations in 1846 files; categories: {'research solved': 3077, 'test': 2847, 'research open': 1905, 'API': 732, 'textbook': 253}
+- **FC-3**: Palomar links: 41; GitHub links pinned to a commit: 978; following a branch: 157 (descriptive). The repository's own linter enforces the Palomar rule at build time; exceptions here may be test files or parser limits and are checked by hand
+- **FC-5**: compared: 1014 (843 on the main statement erdos_N, the rest on the preregistered fallback); flagged by the preregistered rule: 53; not comparable: 141. Hand review of every flag: {'file_records_resolution': 38, 'withdrawn_rule_artifact': 9, 'file_answers_narrower_or_modified_statement': 5, 'different_scope': 1}
+
+### Claims
+
+| Claim | Quote | Verdict | What the files show |
+|---|---|---|---|
+| FC-C1 | "Mark a problem as solved" | **mismatch** | After hand review: 43 Erdős files tag the main statement research solved while the database records the problem as open-like, and 1 the reverse. These are disagreements between two sources, each with its evidence; most files record a 2026 resolution after the database's last status update. 9 preregistered flags were withdrawn as rule artifacts; 141 problems could not be compared (reasons listed). |
+
+## AlphaEvolve problem repository (google-deepmind/alphaevolve_repository_of_problems)
+
+Each page's status label against its own bounds table and against the paper (arXiv 2511.02864v3, transcribed blind to the labels); arithmetic on the pages; links; table structure; and every notebook re-run on CPU without network (`claims/alphaevolve_notebook_map.yaml`).
+
+Results hash: `4851fae186e27966…`
+
+### Checks
+
+| Check | What | Checked | Exceptions |
+|---|---|---|---|
+| AE-1 | Pages 1..67 exist (README: '67 mathematical problems'), each title starts with its number, and every status.json ID has a page | 68 | 1 |
+| AE-5 | Tables are well formed (<tr> closes before the next opens; tables close) | 68 | 2 |
+| AE-2a | status.json label agrees with the page's own bounds table (AlphaEvolve rows cite Georgiev-Gómez-Serrano-Tao-Wagner) | 4 | 2 |
+| AE-2b | status.json label agrees with what the AlphaEvolve paper states about the problem (arXiv 2511.02864v3) | 43 | 7 |
+| AE-3 | Arithmetic statements '<closed form> = <decimal>' on the pages hold (the decimal equals the exact value rounded or truncated) | 2 | 1 |
+| AE-4 | Links into the AlphaEvolve repositories point to files that exist (pinned commits) | 78 | 0 |
+| AE-6 | Notebook re-runs show the values the paper states for AlphaEvolve (CPU, no network, 900 s) | 69 | 6 |
+| AE-6a | Code cells parse and their imports exist in any Python version | 69 | 7 |
+| AE-7 | Notebook section headings '## N. Title' use the number of the page with that title | 19 | 2 |
+
+- **AE-1**: 68 pages; 43 status labels: {'world_record': 19, 'former_record': 4, 'worse_than_record': 8, 'matched_optimal': 12}
+- **AE-2a**: 4 of 68 pages carry a bounds table
+- **AE-2b**: 43 labelled problems; 2 not comparable (no numeric comparison in the paper); all 67 transcription records' quotes found verbatim
+- **AE-3**: 0 statements with a left side that is not a closed form were skipped
+- **AE-6**: 69 notebooks run; verdicts {'matches': 15, 'not_checkable': 48, 'mismatch': 6}; matches and reasons for not_checkable in claims/alphaevolve_notebook_map.yaml
+- **AE-6a**: environment-independent defects only; missing third-party packages are not counted
+
+### Claims
+
+| Claim | Quote | Verdict | What the files show |
+|---|---|---|---|
+| AE-C1 | "world_record / former_record / worse_than_record / matched_optimal" | **mismatch** | Against the page tables: 2 of 4 disagree. Against the paper: 7 of 43 labelled problems. After hand review, 6 problems keep a disagreement: [2, 3, 5, 19, 36, 63]. status.json was last changed on 13 Nov 2025; some page tables were updated after that. |
+
+## Materials claim gate (GNoME, with the Materials Project and the A-Lab)
+
+Novelty against known structures (MP 2022-10-28 with its ICSD links and dates), duplicates within the release (our own AMD invariant, confirmed with StructureMatcher), Kurlin et al.'s necessary conditions, energy comparability, and the A-Lab claims.
+
+Results hash: `91199909bcdf7947…`
+
+### Checks
+
+| Check | What | Checked | Exceptions |
+|---|---|---|---|
+| MG-2 | Novelty: no released GNoME material is the same structure as a Materials Project entry created before GNoME's candidate snapshot (2021-03-31) | 554,054 | 3 |
+| MG-1 | Duplicates within the release (AMD L∞ ≤ δ; groups are connected components). Descriptive: compared in kind with Widdowson et al. 2026, Table 6 (GNoME2 geometric matches: 613 groups / 1,328 entries at 1e-4; 958 / 2,107 at 1e-3; 24,194 / 108,286 at 1e-2; no geochemical match up to 1e-2) | 554,054 | 0 |
+| MG-3 | Kurlin condition 4 (bond geometry): no contact < 0.60 of the covalent sum, and no structure with > 25% of bonds deviating by > 0.30 | 554,053 | 25 |
+| MG-4 | Kurlin condition 2 (utility): not_checkable (expert judgement); deterministic part: entries containing an element with no stable isotope (Tc, Pm, Z ≥ 84) | 554,054 | 0 |
+| MG-5 | Energy comparability: GNoME vs MP formation energies for the same structure are not_comparable(pseudopotentials for Ga, Ge, Li, Mg, Na; MP2020 corrections; MP version) | 2 | 0 |
+| MG-6 | A-Lab targets reported as made: is each one new to science? (supplementary literature table, MP 2022-10-28 ICSD links, nearest ICSD-linked MP structure) | 57 | 33 |
+
+- **MG-2**: classes: {'novel_by_these_tests': 357920, 'prototype_by_amd_screen': 196129, 'same_structure_known': 5}; conflicts by dating tier (1 own snapshot file, 2 dated before 2021-03-31, 3 ICSD-linked, date unknown): {2: 3}; same structure but no date before the snapshot (not comparable): 2; of the conflicts, 0 match an MP entry linked to ICSD (experimentally reported). Prototype screen: normalised AMD <= 0.01; StructureMatcher (framework) agreed on 1887 of 2000 sampled pairs (94.35%). Local novelty distance (Å): median 0.0628, 5% 0.0197, share <= 0.01 0.9%, <= 0.05 37.1%
+- **MG-1** (counts):
+
+| Set | δ or test | Pairs | Confirmed | Groups (size ≥ 2) | Entries in groups | Largest group |
+|---|---|---|---|---|---|---|
+| current_release | 0.001 | 2149 | AMD candidates | 1690 | 3625 | 7 |
+| current_release | 0.001_all_confirmed_species |  | 0 of 2,149 (95% CI 0.000–0.002) | 0 | 0 | 1 |
+| current_release | 0.001_all_confirmed_framework |  | 2,144 of 2,149 (95% CI 0.995–0.999) | 1686 | 3616 | 7 |
+| current_release | 0.01 | 996539 | AMD candidates | 35020 | 213007 | 7893 |
+| current_release | 0.01_sample_confirmed_species |  | 0 of 2,000 (95% CI 0.000–0.002) |  |  |  |
+| current_release | 0.01_sample_confirmed_framework |  | 1,999 of 2,000 (95% CI 0.997–1.000) |  |  |  |
+| current_release | 0.05 | not computed: estimated 291,281,009 candidate pairs (5-coordinate bound) | | | | |
+| current_release | 0.1 | not computed: estimated 1,204,719,089 candidate pairs (5-coordinate bound) | | | | |
+| current_release | 1e-05_exploratory | 845 | 845 (species ignored) | 600 | 1301 | 7 |
+| release_2023_ids_still_present | 0.001 | 950 | AMD candidates | 794 | 1671 | 6 |
+| release_2023_ids_still_present | 0.01 | 229449 | AMD candidates | 20461 | 86747 | 3831 |
+
+- **MG-3**: structures with bond statistics: 554053; mean |d/(r_i+r_j) - 1| median 0.067; flags: short 22, deviating 3; no radius or no bond: 1
+- **MG-4**: 81669 of 554054 entries (14.7%) contain Tc, Pm or an element with Z ≥ 84; by element: {'Tc': 25055, 'Th': 24559, 'Pa': 12575, 'U': 7991, 'Ac': 7725, 'Np': 4166, 'Pu': 2754, 'Pm': 937}. Widdowson et al. 2026 also count Bi (weakly radioactive), so their totals are larger.
+- **MG-5**: pairs: 2; GNoME − MP formation energy per atom (eV): median -0.0011, 5–95% [-0.0012, -0.0010], |diff| > 0.05: 0.0%
+- **MG-6**: 57 targets; results {'Success': 33, 'Success (offline)': 2, 'Partial': 7, 'Failed': 15}; literature classes {'literature_with_database_code': 37, 'literature_without_code': 7, 'no_literature_found': 13}; targets whose own MP entry is ICSD-linked: 1. The paper's correction already states novelty meant 'new to the prediction platform'; these rows are the per-target evidence.
+
+### Claims
+
+| Claim | Quote | Verdict | What the files show |
+|---|---|---|---|
+| AL-C1 | "successfully synthesized more than 41 new materials" | **mismatch** | The blog says 'more than 41 new materials'. The Author Correction (doi:10.1038/s41586-025-09992-y) says the platform's conclusion held for 36 of its 40 reported successes, and that the novelty claims meant 'new to the prediction platform, not necessarily new to science'. The corrected abstract reads 'realized 36 compounds from a set of 57 targets' (found: True). The A-Lab supplementary literature table lists prior reports for 33 of the 35 targets marked Success. |
+| AL-C2 | "An autonomous laboratory, the A-Lab, is presented that combines computations, literature data, machine learning and active learning, which discovered and synthe" | **mismatch** | The page's og:description (shown in link previews) still says '41 novel compounds from a set of 58 targets'; the corrected abstract on the same page says 36 of 57. This is publisher metadata, not a DeepMind release; noted for the authors. |
+| MG-C1 | "380,000 ... new materials / 2.2 million new crystals" | **mismatch** | 3 of 554054 released entries are the same structure (StructureMatcher) as an MP entry created before 2021-03-31; 0 of those MP entries are ICSD-linked. 2 more match MP entries created later (not comparable). |
+| MG-C2 | "We have updated this csv to ensure minimal overlap with newer versions of external datasets such as OQMD and MP, based on snapshots in June 2024." | **not_comparable (no threshold stated for 'minimal')** | 5 of 554054 entries are the same structure (StructureMatcher) as an entry of MP 2022-10-28, which is contained in MP as of June 2024. 'Minimal' has no stated threshold. |
+
 ## What this does not do
 
-- No judgement of scientific merit; no DFT; no novelty check against ICSD (not openly available); no near-duplicate analysis (published by Widdowson et al., arXiv 2610.13885).
+- No judgement of scientific merit; no DFT. ICSD itself is not read: experimental status comes from the ICSD links recorded in the Materials Project. Mathematical correctness of the results is not judged; what is checked is whether each statement agrees with the evidence shipped with it.
 - Claims that the released files cannot test are marked `not_checkable` with the reason, never guessed.
 
 ## Reproduce
 
-    pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm report
+    pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm check formal-conjectures && cdm check alphaevolve && cdm check materials && cdm report
