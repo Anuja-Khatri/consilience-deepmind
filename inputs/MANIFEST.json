@@ -1,9 +1,50 @@
 {
   "note": "Pinned inputs. data/ itself is never committed (GNoME data is CC BY-NC 4.0; IMO Bench is CC-BY 4.0).",
   "files": {
+    "alab/article.html": {
+      "url": "https://www.nature.com/articles/s41586-023-06734-w",
+      "sha256": "a3cf2fa513b90e9c025bc01a71d9316c9eb6f088682bda765e64fcb9ea01700e",
+      "size": 477158,
+      "retrieved": "2026-11-19"
+    },
+    "alab/correction.html": {
+      "url": "https://www.nature.com/articles/s41586-025-09992-y",
+      "sha256": "441fbf96d5e2c0b857e6e329265e842cd36cc0b6a1c566a00ee3c76125537850",
+      "size": 258164,
+      "retrieved": "2026-11-19"
+    },
+    "alab/esm_si.pdf": {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06734-w/MediaObjects/41586_2023_6734_MOESM1_ESM.pdf",
+      "sha256": "110ff201ba44ab8da000da56971dfc8a154ac7b7538c80eb231b1751185a2776",
+      "size": 7477648,
+      "retrieved": "2026-11-19"
+    },
+    "alab/supplementary_data.zip": {
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06734-w/MediaObjects/41586_2023_6734_MOESM3_ESM.zip",
+      "sha256": "717c4b558eb8ab52ed54c76bf3666c115db33b765d7273236778c99e40c691ad",
+      "size": 29664841,
+      "retrieved": "2026-11-19"
+    },
     "alphaevolve-problems": {
       "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems",
       "commit": "8f447457957deac61e28bf1676746f0753b3b2f8",
+      "retrieved": "2026-11-19"
+    },
+    "alphaevolve-results": {
+      "url": "https://github.com/google-deepmind/alphaevolve_results",
+      "commit": "4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+      "retrieved": "2026-11-19"
+    },
+    "docs/alphaevolve_paper_v1_src.tgz": {
+      "url": "https://arxiv.org/e-print/2511.02864v1",
+      "sha256": "4429737ef42d08f746cf78b1ce0f404bfbb52aa879109c44e53cfef11d470dde",
+      "size": 11556939,
+      "retrieved": "2026-11-19"
+    },
+    "docs/alphaevolve_paper_v3_src.tgz": {
+      "url": "https://arxiv.org/e-print/2511.02864v3",
+      "sha256": "b1b889916f2c773a384c7e425a124c86051f7b9f386962c7e21834f38191047e",
+      "size": 11557252,
       "retrieved": "2026-11-19"
     },
     "docs/gnome_DATASET.md": {
@@ -162,6 +203,27 @@
       "sha256": "aa8b813dbd4068137e3d165e5da228f6e0e1cc85a91c37883e1791b954e43af0",
       "size": 187512,
       "retrieved": "2026-11-18"
+    },
+    "mp/2022-10-28/provenance": {
+      "url": "https://materialsproject-build.s3.amazonaws.com/collections/2022-10-28/provenance/",
+      "objects": 998,
+      "tree_sha256": "4f11859203fff59c85a204a36b2591acbd2cb4be96906e4ce7f61d6edf2e5aa0",
+      "bytes": 27332058,
+      "retrieved": "2026-11-19"
+    },
+    "mp/2022-10-28/summary": {
+      "url": "https://materialsproject-build.s3.amazonaws.com/collections/2022-10-28/summary/",
+      "objects": 1098,
+      "tree_sha256": "6c02ddd317f8dc733ec33ecd90df774dc1c801e610f0d295d788d84af78a2700",
+      "bytes": 304337841,
+      "retrieved": "2026-11-19"
+    },
+    "mp/2025-09-25/provenance": {
+      "url": "https://materialsproject-build.s3.amazonaws.com/collections/2025-09-25/provenance/",
+      "objects": 1101,
+      "tree_sha256": "9543c639756d32d638ab9c585d127cd1df7f569605e72bc126387b13592ad67e",
+      "bytes": 35220661,
+      "retrieved": "2026-11-19"
     }
   }
 }

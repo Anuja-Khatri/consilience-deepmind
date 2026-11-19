@@ -1,0 +1,199 @@
+# AE-6: what each notebook's re-run shows, against the paper's AlphaEvolve values (claims/alphaevolve_paper_evidence.yaml).
+# Written AFTER seeing the run outputs (data/derived/alphaevolve_runs/*.log), as PREREGISTRATION addendum v2.1 says.
+# Verdicts: matches (printed value equals the paper's at the precision shown, or is a valid bound at least as good as
+# the stated one); mismatch (the printed or recomputed value disagrees with the paper or with the notebook's own claim;
+# each one recomputed independently, see VERIFICATION_LOG); not_checkable (reason).
+# "linked" = the notebook is linked from a problem page; "unlinked" notebooks carry a "## N. Title" heading instead.
+- notebook: alphaevolve_results/mathematical_results.ipynb
+  linked: [2, 3, 4, 5, 8, 11, 35, 44, 48, 49, 50]
+  verdict: matches
+  printed: "C1 <= 1.5052939684; C2 >= 0.8962799442; C3 <= 1.4556427954; C3' <= 1.4687620697; C4 <= 0.3520991044 and
+    0.3215872334; C5 <= 0.3809230351; kissing number d=11 >= 593; hexagon packings 3.930092, 3.9419123; sum-difference
+    1.1479888965, 1.1584172816; Heilbronn areas 0.0365298899, 0.0309368890, 0.0278355715; ratios sqrt(12.889266112),
+    sqrt(4.1658497672)"
+  claimed: "paper: 1.5053 (2), 0.8962 (3), 1.4557 and 1.4688 (4), 0.380924 (5), 593 (8), 0.3521 and 0.321591 (11),
+    3.931 and 3.942 (35), 1.1479 and 1.1584 (44), 0.0365 (48), 0.0309 and 0.0278 (49), sqrt(12.889266112) and
+    sqrt(4.165849767) (50)"
+  note: >-
+    All agree. Upper bounds are stated rounded up (e.g. 0.380924 >= 0.3809230), lower bounds truncated, so each
+    stated bound is valid. Problem 11's 0.321591 is 4e-6 above the computed 0.3215872 (still a valid, slightly
+    weaker upper bound). The later 1.5032 (problem 2) and 0.961 (problem 3) are not in this notebook.
+- notebook: experiments/packing_circles_max_sum_of_radii/packing_circles_max_sum_of_radii.ipynb
+  linked: [36]
+  verdict: matches
+  printed: "26 circles 2.6359830849; 32 circles 2.9395727712; 21 circles in a rectangle of perimeter 4 2.3658323759; each
+    construction checked disjoint and inside"
+  claimed: "paper (36): a later AlphaEvolve construction 'surpasses these recent bounds' (no values stated)"
+  note: >-
+    These exceed the earlier values in mathematical_results.ipynb (2.6358628, 2.9379445, 2.3658321), consistent with
+    the paper's later construction. The paper gives no numbers to compare at the precision shown.
+- notebook: experiments/packing_unit_cubes/packing_unit_cubes.ipynb
+  linked: [35]
+  verdict: matches
+  printed: "11 cubes, no intersections, bounding cube side 2.894531"
+  claimed: "paper: 2.894531"
+- notebook: experiments/difference_bases/difference_bases.ipynb
+  linked: [7]
+  verdict: matches
+  printed: "2.639027469506608 (value of the data cell)"
+  claimed: "paper: 2.6390"
+  note: "Cell 2 (the evolved program) fails to import: 'from collections.abc import ... Tuple ...' (no such name)."
+- notebook: experiments/ring_loading_problem/ring_loading_problem.ipynb
+  linked: [61]
+  verdict: matches
+  printed: "1.1190475684692773"
+  claimed: "paper: 1.119"
+- notebook: experiments/kissing_cylinders/kissing_cylinders.ipynb
+  linked: [54]
+  verdict: matches
+  printed: "losses -1.47e-26 and -1.34e-24"
+  claimed: "paper: loss O(10^-23)"
+- notebook: experiments/sums_differences_problems/sums_differences_problems.ipynb
+  linked: [42, 44]
+  verdict: matches
+  printed: "1.1479888965 and 1.1584172816 (problem 44); final score 1.1219357375 (problem 42)"
+  claimed: "paper: 1.1479, 1.1584 (44); 1.1219 (42)"
+  note: "Its section headings both read '## 43. Sum-difference problem II' although it covers problems 42 and 44 (AE-7)."
+- notebook: experiments/spherical_t_designs/spherical_t_designs.ipynb
+  linked: [32]
+  verdict: matches
+  printed: "correct numerical (2,19,N) designs for N = 198, 200, 202, 204 and (2,21,N) for N = 234, 236, 238"
+  claimed: "paper: 198, 200, 202, 204 (t=19); 234, 236 (t=21)"
+- notebook: experiments/subsets_of_the_grid_with_no_isosceles_triangles/subsets_of_the_grid_with_no_isosceles_triangles.ipynb
+  linked: [59]
+  verdict: matches
+  printed: "112 points on 64x64 and 164 points on 100x100, verification Success"
+  claimed: "paper: 112, 164"
+- notebook: experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb
+  linked: [60]
+  verdict: matches
+  printed: "31 points on 11^3 and 33 points on 12^3, verification Success"
+  claimed: "paper: 21, 23, 26, 28, 31, 33"
+  note: >-
+    Three code cells (4-6) do not parse (unterminated triple-quoted string), so the constructions for the other grid
+    sizes cannot be re-run from the notebook.
+- notebook: experiments/llm_agents/llm_agents.ipynb
+  linked: []
+  verdict: matches
+  printed: "83.0 (standard logic), 110.0 (evolved prompt injection)"
+  claimed: "paper (67): $83 and $110"
+- notebook: experiments/turan_hypergraph/turan_hypergraph.ipynb
+  linked: []
+  verdict: matches
+  printed: "Turán density lower bound 0.5555555555555556"
+  claimed: "paper (37): 5/9"
+- notebook: experiments/tammes_problem/tammes_problem.ipynb
+  linked: [34]
+  verdict: mismatch
+  printed: "minimum distance: N=50 0.5134718904, N=100 0.3650021766, N=200 0.2581568433 (N=3, 7, 12, 25, 32 agree)"
+  claimed: "paper Table (AlphaEvolve scores): N=50 0.513472033, N=100 0.3650062845, N=200 0.26081521504"
+  note: >-
+    For N = 50, 100 and 200 the shipped configurations are worse (larger is better) than the paper's AlphaEvolve
+    scores, by 1.4e-7, 4.1e-6 and 2.7e-3. Recomputed independently from the shipped coordinates. The repository
+    may ship earlier configurations than the ones in the table.
+- notebook: experiments/kakeya_needle_2d/kakeya_needle_2d.ipynb
+  linked: [9]
+  verdict: mismatch
+  printed: "parallelogram union areas: n=16 AlphaEvolve 0.329726 vs Keich 0.328776; n=32 AlphaEvolve 0.288389 vs Keich
+    0.274613 (smaller is better); other n favour AlphaEvolve"
+  claimed: "paper (9): 'AlphaEvolve was able to obtain constructions with better union area' than Keich's"
+  note: >-
+    The shipped parallelogram constructions for n = 16 and 32 have larger union area than Keich's. Recomputed by an
+    independent slice-integration method (no shapely). The triangle constructions all beat Keich. The paper's
+    statement is general; the figure may use different constructions than the notebook ships.
+- notebook: experiments/erdos_discrepancy/erdos_discrepancy.ipynb
+  linked: []
+  verdict: mismatch
+  printed: "Discrepancy of evolved sequence of length 380: 67"
+  claimed: "notebook goal and paper (40): a sequence of length 380 with discrepancy at most 2"
+  note: >-
+    The 'Evolved Code by AlphaEvolve' cell gives a sequence whose discrepancy over 1..380 is 67. Its longest initial
+    segment with discrepancy at most 2 is 8. Recomputed independently. The page-linked notebook
+    (erdos_discrepancy_problem.ipynb) ships no construction, so the paper's 380 cannot be re-run from the repository.
+- notebook: experiments/furstenberg_sarkozy/furstenberg_sarkozy.ipynb
+  linked: []
+  verdict: mismatch
+  printed: "Z/205Z squares subset size 12, Is valid: False; Z/91Z cubes subset size 14, Is valid: False"
+  claimed: "the cell comment says 'Reproducing optimal modular cliques found by AlphaEvolve'"
+  note: >-
+    Both subsets fail the notebook's own check. Independently: 9 pairs in the first differ by a nonzero square mod 205
+    (e.g. 76 - 27 = 49), and 15 pairs in the second by a nonzero cube mod 91. The heading says '## 32.' but the problem
+    is page 31 (AE-7).
+- notebook: experiments/squares_in_square/squares_in_square.ipynb
+  linked: []
+  verdict: mismatch
+  printed: "Score for n=10 squares configuration (should be 3 * 1 + 1/6 = 3.1666): -inf"
+  claimed: "the cell comment says 'Recovers optimal layout'"
+  note: >-
+    The layout fails the notebook's own check. Independently, in exact rationals: the square centred at (11/12, 11/12)
+    with side 1/3 extends past the unit square, and two pairs overlap.
+- notebook: experiments/beat_the_average/beat_the_average.ipynb
+  linked: []
+  verdict: mismatch
+  printed: "Score for evolved sparse measure: 0.2822 (Monte Carlo, unseeded)"
+  claimed: "the cell comment says 'Discrete measure found by AlphaEvolve yielding score >= 0.389'"
+  note: "Exact value of the notebook's own score for that measure: 7062063/25000000 = 0.28248, not >= 0.389."
+- notebook: experiments/block_stacking/block_stacking.ipynb
+  linked: []
+  verdict: matches
+  printed: "score -1.000000 for n = 2, 5, 10, 20, 50"
+  claimed: "evolved code reaches 0.5 * H_n"
+  note: >-
+    The verification cell scores get_positions (the INITIAL program), so it prints -1 (invalid) for every n. Scored
+    with the notebook's own evaluator, the two evolved functions reach exactly 0.5 * H_n for those n. The evolved code
+    is right; the verification cell calls the wrong function.
+- notebook: experiments/block_stacking_problem/block_stacking_problem.ipynb
+  linked: [29]
+  verdict: matches
+  printed: "Total score (sum of valid overhangs for n=2..49): 0.000000"
+  claimed: "paper (29): 0.5 * H_n, the known optimum"
+  note: >-
+    The printed line scores the initial 'harmonic stacking baseline', which the notebook's evaluator rejects for every
+    n. The evolved get_positions, scored with the same evaluator, is valid for all 48 n and within 1e-12 of 0.5 * H_n.
+- notebook: experiments/autocorrelation_problems/autocorrelation_problems.ipynb
+  linked: [2, 3, 5]
+  verdict: not_checkable
+  reason: "timeout (900 s) inside a search cell (cell 9); best printed score 1.50703 before the timeout"
+- notebook: experiments/arithmetic_kakeya_conjecture/arithmetic_kakeya_conjecture.ipynb
+  linked: [30]
+  verdict: not_checkable
+  reason: "code cell 0 does not parse (line 242 is a function signature with its 'def' line missing)"
+- notebook: experiments/ovals_problem/ovals_problem.ipynb
+  linked: [19]
+  verdict: not_checkable
+  reason: "code cell 0 does not parse (line 44: 'if curr_score  best_score:', comparison operator missing)"
+- notebook: experiments/classical_inequalities/classical_inequalities.ipynb
+  linked: [14, 15, 16, 17, 18]
+  verdict: not_checkable
+  reason: "no value printed; cell 9 fails to import 'Any' from collections.abc"
+- notebook: experiments/furstenberg_sarkozy_problem/furstenberg_sarkozy_problem.ipynb
+  linked: [31]
+  verdict: not_checkable
+  reason: "imports an internal module ('google3'), not available outside Google"
+- notebook: experiments/the_2d_moving_sofa/the_2d_moving_sofa.ipynb
+  linked: [62, 63]
+  verdict: not_checkable
+  reason: >-
+    prints intersection areas 1.5995 and 1.0265 for its own corridor set-up, which is not stated in the units of the
+    paper's Gerver (2.2195) and Romik sofas; the notebook calls these exploratory
+- notebook: experiments/the_3d_moving_sofa/the_3d_moving_sofa.ipynb
+  linked: [64]
+  verdict: not_checkable
+  reason: "renders animations; prints no volume"
+- notebook: experiments/kakeya_needle_3d/kakeya_needle_3d.ipynb
+  linked: [10]
+  verdict: not_checkable
+  reason: "plots only; no score printed"
+- notebook: experiments/erdos_szekeres_happy_ending_problem/erdos_szekeres_happy_ending_problem.ipynb
+  linked: [58]
+  verdict: matches
+  printed: "n=7 and n=8 constructions each contain exactly one convex 7-gon / 8-gon"
+  claimed: "paper (58): matched the known 2^{k-2} constructions"
+- notebook: experiments/edges_vs_triangles/edges_vs_triangles.ipynb
+  linked: [46]
+  verdict: not_checkable
+  reason: "prints a search score (-0.7125) and a plot; the paper states no number"
+- notebook: experiments/szemeredi_trotter_constructions/szemeredi_trotter_constructions.ipynb
+  linked: [56]
+  verdict: not_checkable
+  reason: "prints incidence ratios; the paper states no number"

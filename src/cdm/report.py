@@ -12,7 +12,8 @@ from . import manifest
 from .receipts import canonical_json, sha256_text
 
 R = manifest.RESULTS
-RERUN = "pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm report"
+RERUN = ("pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm check formal-conjectures && "
+         "cdm check alphaevolve && cdm check materials && cdm report")
 
 
 def _load(mod):
@@ -148,6 +149,27 @@ def gnome_section(res, verified) -> tuple[str, list]:
     return "\n".join(lines), findings
 
 
+def module_section(title, intro, res, verified) -> tuple[str, list]:
+    """Generic section for the v2 modules: checks, claims, and the exceptions behind each finding."""
+    lines = [f"## {title}", "", intro, "", f"Results hash: `{_hash(res)[:16]}…`", "", "### Checks", "",
+             _checks_table(res["checks"]), ""]
+    for c in res["checks"]:
+        if c.get("note"):
+            lines += [f"- **{c['id']}**: {c['note']}"]
+    lines += ["", "### Claims", "", _claims_table(res["claims"]), ""]
+    findings = []
+    for c in res["claims"]:
+        if c["verdict"] == "mismatch":
+            tag = c["id"] if c["id"] in verified or any(v.startswith(c["id"]) for v in verified) else \
+                f"{c['id']} (NOT YET VERIFIED)"
+            findings.append(tag)
+    for c in res["checks"]:
+        if c["verdict"] == "exception" and c.get("role", "finding") == "finding":
+            ok = any(v.startswith(c["id"]) for v in verified)
+            findings.append(c["id"] if ok else f"{c['id']} (NOT YET VERIFIED)")
+    return "\n".join(lines), findings
+
+
 def certificate(name, res, findings, lines_extra) -> str:
     h = _hash(res)
     inputs = "\n".join(f"- `{k}`: `{v[:16]}…`" for k, v in sorted(res["inputs"].items()) if v)
@@ -161,7 +183,7 @@ def certificate(name, res, findings, lines_extra) -> str:
 def write_all() -> int:
     verified = _verified_ids()
     imo, gno = _load("imobench"), _load("gnome")
-    parts = ["# Consilience Release Check: GNoME and IMO Bench", "",
+    parts = ["# Consilience Release Check: DeepMind science releases", "",
              "Every claim each release makes about itself, checked against the release's own files. Verdicts come "
              "from deterministic code; every input is pinned by hash; each finding below was checked again by hand "
              "or by a second method (`results/VERIFICATION_LOG.md`).", "",
@@ -180,9 +202,27 @@ def write_all() -> int:
         sec, f = gnome_section(gno, verified)
         parts.append(sec)
         out["gnome"] = (gno, f)
+    for mod, title, intro in [
+            ("formal_conjectures", "Formal Conjectures (google-deepmind/formal-conjectures)",
+             "Lean statement metadata, and each Erdős problem's research status against the public erdosproblems "
+             "database (teorth/erdosproblems). Every status disagreement was read by hand (`claims/fc5_review.yaml`)."),
+            ("alphaevolve", "AlphaEvolve problem repository (google-deepmind/alphaevolve_repository_of_problems)",
+             "Each page's status label against its own bounds table and against the paper (arXiv 2511.02864v3, "
+             "transcribed blind to the labels); arithmetic on the pages; links; table structure; and every notebook "
+             "re-run on CPU without network (`claims/alphaevolve_notebook_map.yaml`)."),
+            ("materials", "Materials claim gate (GNoME, with the Materials Project and the A-Lab)",
+             "Novelty against known structures (MP 2022-10-28 with its ICSD links and dates), duplicates within the "
+             "release (our own AMD invariant, confirmed with StructureMatcher), Kurlin et al.'s necessary conditions, "
+             "energy comparability, and the A-Lab claims.")]:
+        res = _load(mod)
+        if res:
+            sec, f = module_section(title, intro, res, verified)
+            parts.append(sec)
+            out[mod] = (res, f)
     parts += ["## What this does not do", "",
-              "- No judgement of scientific merit; no DFT; no novelty check against ICSD (not openly available); no "
-              "near-duplicate analysis (published by Widdowson et al., arXiv 2610.13885).",
+              "- No judgement of scientific merit; no DFT. ICSD itself is not read: experimental status comes from "
+              "the ICSD links recorded in the Materials Project. Mathematical correctness of the results is not "
+              "judged; what is checked is whether each statement agrees with the evidence shipped with it.",
               "- Claims that the released files cannot test are marked `not_checkable` with the reason, never guessed.", "",
               "## Reproduce", "", f"    {RERUN}", ""]
     (R / "REPORT.md").write_text("\n".join(parts), encoding="utf-8")
@@ -206,5 +246,17 @@ def write_all() -> int:
              f"{sum(1 for c in cur if c['verdict'] == 'pass')} of {len(cur)} pass. **Structure-file checks:** "
              f"{sum(1 for c in sc if c['verdict'] == 'pass')} of {len(sc)} pass.",
              f"**Claims checked:** {len(res['claims'])}: {cv}.", "", f"*{res['attribution']}*"]), encoding="utf-8")
+    for mod, name in (("formal_conjectures", "Formal Conjectures"), ("alphaevolve", "AlphaEvolve problem repository"),
+                      ("materials", "Materials claim gate (GNoME, MP, A-Lab)")):
+        if mod in out:
+            res, f = out[mod]
+            passed = sum(1 for c in res["checks"] if c["verdict"] == "pass")
+            cv = {}
+            for c in res["claims"]:
+                cv[c["verdict"]] = cv.get(c["verdict"], 0) + 1
+            (R / f"CERTIFICATE_{mod.upper()}.md").write_text(certificate(
+                name, res, f, [f"**Checks:** {passed} of {len(res['checks'])} pass.",
+                               f"**Claims checked:** {len(res['claims'])}: {cv}.", "", f"*{res['attribution']}*"]),
+                encoding="utf-8")
     print("wrote results/REPORT.md and certificates")
     return 0

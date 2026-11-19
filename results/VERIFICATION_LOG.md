@@ -137,3 +137,95 @@ These are the same counts as G1-01, re-counted above with `csv`. The verdict is 
 ## FC-7 (coverage): pass
 
 Every database entry marked `formalized: yes` has a file, and no file's entry is marked `formalized: no`.
+
+---
+
+# AlphaEvolve problem repository (M3)
+
+## AE-2a / AE-2b / AE-C1 (status labels)
+
+- **First method.** The rules in PREREGISTRATION addendum v2.1 are applied to:
+  - the bounds tables on the pages (4 pages have one);
+  - a blind transcription of the paper (`claims/alphaevolve_paper_evidence.yaml`). Its 220 quotes are each found verbatim in the pinned arXiv v3 source; the run fails otherwise.
+- **Second method.** Every disagreement was re-read by hand: in the page at the pinned commit, and in paper versions 1 and 3. The record is in `claims/alphaevolve_review.yaml`.
+- **`status.json` was last changed on 13 Nov 2025** (`git log -- status.json`). The page tables for problems 2, 3 and 5 were edited in Dec 2025 and Jan 2026.
+- **Kept after review (6):**
+  - **Problems 2 and 5** (label `world_record`). The page's own table now lists a later, smaller upper bound by Yuksekgonul et al. (Jan 2026): 1.5029 below AlphaEvolve's 1.5032 (problem 2), and 0.380876 below 0.380924 (problem 5). By the table, the label is now `former_record`.
+  - **Problems 3 and 36** (label `former_record`). Both paper versions report a later AlphaEvolve result that beats the later outside results:
+    - problem 3: "eventually improved the lower bound to C ≥ 0.961", against Boyer–Li's 0.901564;
+    - problem 36: "a new construction that surpasses these recent bounds".
+
+    The label may intentionally refer to the first published construction. If so, the problem 3 table omits the paper's 0.961. Either way, the label, the table and the paper say different things.
+  - **Problems 19 and 63** (label `matched_optimal`). The paper's wording is weaker than "optimal":
+    - problem 19: the circle "corresponds to the conjectured lower bound of 1"; Benguria–Loss conjectured it, it is not proved;
+    - problem 63: Romik's sofa was found only "within 1.5%", and it is a conjectured optimum.
+- **Withdrawn (1).** Problem 38 (factoring N!). The paper reports per-N results. A single label cannot be compared with them.
+- **Not comparable (2).** Problems 6 and 28: the paper gives no numeric comparison.
+
+## AE-3 (arithmetic): problem 2, "$\pi/2 = 1.57059$"
+
+- **First method.** sympy gives π/2 = 1.5707963…; rounded to 5 decimals, 1.57080; truncated, 1.57079.
+- **Second method.** Python `math.pi/2` = 1.5707963267948966. The paper (v1 and v3) writes "$\pi/2 = 1.57079\dots$".
+- **Conclusion.** The page has a digit slip (59 for 79). The other closed-form statement checked (problem 3, log 16/π = 0.88254) holds.
+
+## AE-5 (table structure): problem 2
+
+Reading the raw problemData text: the row for 1.5032 (20 Dec 2025) has no `</tr>`. The next row opens, and a stray `</tr>` follows it (lines 42–47 of the comments field). Browsers recover from this, so it does not change what the page shows. It is listed as a fix.
+
+## AE-1 (pages): page 68
+
+`problems/68.html` exists since the initial commit (5 Nov 2025). The README says the repository has 67 problems. Page 68's problemData (title "68. Logic puzzles", statement and comments) is identical to page 67's; only 67 has the navigation CSS block. It is a leftover duplicate page.
+
+## AE-6 (notebook re-runs): the six mismatches, each recomputed independently
+
+The notebooks were run by `python -m cdm.alphaevolve.notebooks`. Settings:
+
+- all code cells in order, in a fresh subprocess, CPU, no network, 900 s;
+- a cell that failed was retried once after the in-order pass;
+- the value of a cell's final expression is shown as Jupyter shows it.
+
+**Runner change (disclosed).** The first run did not show final-expression values. It was re-run with that added before any verdict was written.
+
+Each mismatch was then recomputed outside the notebook, with our own code:
+
+- **Tammes (problem 34).** The minimum pairwise distance of the shipped coordinates, after renormalising them to the unit sphere (their norms already differ from 1 by ≤ 2.2e-16):
+
+  | N | Shipped coordinates | Paper's AlphaEvolve score |
+  |---|---|---|
+  | 50 | 0.5134718904 | 0.513472033 |
+  | 100 | 0.3650021766 | 0.3650062845 |
+  | 200 | 0.2581568433 | 0.26081521504 |
+
+  N = 3, 7, 12, 25 and 32 agree to every digit the paper gives.
+- **2-D Kakeya, parallelograms (problem 9).** The union area is computed by integrating, over 100,001 horizontal slices, the exact length of the union of the slice intervals [x_j + y·j/n, x_j + y·j/n + 1/n]. This is a different method from the notebook's shapely polygon union. Smaller is better.
+
+  | n | AlphaEvolve | Keich |
+  |---|---|---|
+  | 16 | 0.329726 | 0.328776 |
+  | 32 | 0.288389 | 0.274613 |
+
+  This agrees with the notebook's printed values to 4–6 digits.
+- **Erdős discrepancy (problem 40), unlinked notebook.** The completely multiplicative sequence from the "Evolved Code" cell (primes above 97 map to +1, as in the code) was recomputed. Its maximum homogeneous discrepancy on 1..380 is 67 (at d = 1, k = 375). Its longest prefix with discrepancy ≤ 2 is 8.
+- **Furstenberg–Sárközy, unlinked notebook.** Direct enumeration of pairwise differences:
+  - in {0, 5, 27, …, 178} mod 205, 9 pairs differ by a nonzero square (e.g. 76 − 27 = 49);
+  - in the mod-91 set, 15 pairs differ by a nonzero cube.
+- **Squares in a square, unlinked notebook.** In exact rationals:
+  - the side-1/3 square centred at (11/12, 11/12) reaches 13/12 > 1;
+  - pairs (7, 9) and (8, 9) overlap.
+- **Beat the average, unlinked notebook.** The notebook's own success event, P(x₁+x₂+x₃ < 2x₄), computed exactly for the shipped measure: 7062063/25000000 = 0.28248. The cell comment claims ≥ 0.389.
+
+**Checked and found correct, despite misleading printed output.** In `block_stacking.ipynb` and `block_stacking_problem.ipynb`, the printed verification scores the *initial* program. The evolved functions, scored with each notebook's own evaluator, reach 0.5·Hₙ (to 1e-12) for every n tested.
+
+## AE-6a (cells that cannot run): read directly from the notebook JSON
+
+- `ovals_problem.ipynb`, cell 0, line 44: `if curr_score  best_score:` (the comparison operator is missing).
+- `arithmetic_kakeya_conjecture.ipynb`, cell 0, line 242: `) -> tuple[dict[str, float], dict[str, str]]:` (the `def` line before it is missing).
+- `no_5_on_a_sphere.ipynb`, cells 4–6: an opening `"""` that is never closed.
+- `classical_inequalities.ipynb`, cell 9, and `difference_bases.ipynb`, cell 2: `from collections.abc import … Tuple …` (and `Any`). Python's `collections.abc` has never defined these names; they live in `typing`.
+
+## AE-7 (headings)
+
+- `furstenberg_sarkozy/furstenberg_sarkozy.ipynb` is headed "## 32. Furstenberg-Sárközy Problem"; that problem is page 31.
+- `rudin_problem/rudin_problem.ipynb` is headed "## 58. Rudin problem for polynomials"; that problem is page 57.
+
+Both are confirmed against the page titles.

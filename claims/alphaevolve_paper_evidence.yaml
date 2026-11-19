@@ -1,0 +1,1210 @@
+# Evidence from the AlphaEvolve paper (Georgiev, Gomez-Serrano, Tao, Wagner, arXiv 2511.02864v3 source),
+# one record per problem page. Transcribed blind to status.json (PREREGISTRATION addendum v2.1).
+# Every 'quote' must occur verbatim (whitespace-normalised) in the pinned source;  fails
+# otherwise. 'paper_says' is the transcriber's one-word summary of the paper's own words; disagreements with
+# status.json are re-read by hand (results/VERIFICATION_LOG.md).
+- problem: 1
+  quantity: 'Minimal size C^K(d,p) of Kakeya sets in F_p^d (headline: d=3, p = 1 mod 4); Nikodym sets C^N(d,q) also
+    studied'
+  better: smaller
+  alphaevolve:
+  - value: \frac{1}{4} p^3 + \frac{7}{8} p^2 - \frac{1}{8}
+    quote: $C^K_{\ref{nikodym}}(3,p) \leq \frac{1}{4} p^3 + \frac{7}{8} p^2 - \frac{1}{8}$
+  - value: \frac{1}{8}p^4 + \frac{19}{32}p^3 + \frac{11}{16} p^2 + O(p^{\frac{3}{2}})
+    quote: $C^K_{\ref{nikodym}}(4,p) \leq \frac{1}{8}p^4 + \frac{19}{32}p^3 + \frac{11}{16} p^2 + O(p^{\frac{3}{2}})$
+  - value: \frac{1}{16}p^5 + \frac{47}{128}p^4 + \frac{177}{256}p^3 + O(p^{\frac{5}{2}})
+    quote: $\frac{1}{16}p^5 + \frac{47}{128}p^4 + \frac{177}{256}p^3 + O(p^{\frac{5}{2}})$
+  prior_best:
+    value: \frac{1}{4} p^3 + \frac{7}{8} p^2 + O(p)
+    quote: the previously best known bound $C^K_{\ref{nikodym}}(3,p) \leq \frac{1}{4} p^3 + \frac{7}{8} p^2 + O(p)$
+      from \cite{bukh-chao}
+    source: Bukh-Chao (bukh-chao)
+  later_results:
+  - value: p^d - (((d-2)/\log 2)+1+o(1)) p^{d-1} \log p
+    quote: $C^N_{\ref{nikodym}}(d,p) \leq p^d - (((d-2)/\log 2)+1+o(1)) p^{d-1} \log p$ for fixed $d \ge 3$, improving
+      on the best known construction
+    by: the authors (third author, Tao) by hand, simplifying AlphaEvolve's Nikodym construction; for Nikodym sets,
+      not Kakeya
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: This slightly refines the previously best known bound
+  notes: 'Improvements are lower-order only: leading two coefficients match Bukh-Chao in d=3,4,5; d=3 refines the
+    O(p) term to -1/8 (p = 1 mod 4). d=4 ''may have a modest improvement in the p^2 term''; d=4,5 ''refined the
+    lower order terms''. Nikodym: AlphaEvolve''s construction was ''not optimal''; the improved Nikodym bound p^d
+    - (((d-2)/log 2)+1+o(1)) p^{d-1} log p was obtained by humans building on it. For F_q^2 with q square, AlphaEvolve
+    (when hinted) found constructions of size q^2 - q^{3/2} + O(q log q), matching the known bound; unhinted it
+    only reached q^2 - O(q log q). Also reproduced (and slightly improved for small primes) the Szonyi construction.'
+- problem: 2
+  quantity: First autocorrelation constant C_2 (max of f*f on [-1/2,1/2] vs (int f)^2); AlphaEvolve gave upper bounds
+  better: smaller
+  alphaevolve:
+  - value: '1.5032'
+    quote: reducing the upper bound to $C_{\ref{first-auto}} \leq 1.5032$
+  - value: '1.5053'
+    quote: their scores are $1.5053$, $1.5040$, and $1.5032$ (smaller is better)
+  - value: '1.5040'
+    quote: their scores are $1.5053$, $1.5040$, and $1.5032$ (smaller is better)
+  prior_best:
+    value: '1.50992'
+    quote: 1.28 \leq C_{\ref{first-auto}} \leq 1.50992
+    source: Matolcsi-Vinuesa (matolcsi-vinuesa)
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: produced constructions reducing the upper bound to $C_{\ref{first-auto}} \leq 1.5032$
+  notes: Lower bound 1.28 (Cloninger-Steinerberger) not addressed. Paper mentions Damek Davis's later meta-analysis
+    'was not able to improve on the results' (no value given). 1.5053 and 1.5040 are other AlphaEvolve constructions
+    in Figure caption.
+- problem: 3
+  quantity: Second autocorrelation constant C_3 (||f*f||_2^2 <= C ||f*f||_1 ||f*f||_inf); AlphaEvolve gave lower
+    bounds
+  better: larger
+  alphaevolve:
+  - value: '0.8962'
+    quote: \AlphaEvolve improved the lower bound to $C_{\ref{second-auto}} \geq 0.8962$ in a quick experiment
+  - value: '0.961'
+    quote: it eventually improved the lower bound to $C_{\ref{second-auto}} \geq 0.961$ using a step function consisting
+      of 50,000 parts
+  prior_best:
+    value: '0.88922'
+    quote: 0.88922 \leq C_{\ref{second-auto}} \leq 1
+    source: piecewise constant counterexample (Matolcsi-Vinuesa context); citation not explicit in this sentence
+  later_results:
+  - value: '0.901564'
+    quote: A recent work of Boyer and Li \cite{boyer-li} independently used gradient-based methods to obtain the
+      further improvement $C_{\ref{second-auto}} \geq 0.901564$
+    by: Boyer and Li
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: it eventually improved the lower bound to $C_{\ref{second-auto}} \geq 0.961$
+  notes: 'Timeline: AlphaEvolve first got 0.8962; Boyer-Li then independently got 0.901564; AlphaEvolve, run longer,
+    reached 0.961. Upper bound 1 is from Holder; conjectured C<1.'
+- problem: 4
+  quantity: Signed-f autocorrelation constants C_4 (variant a) and C'_4 (variant b); AlphaEvolve gave upper bounds
+  better: smaller
+  alphaevolve:
+  - value: '1.4688'
+    quote: $C_{\ref{third-auto}} \leq 1.4688$
+  - value: '1.4557'
+    quote: $C_{\ref{third-auto}}' \leq 1.4557$
+  prior_best:
+    value: '1.4993'
+    quote: $C_{\ref{third-auto}} \leq 1.4993$ \cite{matolcsi-vinuesa}
+    source: Matolcsi-Vinuesa (for C_4); C'_4 prior 1.45810 from vinuesageneralized
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: in a quick experiment \AlphaEvolve improved these to $C_{\ref{third-auto}} \leq 1.4688$
+  notes: 'Two variants: C_4 improved 1.4993 -> 1.4688 (prior from Matolcsi-Vinuesa); C prime_4 improved 1.45810
+    -> 1.4557 (prior from vinuesageneralized). prior_best field records variant (a) only.'
+- problem: 5
+  quantity: Erdos minimum overlap constant C_5; AlphaEvolve gave upper bound
+  better: smaller
+  alphaevolve:
+  - value: '0.380924'
+    quote: $C_{\ref{fourier-3}} \leq 0.380924$
+  prior_best:
+    value: '0.3809268534330870'
+    quote: 0.379005 \leq C_{\ref{fourier-3}} \leq 0.3809268534330870
+    source: Haugland (haugland), step function construction
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: \AlphaEvolve managed to improve the upper bound ever so slightly to $C_{\ref{fourier-3}} \leq
+    0.380924$
+  notes: Lower bound 0.379005 (White) not addressed. Improvement is in the 6th decimal.
+- problem: 6
+  quantity: Constant C_6 with min_{0<=t<=1} int f(x)f(x+t) dx <= C ||f||_1^2; AlphaEvolve attempted constructions
+    (lower bounds)
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: '0.37'
+    quote: 0.37 \leq C_{\ref{sixth-auto}} \leq 0.411
+    source: Barnard-Steinerberger (barnard-steinerberger)
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: The results highlighted our inexperience.
+  notes: 'First problem attempted, before search mode existed; AlphaEvolve ''did not do well'' and found functions
+    exploiting numerical integration (''impossibly high scores''). No valid bound reported. Direction ''larger''
+    inferred: constructions (e.g. arcsine example) give the lower bound 0.37; upper bound 0.411 is via Fourier argument.'
+- problem: 7
+  quantity: Difference basis constant C_7 = inf Delta(n)^2/n; AlphaEvolve gave upper bound
+  better: smaller
+  alphaevolve:
+  - value: '2.6390'
+    quote: substantial improvement in the upper bound from 2.6571 to 2.6390
+  prior_best:
+    value: \frac{128^2}{6166} = 2.6571\dots
+    quote: \leq C_{\ref{difference}} \leq \frac{128^2}{6166} = 2.6571\dots
+    source: banakh2019difference / leech / golay
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: \AlphaEvolve managed to find a substantial improvement in the upper bound from 2.6571 to 2.6390
+  notes: Required showing AlphaEvolve code for Singer difference sets; unaided it could not beat 2.6571. Lower bound
+    2.434... unchanged.
+- problem: 8
+  quantity: Kissing number C_8(n), headline n=11; AlphaEvolve gave lower bounds
+  better: larger
+  alphaevolve:
+  - value: '593'
+    quote: \AlphaEvolve was able to improve on the lower bound for $C_{\ref{kissing}}(11)$, raising it from 592
+      to 593
+  prior_best:
+    value: '592'
+    quote: raising it from 592 to 593
+    source: previous best lower bound for n=11 (paper cites Ganzhinov, de Laat-Leijenhorst, Cohn-Li for recent work;
+      specific source not named)
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: \AlphaEvolve was able to improve on the lower bound for $C_{\ref{kissing}}(11)$, raising it
+    from 592 to 593
+  notes: 'Table: AlphaEvolve matched best lower bounds in dimensions 1-10 (orange cells: 2,6,12,24,40,72,126,240,306,510),
+    improved n=11 (green, 593). Known exact values stated: C(1)=2, C(2)=6, C(4)=24, C(8)=240, C(24)=196560. Upper
+    bound for n=11 is 868. No framework for upper bounds.'
+- problem: 9
+  quantity: 'Kakeya needle problem: minimal union area C^T(n), C^P(n) of triangles/parallelograms for fixed n (and
+    scores S^T, S^P)'
+  better: smaller
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: \AlphaEvolve was able to obtain constructions with better union area within 5 to 10 evolution
+    steps
+  notes: 'Comparison is against Keich''s construction as a ''guiding baseline'' for specific n, shown only in figures;
+    no numeric values in text. Known asymptotics 1/log n (Cordoba lower, Keich upper) not improved. Score S^T: ''improved
+    performance with respect to Keich''s construction''. Generalizable programs did not reach Keich sets for large
+    n without hints; with Keich hint, produced Keich-like programs for non-powers of 2.'
+- problem: 10
+  quantity: '3D Kakeya: minimal union volume C_10(n) of prisms for fixed n'
+  better: smaller
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: For inputs $n \leq 64$ \AlphaEvolve was able to find improvements with respect to Keich's construction
+  notes: Comparison only against Keich's construction for n <= 64, shown in a figure; no numeric values in text.
+    Known asymptotics n^{-o(1)} (Wang-Zahl) <~ C(n) <~ 1/log^2 n (Altaf, forthcoming) not addressed.
+- problem: 11
+  quantity: Uncertainty principle constant C_11 (A(f)A(fhat) >= C); AlphaEvolve gave upper bounds
+  better: smaller
+  alphaevolve:
+  - value: '0.3521'
+    quote: yielding an upper bound $C_{\ref{uncertainty}} \leq 0.3521$
+  - value: '0.32831'
+    quote: $\leq 0.32831$
+  - value: '0.32800'
+    quote: $\leq 0.32800$
+  - value: '0.327917'
+    quote: $\leq 0.327917$
+  - value: '0.32786'
+    quote: $\leq 0.32786$
+  - value: '0.32784'
+    quote: $\leq 0.32784$
+  - value: '0.324228'
+    quote: $\leq 0.324228$
+  - value: '0.321591'
+    quote: $\leq 0.321591$
+  prior_best:
+    value: '0.3102'
+    quote: the authors have been able to obtain an upper bound $C_{\ref{uncertainty}} \leq 0.3102$
+    source: Cohn, de Laat and Goncalves, unpublished (announced in GoncalvesSilvaRamos2023)
+  later_results: []
+  known_optimum: null
+  paper_says: worse
+  paper_says_quote: We remark that these estimates do not outperform the state of the art announced in \cite{GoncalvesSilvaRamos2023}
+  notes: 0.3521 (Hermite, reported in novikov2025alphaevolve) refines 0.353 of goncalves-etal. Laguerre table k=6..12
+    gives 0.32831 down to 0.321591 (k=12), better than published Cohn-Goncalves 0.32831 but not the announced unpublished
+    0.3102. Paper calls them 'competitive with respect to prior bounds e.g. in \cite{cohn-goncalves}'. Lower bound
+    0.2025 not addressed.
+- problem: 12
+  quantity: Maximal sphere packing density C_12(n)
+  better: null
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: although so far \AlphaEvolve has not obtained qualitatively new state-of-the-art results
+  notes: Segment is only the problem statement. AlphaEvolve addressed it only indirectly via the Cohn-Elkies linear
+    programming bound (Problem 13), which gives upper bounds. Paper states sphere packing is 'open in all dimensions
+    other than $\{1,2,3,8,24\}$' (no values given).
+- problem: 13
+  quantity: Cohn-Elkies linear programming bound C_13(n) (upper bound on sphere packing density); AlphaEvolve gave
+    upper bounds
+  better: smaller
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: although so far \AlphaEvolve has not obtained qualitatively new state-of-the-art results, it
+    demonstrated competitive performance
+  notes: 'No numeric values in text; results only in figure. Caption: low dimensions ''matching the Cohn-Elkies
+    baseline up to 4 digits''; high dimensions ''improving Cohn-Elkies baselines'' (the 2003 Cohn-Elkies numerical
+    baselines, not necessarily current state of the art). Paper''s overall verdict: no new state-of-the-art, competitive.
+    Bound known tight for n=1,8,24 (no values given). Label ''matched'' is a judgment call; could arguably be no_numeric_comparison.'
+- problem: 14
+  quantity: Hausdorff-Young best constant C_14(p); AlphaEvolve gave lower bounds via candidate f
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum:
+    value: (p^{1/p} / (p')^{1/p'})^{1/2}
+    quote: C_{\ref{hausdorff}}(p) = (p^{1/p} / (p')^{1/p'})^{1/2}
+  paper_says: matched_known_optimal
+  paper_says_quote: In all cases the setup guessed the Gaussian extremizer either immediately or after one or two
+    iterations
+  notes: Benchmark with known answer (Beckner). Tested p = 1 + k/10, k=1..10. No numeric values reported; AlphaEvolve
+    recovered the Gaussian extremizer.
+- problem: 15
+  quantity: Gagliardo-Nirenberg best constant C_15(j,p,q,r,m); only the special case C_15(0,p,2,2,1) (Problem 16)
+    was examined
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum:
+    value: 'for the variant: extremizer f(x) = 1 / (\cosh x)^{2 / (p - 2)}'
+    quote: It is known that $Q_{\ref{special}}(f)$ is extremized when $f(x) = 1 / (\cosh x)^{2 / (p - 2)}$
+  paper_says: matched_known_optimal
+  paper_says_quote: in each case \AlphaEvolve guessed the correct form of the extremizer in at most two iterations
+  notes: Segment for Problem 15 ends with 'To reduce the number of parameters, we only considered the following
+    variant:' -- all work is in Problem 16 (C_15(0,p,2,2,1) = C_16(p)^{4p}). General constant not addressed; no
+    numeric values. Known optimum stated only via extremizer (Weinstein), not as a number.
+- problem: 16
+  quantity: Special Gagliardo-Nirenberg constant C_16(p), sup of Q_16(f); AlphaEvolve gave lower bounds via candidate
+    f
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum:
+    value: attained by f(x) = 1 / (\cosh x)^{2 / (p - 2)}
+    quote: It is known that $Q_{\ref{special}}(f)$ is extremized when $f(x) = 1 / (\cosh x)^{2 / (p - 2)}$
+  paper_says: matched_known_optimal
+  paper_says_quote: in each case \AlphaEvolve guessed the correct form of the extremizer in at most two iterations
+  notes: Benchmark with known answer (Weinstein); p in (2,10]. No numeric values reported.
+- problem: 17
+  quantity: Young's convolution inequality best constant C_17(p,q,r); AlphaEvolve gave lower bounds via candidate
+    f,g
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum:
+    value: C_{\ref{hausdorff}}(p) C_{\ref{hausdorff}}(q) C_{\ref{hausdorff}}(r')
+    quote: C_{\ref{young}}(p,q,r) = C_{\ref{hausdorff}}(p) C_{\ref{hausdorff}}(q) C_{\ref{hausdorff}}(r')
+  paper_says: matched_known_optimal
+  paper_says_quote: After the optimization loop one obtains the theoretically optimal coupling between the parameters.
+  notes: Benchmark with known answer (Beckner, Gaussian extremizers). No numeric values reported.
+- problem: 18
+  quantity: Hardy-Littlewood maximal inequality best constant C_18; AlphaEvolve gave lower bounds
+  better: larger
+  alphaevolve:
+  - value: '1.5080'
+    quote: \AlphaEvolve was able to obtain a lower bound $C_{\ref{hl}} \geq 1.5080$
+  - value: \sim 1.533
+    quote: leading to improvements up to $\sim 1.533$
+  prior_best:
+    value: \frac{11+\sqrt{61}}{12} = 1.5675208\dots
+    quote: C_{\ref{hl}} = \frac{11+\sqrt{61}}{12} = 1.5675208\dots
+    source: 'Melas (melas-1, melas-2): exact value known'
+  later_results: []
+  known_optimum:
+    value: \frac{11+\sqrt{61}}{12} = 1.5675208\dots
+    quote: C_{\ref{hl}} = \frac{11+\sqrt{61}}{12} = 1.5675208\dots
+  paper_says: worse
+  paper_says_quote: surpassing the $3/2$ barrier but not fully reaching $C_{\ref{hl}}$
+  notes: Problem solved exactly by Melas; prior_best set equal to the known optimum. 1.5080 from search mode; ~1.533
+    from generalizer mode with hints (Aldaz-based). Both below the known value 1.5675...
+- problem: 19
+  quantity: 'Ovals problem: infimum C_19 of least eigenvalue lambda_0 over closed convex curves of length 2pi; AlphaEvolve
+    gave upper bounds via curves'
+  better: smaller
+  alphaevolve:
+  - value: '1'
+    quote: this corresponds to the conjectured lower bound of $1$ for $\lambda_0(\gamma)$
+  prior_best:
+    value: '1'
+    quote: \frac{1}{2} < C_{\ref{oval}} \leq 1
+    source: Benguria-Loss (unit circle example)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: In most runs \AlphaEvolve was able to obtain the circle as a candidate curve in a few iterations
+  notes: Conjectured (Benguria-Loss) that C=1, not proved; best lower bound 0.60847 (Linde). AlphaEvolve recovered
+    the circle (value 1) but not the other optimal ovals family. Paper's wording 'conjectured lower bound of 1 for
+    lambda_0(gamma)' refers to the conjecture lambda_0 >= 1.
+- problem: 20
+  quantity: Sendov constant C_20(n); AlphaEvolve searched root sets for maximizers (lower bounds / counterexamples)
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: '1'
+    quote: 1 \leq C_{\ref{sendov}}(n) \leq 2^{1/n}
+    source: example f(z)=z^n-1
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: \AlphaEvolve found the expected maximizers $p(z) = (z^n - e^{i \theta})$ and near-maximizers
+    such as $p(z)=z^n-z$, but did not discover any additional maximizers.
+  notes: Goal was to rediscover z^n-1 (giving C>=1) and probe uniqueness; AlphaEvolve's value implicitly 1 but no
+    number stated for its result. Conjecture C=1 proved for n<9 and large n; open for medium n.
+- problem: 21
+  quantity: Schmeisser constant C_21(n); AlphaEvolve sought a counterexample (value > 1)
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: \AlphaEvolve did not manage to find a counterexample to this conjecture.
+  notes: Conjectured C=1; C_21 >= C_20 >= 1. Figure shows a forced suboptimal construction with distance 'at least
+    0.83' (not a bound). No numeric AlphaEvolve result stated.
+- problem: 22
+  quantity: Borcea constant C_22(p,n), focus p=1; AlphaEvolve sought a counterexample (value > 1)
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: ultimately we did not find a counterexample to this conjecture
+  notes: Conjectured C=1 for all p, n; verified for (p,n)=(1,3),(2,4). AlphaEvolve proposed z^n-nz and z^n-nz^{n-1}
+    type constructions. No numeric result stated.
+- problem: 23
+  quantity: 'Smale''s mean value constant C(n): lower bound (search for counterexample to conjecture C(n)=1-1/n)'
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: 1 - \frac{1}{n}
+    quote: $$ 1 - \frac{1}{n} \leq C_{\ref{smale}}(n) \leq 4,$$
+    source: Smale (lower bound from z^n-nz)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: \AlphaEvolve matched the best known lower bound for $C_{Smale}(n)$ by finding the $z^n-nz$ optimizer
+  notes: AlphaEvolve recovered the lower bound 1-1/n (z^n-nz example); no counterexample found. The value 1-1/n
+    is conjectured (Smale) but not proved optimal. Upper bounds (4, 4-2.263/sqrt(n) by Crane) not targeted.
+- problem: 24
+  quantity: 'de Bruin--Sharma feasible region Omega(n): intercepts of the region of (alpha,beta) for which the critical-point
+    quartic inequality holds'
+  better: smaller
+  alphaevolve:
+  - value: \frac{n^3-2n^2+3n-14}{n(n^2+3)}
+    quote: could be lowered to $(\frac{n^3-2n^2+3n-14}{n(n^2+3)},0)$ when $n$ was odd
+  - value: \frac{(n-2)^4 + n-2}{n^2 (n-1)^2}
+    quote: could be improved to $(0, \frac{(n-2)^4 + n-2}{n^2 (n-1)^2})$ for both odd and even $n$
+  prior_best:
+    value: \frac{n-2}{n}
+    quote: the $x$-intercept $(\frac{n-2}{n}, 0)$ could be lowered to
+    source: authors' own derivation from Cheung's result plus Cauchy--Schwarz (believed complete description)
+  later_results:
+  - value: proved the two conjectured inequalities (same intercept values)
+    quote: these two inequalities were established by Tang \cite{tang2025schoenberg}
+    by: Tang
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: To our surprise, \AlphaEvolve indicated that the feasible region was slightly larger
+  notes: 'Two improvements: x-intercept (n-2)/n lowered for odd n only (even n numerically confirmed as (n-2)/n);
+    y-intercept (n^2-4n+2)/n^2 improved to ((n-2)^4+n-2)/(n^2(n-1)^2) for all n. The ''prior'' values were the authors''
+    own initial belief (derived bounds), not a published state of the art. AlphaEvolve evidence was numerical; Tang
+    later proved the inequalities. Direction ''smaller'' refers to intercept values (larger feasible region).'
+- problem: 25
+  quantity: 'Crouzeix constant C: lower bound (search for matrix A with ratio exceeding 2)'
+  better: larger
+  alphaevolve:
+  - value: '2'
+    quote: did not find any examples that could go beyond matching the literature bound of 2
+  prior_best:
+    value: '2'
+    quote: $$ 2 \leq C_{\ref{Crouzeix}} \leq 1 + \sqrt{2}$$
+    source: Crouzeix 2004 (lower bound)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: did not find any examples that could go beyond matching the literature bound of 2
+  notes: Upper bound 1+sqrt(2) (Crouzeix--Palencia) not targeted. Conjecture C=2 is open.
+- problem: 26
+  quantity: 'Sidorenko constant C(H) for H = K_{5,5} minus a 10-cycle: search for graphon violating Sidorenko''s
+    inequality'
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: '|E(H)|'
+    quote: we see that $C_{\ref{sidorenko}}(H) \geq |E(H)|$
+    source: trivial (constant graphon)
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: we did not manage to find a counterexample to this conjecture
+  notes: No numeric output reported; AlphaEvolve failed to find a counterexample. Constant graphons give equality.
+- problem: 27
+  quantity: Chebyshev-type lower bound on C^- = liminf pi(x)/(x/log x) via weight functions nu (blind setup)
+  better: larger
+  alphaevolve:
+  - value: '0.938'
+    quote: its final score of 0.938 fell short of the best known lower bound mentioned above
+  prior_best:
+    value: 0.992619\dots
+    quote: $$0.992619\dots \leq C_{\ref{prime}}^- \leq C_{\ref{prime}}^+ \leq 1.006774\dots$$
+    source: Sylvester (elementary method)
+  later_results: []
+  known_optimum:
+    value: '1'
+    quote: $$C_{\ref{prime}}^- = C_{\ref{prime}}^+ = 1.$$
+  paper_says: worse
+  paper_says_quote: its final score of 0.938 fell short of the best known lower bound mentioned above
+  notes: True value 1 by the prime number theorem; the comparison is within the elementary (Chebyshev/Diamond) method.
+    Setup was deliberately blind (hidden evaluation function).
+- problem: 28
+  quantity: 'Littlewood polynomial flatness: C^-(n) (max of min |p|/sqrt(n+1)) lower bounds and C^+(n) (min of max
+    |p|/sqrt(n+1)) upper bounds, n up to ~100'
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: \approx 0.64
+    quote: $\lim_{n \to \infty} C_{\ref{golay}}^-(n) \approx 0.64$
+    source: Odlyzko numerics
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: For small $n$ up to 40 \AlphaEvolve's constructions might appear comparable in magnitude to
+    some prior results in the literature (e.g. \cite{odlyzko}); however, for larger $n$ the performance deteriorates.
+  notes: Results only shown in a figure; no numeric AlphaEvolve values in text. Qualitatively comparable for n<=40
+    and worse for larger n. 'better' is larger for C^- but smaller for C^+ (Odlyzko C^+ limit ~1.27). Merit factor
+    C^4 not attacked.
+- problem: 29
+  quantity: 'Block stacking maximal overhang C(n) (generalizer mode: find formula)'
+  better: larger
+  alphaevolve:
+  - value: 0.5 * (H_n - H_{n-k-1}) - 2 * FLOAT_TOLERANCE
+    quote: which sets positions[k] = 0.5 * (H_n - H_{n-k-1}) - 2 * FLOAT_TOLERANCE,
+  prior_best:
+    value: \frac{1}{2} H_n
+    quote: It is well known that $C_{\ref{block_stacking}}(n) = \frac{1}{2} H_n$
+    source: classical
+  later_results: []
+  known_optimum:
+    value: \frac{1}{2} H_n
+    quote: It is well known that $C_{\ref{block_stacking}}(n) = \frac{1}{2} H_n$
+  paper_says: matched_known_optimal
+  paper_says_quote: Using our \textit{generalizer mode} after one or two iterations \AlphaEvolve produced the correct
+    form of the solution.
+  notes: Known solved problem used as a test of generalization; AlphaEvolve recovered the harmonic-number formula
+    (up to float tolerance).
+- problem: 30
+  quantity: 'Arithmetic Kakeya constant C({0,1,2,inf};-1): lower bound via explicit random variables'
+  better: larger
+  alphaevolve:
+  - value: '1.668'
+    quote: got the more interesting improvement of $1.668 \leq C_{\ref{arith}}(\{0,1,2,\infty\};-1)$
+  prior_best:
+    value: '1.61226'
+    quote: 1.61226 \leq C_{\ref{arith}}(\{0,1,2,\infty\};-1) \leq 7/4 = 1.75
+    source: lemm (lower bound)
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: got the more interesting improvement of $1.668 \leq C_{\ref{arith}}(\{0,1,2,\infty\};-1)$
+  notes: 'Second variant C({0,1,inf};-1): prior lower bound 1.77898 improved by AlphaEvolve ''only in the eighth
+    decimal'' (no value given). Also inspired an asymptotic result for C({0,1,inf}; a/b) proved by Tao (different
+    quantity). Upper bounds 11/6 and 7/4 not targeted.'
+- problem: 31
+  quantity: Lower bound exponent for Furstenberg--Sarkozy C(k,N) via square/cube-difference-free subsets of Z/mZ
+    (k=2 and k=3)
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: N^{0.733412\dots-o(1)}
+    quote: N^{\frac{1}{2} + \frac{\log 12}{2\log 205}-o(1)} = N^{0.733412\dots-o(1)}
+    source: lewko (12-element subset of Z/205Z)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: \AlphaEvolve managed to quickly reproduce the known lower bounds for both of these constants
+    using the same moduli (205 and 91), but it did not find anything better.
+  notes: 'k=3 prior: N^{0.861681...-o(1)} from a 14-element subset of Z/91Z. Lewko notes these are best possible
+    for m <= 733.'
+- problem: 32
+  quantity: Minimal size C(d,t) of spherical t-designs on S^2 (upper bounds via explicit numerical designs), t=19
+    and t=21
+  better: smaller
+  alphaevolve:
+  - value: 198,200,202,204
+    quote: of sizes $198,200,202,204$ for the former, and $234,236$ for the latter
+  - value: 234,236
+    quote: of sizes $198,200,202,204$ for the former, and $234,236$ for the latter
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: Those constructions improved on the literature bounds \cite{sloane_spherical}.
+  notes: Prior literature values (Sloane database) not stated. Multiple sizes listed, so the improvement may be
+    new existence sizes rather than a smaller minimum; unclear. Designs accepted at error < 10^{-8}, not rigorously
+    certified. C(2,15) new sizes 122-130 did not improve literature. C(1,t)=t+1 recovered as sanity check.
+- problem: 33
+  quantity: 'Thomson problem: minimal Coulomb energy C(N) of N points on S^2 (upper bounds), N up to ~300'
+  better: smaller
+  alphaevolve:
+  - value: '6.47469149468816'
+    quote: 5 & 6.474691495 & 6.47469149468816
+  - value: '32.716949460147575'
+    quote: 10 & 32.716949460 & 32.716949460147575
+  - value: '37147.29441846226'
+    quote: 282 & 37147.294418462 & 37147.29441846226
+  - value: '39877.00801290874'
+    quote: 292 & 39877.008012909 & 39877.00801290874
+  - value: '43862.569780796766'
+    quote: 306 & 43862.569780797 & 43862.569780796766
+  prior_best:
+    value: '43862.569780797'
+    quote: 306 & 43862.569780797 & 43862.569780796766
+    source: Hars2025 benchmarks (N=306)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: matching the state of the art numerics to high precision
+  notes: 'Table gives N=5,10,282,292,306; prior values (Hars2025) per row: 6.474691495, 32.716949460, 37147.294418462,
+    39877.008012909, 43862.569780797. Differences are at the rounding level of the 9-decimal benchmark. Exact optimum
+    known only for N=1-6,12 (no numeric value stated). Also generalizer experiments on asymptotics (no numbers).'
+- problem: 34
+  quantity: 'Tammes problem: maximal minimum distance C(N) of N points on S^2 (lower bounds via constructions)'
+  better: larger
+  alphaevolve:
+  - value: '1.73205081'
+    quote: 3 & 1.73205081 & 1.73205081
+  - value: '1.25687047'
+    quote: 7 & 1.25687047  & 1.25687047
+  - value: '1.05146222'
+    quote: 12 & 1.05146222 & 1.05146222
+  - value: '0.71077615'
+    quote: 25 & 0.71077615 & 0.71077616
+  - value: '0.642469271'
+    quote: 32 & 0.642469271 & 0.642469276
+  - value: '0.513472033'
+    quote: 50 & 0.513472033 & 0.513472085
+  - value: '0.3650062845'
+    quote: 100 & 0.3650062845 & 0.3650064961
+  - value: '0.26081521504'
+    quote: 200 & 0.26081521504 & 0.260990251
+  prior_best:
+    value: '1.05146222'
+    quote: 12 & 1.05146222 & 1.05146222
+    source: Sloane spherical codes table (N=12)
+  later_results: []
+  known_optimum:
+    value: '1.05146222'
+    quote: 12 & 1.05146222 & 1.05146222
+  paper_says: matched_known_optimal
+  paper_says_quote: For small $N$ where the best configurations are theoretically known $\AlphaEvolve$ was able
+    to match those
+  notes: 'Matched known optima for N=3,7,12; slightly WORSE than best known bounds for N=25,32,50,100,200 (e.g.
+    N=200: 0.26081521504 vs 0.260990251). Table caption calls these ''upper bounds'' although constructions give
+    lower bounds on a maximum. Known optimum for N=12 is the icosahedron (value from table, known_optimum quote
+    is the table row).'
+- problem: 35
+  quantity: 'Packing n unit copies of shape P in a scaled copy of P: minimal scale (hexagons n=11,12; cubes n=11)'
+  better: smaller
+  alphaevolve:
+  - value: '3.931'
+    quote: $11$ unit hexagons into a regular hexagon of side length $3.931$
+  - value: '3.942'
+    quote: $12$ unit hexagons into a regular hexagon of side length $3.942$
+  - value: '2.894531'
+    quote: $2 + \sqrt{8}/5 + \sqrt{3}/5 \approx 2.912096$ to $2.894531$
+  prior_best:
+    value: 2 + \sqrt{8}/5 + \sqrt{3}/5 \approx 2.912096
+    quote: improving the upper bound for $C_{\ref{squarepack}}(11,P)$ from $2 + \sqrt{8}/5 + \sqrt{3}/5 \approx
+      2.912096$ to $2.894531$
+    source: friedman_cubes_in_cubes (cube, n=11)
+  later_results:
+  - value: null
+    quote: These packings were then analyzed and refined by Johann Schellhorn~\cite{schellhorn_personal}
+    by: Johann Schellhorn (hexagon packings)
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: In the case when $P$ is a hexagon, we managed to improve the best results for $n=11$ and $n=12$
+    respectively, improving on the results reported in  \cite{friedman2005packing}.
+  notes: Hexagon prior values (Friedman) not stated in this paper; AlphaEvolve hexagon values 3.931 and 3.942 from
+    figure caption (reproduced from the earlier AlphaEvolve report). Cube n=11 improved 2.912096 -> 2.894531; matched
+    n=9,10,12 cubes. prior_best given is for the cube case.
+- problem: 36
+  quantity: 'Circle packing: maximal sum of radii of n disjoint disks in a unit square (C(n)) or rectangle of perimeter
+    4 (C''(n)), n=21,26,32'
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results:
+  - value: null
+    quote: Subsequent work~\cite{berthold2025best, github_comment_3156455197} has since refined our published construction
+    by: berthold2025best; github_comment_3156455197
+  - value: null
+    quote: A brief subsequent experiment with \AlphaEvolve readily produced a new construction that surpasses these
+      recent bounds
+    by: AlphaEvolve (later run)
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: In our initial work, \AlphaEvolve found new constructions improving these bounds.
+  notes: No numeric values in this paper (full-precision constructions in the repository). Text calls Friedman's
+    values 'existing upper bounds' though constructions give lower bounds on a maximum. Improvement in third decimal
+    place per text.
+- problem: 37
+  quantity: 'Turan density of the tetrahedron K_4^(3): lower bound via weighted hypergraph constructions'
+  better: larger
+  alphaevolve:
+  - value: 5/9
+    quote: It quickly discovered the $5/9$ construction typically within one evolution step
+  prior_best:
+    value: \frac{5}{9}
+    quote: $$ \frac{5}{9} \leq C_{\ref{turan}} \leq 0.561666,$$
+    source: Turan construction (upper bound 0.561666 by Razborov)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: It quickly discovered the $5/9$ construction typically within one evolution step, but beyond
+    that, it did not find any better constructions.
+  notes: 5/9 is conjectured but not proved optimal.
+- problem: 38
+  quantity: 'Lower bounds on C(N): largest m such that N! factors into N factors each >= m, for 80 <= N <= 600'
+  better: larger
+  alphaevolve:
+  - value: 41 (N=140)
+    quote: \AlphaEvolve & \cellcolor{green!30}\textbf{41}
+  - value: 155 (N=510)
+    quote: \cellcolor{green!30}\textbf{155}\\
+  prior_best:
+    value: 40 (N=140)
+    quote: Benchmark & 40 & 43
+    source: Sutherland code / ventullo version 1
+  later_results:
+  - value: exact values via integer programming (e.g. 61 for N=207, 63 for N=210)
+    quote: Exact & 41 & 44 & 54 & 54 & 59 & 61 & 63 & 71 & 75 & 87
+    by: later versions of ventullo (integer programming)
+  known_optimum:
+    value: 41 (N=140)
+    quote: Exact & 41 & 44
+  paper_says: improved
+  paper_says_quote: it improved in several instances (see Table \ref{table:factorial}), matching on all the others
+  notes: 'Table lists 20 values of N where AlphaEvolve beat the benchmark by 1-3 (e.g. N=180: 51 -> 54; N=360: 106
+    -> 109); bold entries reached the exact optimum, others remain below it (e.g. N=207: 59 vs exact 61). Exact
+    values for N <= 10^4 later computed by ventullo/integer programming.'
+- problem: 39
+  quantity: 'Beat the average game: C = sup P[X1+X2+X3 < 2X4], lower bound via discrete measures'
+  better: larger
+  alphaevolve:
+  - value: '0.389'
+    quote: the lower bound $C_{\ref{beat}} \geq 0.389$
+  prior_best:
+    value: '0.400695'
+    quote: Bellec and Fritz~\cite{bellec2024optimizing} established bounds of $0.400695 \leq C_{\ref{beat}} \leq
+      0.417$
+    source: Bellec--Fritz
+  later_results: []
+  known_optimum: null
+  paper_says: worse
+  paper_says_quote: While this bound does not outperform the final results of \cite{bellec2024optimizing}
+  notes: Earlier best lower bound was 0.367 (for about six months) before Bellec--Fritz. Paper calls AlphaEvolve's
+    output 'competitive (contemporaneous state of the art)', so timing relative to Bellec--Fritz is ambiguous; it
+    does not beat 0.400695. Upper bound 0.417 not targeted.
+- problem: 40
+  quantity: 'Erdos discrepancy: longest +-1 sequence with discrepancy at most 2 (C(2))'
+  better: larger
+  alphaevolve:
+  - value: '200'
+    quote: it found a sequence of length 200 before progress started to slow down
+  - value: '380'
+    quote: found constructions of length 380 in the same amount of time
+  prior_best:
+    value: '1160'
+    quote: $C_{\ref{disc}}(2)=1160$
+    source: konev-lisitsa
+  later_results: []
+  known_optimum:
+    value: '1160'
+    quote: these attempts were still far from the optimal value of 1160
+  paper_says: worse
+  paper_says_quote: these attempts were still far from the optimal value of 1160
+  notes: 200 without hints, 380 with multiplicativity hint. Longest multiplicative sequence of discrepancy 2 is
+    344 (AlphaEvolve's 380 exceeds that but is not necessarily multiplicative). Problem statement has a typo ('at
+    most $C$' for D).
+- problem: 41
+  quantity: 'Fejes Toth problem: maximal volume C(n) of a polyhedron with n vertices on S^2'
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: we were able to quickly match the first approx.~60 results  reported in \cite{sloane1994maximal}
+    up to all 13 digits reported, and we did not manage to improve any of them
+  notes: No numeric values stated. Matched Sloane's database for ~60 values of n; remaining ~70 not attempted. Optimum
+    proved only for n <= 8 (Berman--Hanes).
+- problem: 42
+  quantity: 'Least C with |A+A|/|A| <= (|A-A|/|A|)^C over finite integer sets: lower bound via explicit set'
+  better: larger
+  alphaevolve:
+  - value: '1.1219'
+    quote: \AlphaEvolve improved the lower bound to 1.1219
+  prior_best:
+    value: \frac{\log 59/17}{\log 55/17} = 1.059793\dots
+    quote: $$ \frac{\log 59/17}{\log 55/17} = 1.059793\dots \leq C_{\ref{first-sd}} \leq 2;$$
+    source: explicit 17-element set (upper bound 2 from Ruzsa)
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: When tasked with improving this bound and not given any human hints, \AlphaEvolve improved the
+    lower bound to 1.1219
+  notes: ''
+- problem: 43
+  quantity: 'Least C with |A-A| <= |A+A|^C over finite integer sets: lower bound via explicit set'
+  better: larger
+  alphaevolve:
+  - value: around 1.21
+    quote: only managed to find constructions giving a lower bound of around 1.21
+  prior_best:
+    value: \frac{\log(1+\sqrt{2})}{\log 2} = 1.2715\dots
+    quote: $$\frac{\log(1+\sqrt{2})}{\log 2} = 1.2715\dots \leq C_{\ref{third-sd}} \leq \frac{4}{3}$$
+    source: hennecart (high-dimensional simplex construction)
+  later_results: []
+  known_optimum: null
+  paper_says: worse
+  paper_says_quote: Without any human hints, \AlphaEvolve was not able to discover this construction within a few
+    hours, and only managed to find constructions giving a lower bound of around 1.21.
+  notes: Upper bound 4/3 not targeted.
+- problem: 44
+  quantity: 'Sup C with |A+B| << |A| and |A-B| >> |A|^C: lower bound via Gyarmati et al. inequality using a set
+    U'
+  better: larger
+  alphaevolve:
+  - value: '1.1479'
+    quote: improves the lower bound to $1.1479 \leq C_{\ref{fourth-sd}}$
+  - value: '1.1584'
+    quote: further improves the lower bound to $1.1584 \leq C_{\ref{fourth-sd}}$
+  prior_best:
+    value: '1.14465'
+    quote: 1.14465 \leq C_{\ref{fourth-sd}} \leq \frac{4}{3};
+    source: gyarmati, Theorem 1
+  later_results:
+  - value: '1.173050'
+    quote: $C_{\ref{fourth-sd}} \geq 1.173050$
+    by: gerbicz2025sums
+  - value: '1.173077'
+    quote: $C_{\ref{fourth-sd}} \geq 1.173077$  \cite{zheng2025sums}
+    by: zheng2025sums
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: It first found a set $U_1$ of 2003 integers that improves the lower bound to $1.1479 \leq C_{\ref{fourth-sd}}$.
+  notes: Final AlphaEvolve value 1.1584 (set of 54265 integers). Later human improvements to 1.173050 and 1.173077
+    came after the AlphaEvolve technical report. The method's lower bound cannot exceed 5/4. Upper bound 4/3.
+- problem: 45
+  quantity: Upper bound on C(F_p, N) = min over |A|=N of max(|A+A|, |A.A|) in F_p with N = floor(sqrt(p)), scored
+    by log(max)/log|A| averaged over primes
+  better: smaller
+  alphaevolve:
+  - value: N^{\frac32}
+    quote: \AlphaEvolve was able to find  $N^{\frac32}$ sized constructions by intersecting certain arithmetic and
+      geometric progressions.
+  - value: slightly less than N^{3/2} (for p ~ 10^9)
+    quote: it was able to produce examples in which $\max(|A+A|, |A \cdot A|)$ was slightly less than $N^{3/2}$
+  prior_best:
+    value: N^{\frac{3}{2}}
+    quote: $$ N^{\frac{5}{4}} \lesssim C_{\ref{sumproduct}}(\F_p,N) \lesssim N^{\frac{3}{2}}$$
+    source: random arithmetic/geometric progression intersection construction (upper bound); lower bound from mohammadi
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: the fact that this construction improved upon the exponent $3/2$ was an artifact of the relatively
+    small size $N$ of $A$
+  notes: AlphaEvolve matched the N^{3/2} upper bound and at p ~ 10^9 got slightly below N^{3/2}, but the authors
+    attribute this to small-N effects (smooth Gaussian-integer construction analogous to Erdos-Szemeredi), not an
+    asymptotic improvement. Integer case Z bounds also discussed but not targeted.
+- problem: 46
+  quantity: Minimal triangle density C(rho) as a function of edge density rho; AlphaEvolve gives upper bounds via
+    100 rank-1 step-function graphons, scored by area under the Lipschitz envelope
+  better: smaller
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum:
+    value: equality in the (t+1)-partite bound (crr), Razborov
+    quote: It was shown by Razborov \cite{Razborov2008} using flag algebras that in fact this bound is attained
+      with equality.
+  paper_says: matched_known_optimal
+  paper_says_quote: and asking it to minimize this area, we managed to converge to the correct solution.
+  notes: No numeric value reported; result shown in a figure. First scoring approach (straight-line interpolation)
+    was exploited to give an invalid better-than-possible score; fixed with Lipschitz-type envelope.
+- problem: 47
+  quantity: 'C(n,m,d): infimum ratio in Duchi matrix AM-GM conjecture (upper bound 1 trivially; counterexample would
+    give < 1)'
+  better: smaller
+  alphaevolve:
+  - value: '1'
+    quote: \AlphaEvolve was able to find further constructions attaining the upper bound $ C_{\ref{amgm}}(n,m,d)
+      \leq 1$
+  prior_best:
+    value: '1'
+    quote: By setting all the $A_i$ to be the identity, we clearly have $ C_{\ref{amgm}}(n,m,d) \leq 1$.
+    source: trivial identity-matrix construction
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: was not able to find any constructions improving this bound (i.e., a counterexample to Duchi's
+    conjecture)
+  notes: Duchi conjectured C = 1; proved for m = 1,2,3, open for m >= 4. Tested 14 (n,m,d) triples with Schatten
+    k-norms (k=1,2,3,inf) and Ky Fan 2-,3-norms. No counterexample found.
+- problem: 48
+  quantity: 'Heilbronn problem in a fixed convex body K: largest minimum triangle area among n points (normalized
+    by area of K); headline case n=11 in unit-area equilateral triangle'
+  better: larger
+  alphaevolve:
+  - value: '0.0365'
+    quote: 11 points in a unit-area equilateral triangle with all formed triangles having area $\geq 0.0365$
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: in the case of $K$ being the equilateral triangle of unit area, we found an improvement for
+    $n=11$ over the number reported in~\cite{friedman_heilbronn_triangle}
+  notes: 'Prior value from friedman_heilbronn_triangle website not stated numerically in paper. AlphaEvolve did
+    not beat any record for K = unit square. Known exact values: C(5,S)=sqrt(3)/9, C(6,S)=1/8; general convex C(6,K)<=1/6,
+    C(7,K)<=1/9. The 0.0365 value appears in the figure caption located in the next segment.'
+- problem: 49
+  quantity: 'Heilbronn problem with convex hull normalization: largest minimum triangle area among n points relative
+    to area of their convex hull; headline n=13 and n=14'
+  better: larger
+  alphaevolve:
+  - value: '0.0309'
+    quote: 13 points inside a convex region with unit area with all formed triangles having area $\geq 0.0309$
+  - value: '0.0278'
+    quote: 14 points inside a unit convex region with minimum area  $\ge 0.0278$
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: to improve on Cantrell's constructions for $n=13$ and $n=14$
+  notes: Matched numerical candidates for n <= 12. Prior (Cantrell / friedman_heilbronn_convex) values not stated
+    numerically in the paper.
+- problem: 50
+  quantity: Max-to-min distance ratio C(d,n) for n points in R^d; AlphaEvolve constructions give upper bounds (minimize
+    ratio); headline (d,n) = (2,16) and (3,14)
+  better: smaller
+  alphaevolve:
+  - value: \sqrt{12.889266112}
+    quote: $C_{\ref{maxmin}}(2,16) \approx \sqrt{12.889266112}$
+  - value: \sqrt{4.165849767}
+    quote: $C_{\ref{maxmin}}(3,14) \approx \sqrt{4.165849767}$
+  prior_best: null
+  later_results:
+  - value: null
+    quote: The latter was later improved further in \cite{berthold2025best}.
+    by: berthold2025best
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: By doing so we matched the best known results for most parameters we tried, and improved on
+  notes: Prior best values for (2,16) and (3,14) not stated numerically (Cantrell, Rechenberg, Audet et al.). Matched
+    best known for most other (d,n). The (3,14) result was later improved by berthold2025best (value not given).
+    Exact values known for d=2, n<=8.
+- problem: 51
+  quantity: 'Erdos-Gyarfas: search for a graph with minimum degree >= 3 and no cycle of length a power of 2 (counterexample
+    search)'
+  better: null
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: We experimented with graphs up to 40 vertices, but ultimately did not find a counterexample.
+  notes: Yes/no problem, not an optimization; no counterexample found.
+- problem: 52
+  quantity: 'Erdos squarefree problem: largest |A| subset of {1..N} with ab+1 never squarefree (lower-bound constructions)'
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: \bigg\lceil \frac{N-7}{25} \bigg\rceil
+    quote: $$ \bigg\lceil \frac{N-7}{25} \bigg\rceil \leq C_{\ref{squarefree}}(N) \leq (0.1052 \dots +o(1)) N$$
+    source: residue class 7 mod 25 construction (Erdos problem 848)
+  later_results:
+  - value: \bigg\lceil \frac{N-7}{25} \bigg\rceil (shown sharp)
+    quote: it was demonstrated in \cite{sawhney} that the lower bound is sharp for all sufficiently large $N$.
+    by: sawhney
+  known_optimum:
+    value: \bigg\lceil \frac{N-7}{25} \bigg\rceil for all sufficiently large N
+    quote: it was demonstrated in \cite{sawhney} that the lower bound is sharp for all sufficiently large $N$.
+  paper_says: matched_known_optimal
+  paper_says_quote: \AlphaEvolve found the above construction easily, but we did not manage to find a better one.
+  notes: AlphaEvolve rediscovered the 7 mod 25 construction (no separate numeric value stated). Optimality proved
+    by Sawhney shortly before the paper was finalized (i.e. roughly concurrently); at the time of the experiment
+    it matched the best known construction.
+- problem: 53
+  quantity: 'Erdos equidistant points: search for a convex polygon in which every vertex has 4 other vertices equidistant
+    from it (counterexample search)'
+  better: null
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: While it managed to produce graphs where every vertex has at least 3 other vertices equidistant
+    from it, it did not manage to find an example for 4.
+  notes: Yes/no problem. The 3-equidistant version already had known counterexamples (Danzer, Fishburn-Reeds); AlphaEvolve
+    reproduced that level but found no 4-equidistant counterexample.
+- problem: 54
+  quantity: 'Mutually touching unit cylinders: loss sum (2 - dist(axes))^2, zero iff n mutually touching cylinders
+    exist; headline n=7'
+  better: smaller
+  alphaevolve:
+  - value: O(10^{-23})
+    quote: in the case $n=7$ \AlphaEvolve managed to find a construction (see Figure~\ref{fig:cylinders}) with a
+      loss of $O(10^{-23})$
+  - value: '0.003'
+    quote: in the case $n=8$ \AlphaEvolve could not improve on a loss of 0.003
+  prior_best:
+    value: 0 (existence of 7 mutually touching unit cylinders)
+    quote: proved that indeed there exist $7$ infinite circular cylinders of unit radius which mutually touch each
+      other
+    source: Bozoki-Lee-Ronyai (bozoki2014)
+  later_results: []
+  known_optimum:
+    value: 0 (7 mutually touching unit cylinders exist)
+    quote: proved that indeed there exist $7$ infinite circular cylinders of unit radius which mutually touch each
+      other
+  paper_says: matched_known_optimal
+  paper_says_quote: In contrast, \AlphaEvolve got to a loss of $O(10^{-23})$ in only two hours.
+  notes: 'Numerical (not rigorous) reproduction of the known n=7 configuration, much faster than bozoki2014 CPU
+    time. n=8 open; AlphaEvolve stuck at loss 0.003. Variable-radius variant: found the (believed optimal) n=9 configuration.
+    n>11 shown impossible (dillon).'
+- problem: 55
+  quantity: 'Erdos squares in a square: maximum sum of side lengths of n non-overlapping squares in a unit square'
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: \AlphaEvolve matched the best known constructions for $n\in \{ 10, 12, 14, 17, 26, 37, 50\}$
+    but did not find them for some larger values of $n$.
+  notes: 'No numeric values stated. Known: C(k^2)=k; lower bounds k + c/k (Erdos-Soifer, Campbell-Staton) conjectured
+    sharp. AlphaEvolve failed to find best known constructions for some larger n (unspecified).'
+- problem: 56
+  quantity: 'Szemeredi-Trotter: maximize number of point-line incidences for fixed n, m (points restricted to Z^2,
+    rational lines)'
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: \AlphaEvolve readily discovered one of the main constructions of configurations with near-maximal
+    incidences
+  notes: Initial experiments only; AlphaEvolve rediscovered grid constructions with greedily chosen rich lines.
+    Asymptotic bound n^{2/3}m^{2/3}+n+m is known up to constants.
+- problem: 57
+  quantity: 'Rudin problem: L^4/L^2 norm ratio of degree-D real spherical harmonics on S^2 (AlphaEvolve searched
+    for harmonics minimizing the L^4 norm)'
+  better: null
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: Figure \ref{fig:bourgain-2d-search} summarizes preliminary results for small degrees of the
+    spherical harmonics (up to 30).
+  notes: Problem is stated as the maximum ratio C^p(d,D), but the experiment (per figure caption) constructs L^2-normalized
+    harmonics to MINIMIZE the L^4 norm (relevant to the boundedness question); direction ambiguous, so better=null.
+    Preliminary, degrees up to 30, results only in a figure.
+- problem: 58
+  quantity: 'Happy ending problem: lower bound on C(k) via sets of 2^{k-2}+1 points in general position with no
+    convex k-gon (loss = number of convex k-gons), k <= 8'
+  better: larger
+  alphaevolve:
+  - value: 2^{k-2}
+    quote: For all values of $k$ up to $k=8$, \AlphaEvolve found a construction with $2^{k-2}$ points and no convex
+      $k$-gons
+  prior_best:
+    value: 2^{k-2}+1
+    quote: $$ 2^{k-2}+1 \leq C_{\ref{happy}}(k) \leq 2^{k + O(\sqrt{k \log k})},$$
+    source: erdos1960 explicit construction
+  later_results: []
+  known_optimum:
+    value: C(4)=5, C(5)=9, C(6)=17
+    quote: Szekeres--Peters \cite{szekeres2006} (cf. Maric \cite{maric2019}) $C_{\ref{happy}}(6) = 17$
+  paper_says: matched
+  paper_says_quote: This means that unfortunately \AlphaEvolve did not manage to improve the lower bound for this
+    problem.
+  notes: AlphaEvolve matched the Erdos-Szekeres construction (2^{k-2} points, no convex k-gon) for k<=8; with 2^{k-2}+1
+    points it always had exactly one convex k-gon. Exact values known only for k<=6.
+- problem: 59
+  quantity: Largest subset of [n]^2 with no (possibly flat) isosceles triangle; headline n=64 (also n=100)
+  better: larger
+  alphaevolve:
+  - value: '112'
+    quote: after a few days \AlphaEvolve found the elusive configuration of 112 points in the $64\times 64$ grid!
+  - value: '164'
+    quote: it improved the previous best construction of 160 points~\cite{charton2024patternboost} to 164
+  prior_best:
+    value: '110'
+    quote: The best construction on the $64\times 64$ grid was found in~\cite{charton2024patternboost}), and it
+      had size 110.
+    source: charton2024patternboost
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: after a few days \AlphaEvolve found the elusive configuration of 112 points in the $64\times
+    64$ grid!
+  notes: 'n=64: 110 -> 112 (112 had been conjectured possible by charton2024patternboost). n=100: 160 -> 164, which
+    the authors believe is still not optimal.'
+- problem: 60
+  quantity: Largest subset of [n]^3 with no 5 points on a sphere or plane (lower bounds for small n)
+  better: larger
+  alphaevolve:
+  - value: '21'
+    quote: $C_{\ref{nosphere}}(7) \geq 21$
+  - value: '23'
+    quote: $C_{\ref{nosphere}}(8) \geq 23$
+  - value: '26'
+    quote: $C_{\ref{nosphere}}(9) \geq 26$
+  - value: '28'
+    quote: $C_{\ref{nosphere}}(10) \geq 28$
+  - value: '31'
+    quote: We also got the new lower bounds $C_{\ref{nosphere}}(11) \geq 31$
+  - value: '33'
+    quote: $C_{\ref{nosphere}}(12) \geq 33$
+  prior_best:
+    value: 20, 22, 25, 27 (for n = 7, 8, 9, 10)
+    quote: $C_{\ref{nosphere}}(7) \geq 20$, $C_{\ref{nosphere}}(8) \geq 22$, $C_{\ref{nosphere}}(9) \geq 25$, and
+      $C_{\ref{nosphere}}(10) \geq 27$
+    source: charton2024patternboost
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: Using the \emph{search mode} of \AlphaEvolve, we were able to obtain the better lower bounds
+  notes: Improved n=7..10 each by 1; n=11 (31) and n=12 (33) are new with no prior stated. n=3..6 prior values (8,11,14,18)
+    not reported as improved.
+- problem: 61
+  quantity: 'Ring loading problem discrepancy constant C: lower bound via explicit sequences u, v'
+  better: larger
+  alphaevolve:
+  - value: '1.119'
+    quote: improving the previous known bound by showing that $1.119\leq C_{\ref{ring_loading_problem}}$
+  prior_best:
+    value: \frac{11}{10}
+    quote: Skutella~\cite{skutella2016note} improved both bounds, to get $\frac{11}{10}\leq C_{\ref{ring_loading_problem}}
+      \leq \frac{19}{14}$.
+    source: skutella2016note
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: \AlphaEvolve found a construction with $m=15$ numbers that achieves a score of at least 1.119,
+    improving the previous known bound
+  notes: Lower bound only; upper bound 19/14 (Skutella) unchanged. Construction uses m=15.
+- problem: 62
+  quantity: 'Classic moving sofa: largest area of a sofa passing an L-shaped unit-width corner'
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: 2.2195\dots
+    quote: witnessed a lower bound $C_{\ref{sofa}} \geq 2.2195\dots$
+    source: Gerver (gerver)
+  later_results: []
+  known_optimum:
+    value: 2.2195\dots
+    quote: 'Recently, Baek \cite{baek} showed that this bound was sharp, thus solving Problem \ref{sofa}: $C_{\ref{sofa}}
+      = 2.2195\dots$.'
+  paper_says: matched_known_optimal
+  paper_says_quote: \AlphaEvolve was able to find the Gerver and Romik sofas up to a very small error (within $0.02\%$
+    for the first problem and $1.5\%$ in the second, when we stopped the experiments)
+  notes: No explicit AlphaEvolve area stated; it reproduced Gerver's sofa to within 0.02% (i.e. slightly below the
+    optimum). The result statement is in the segment for problem 64.
+- problem: 63
+  quantity: 'Ambidextrous sofa (Conway''s car): largest area passing both left- and right-turning unit-width corners'
+  better: larger
+  alphaevolve: []
+  prior_best:
+    value: 1.6449\dots
+    quote: produced a lower bound $C_{\ref{ambidextrous}} \geq 1.6449\dots$
+    source: Romik sofa (Romik)
+  later_results: []
+  known_optimum: null
+  paper_says: matched
+  paper_says_quote: \AlphaEvolve was able to find the Gerver and Romik sofas up to a very small error (within $0.02\%$
+    for the first problem and $1.5\%$ in the second, when we stopped the experiments)
+  notes: No explicit AlphaEvolve area stated; reproduced Romik's sofa to within 1.5% (i.e. below the Romik value,
+    so arguably slightly worse than prior best). Optimality of Romik sofa is open. Result statement is in the segment
+    for problem 64.
+- problem: 64
+  quantity: 'Three-dimensional sofa: largest volume passing a snake-shaped 3D corridor with two turns'
+  better: larger
+  alphaevolve:
+  - value: '1.81'
+    quote: Its volume is at least $1.81$ (rigorous lower bound), and we estimate it as $1.84$
+  - value: '1.84'
+    quote: Its volume is at least $1.81$ (rigorous lower bound), and we estimate it as $1.84$
+  prior_best:
+    value: '1.7699'
+    quote: we estimated that the first sofa has volume 1.7391, and the second 1.7699
+    source: two candidates from mathoverflow246914, volumes estimated numerically by the paper's authors
+  later_results: []
+  known_optimum: null
+  paper_says: improved
+  paper_says_quote: \AlphaEvolve provided a construction that we believe has a higher volume than the two candidates
+    proposed in~\cite{mathoverflow246914}
+  notes: 1.81 is a rigorous lower bound, 1.84 an estimate. Prior candidate volumes 1.7391 and 1.7699 are numerical
+    estimates (grid sampling), not rigorous; the paper hedges with "we believe".
+- problem: 65
+  quantity: 'IMO 2025 Problem 6: minimum number of rectangular tiles C(n) on an n x n grid leaving exactly one uncovered
+    square per row and column (constructions evaluated on perfect-square n)'
+  better: smaller
+  alphaevolve: []
+  prior_best:
+    value: \lceil n +2\sqrt{n}-3 \rceil
+    quote: but the true value is given by $C_{\ref{imo}}(n) = \lceil n +2\sqrt{n}-3 \rceil$
+    source: known solution to IMO 2025 Problem 6
+  later_results: []
+  known_optimum:
+    value: \lceil n +2\sqrt{n}-3 \rceil
+    quote: but the true value is given by $C_{\ref{imo}}(n) = \lceil n +2\sqrt{n}-3 \rceil$
+  paper_says: matched_known_optimal
+  paper_says_quote: \AlphaEvolve managed to find the optimal solution for all perfect square $n$ this way
+  notes: Optimal only for perfect-square n (the only n it was evaluated on); performance on other n inconsistent
+    though sometimes optimal. Only the construction, not the optimality proof.
+- problem: 66
+  quantity: 'Function guessing game: score (currency units) for guessing hidden functions using evaluations and
+    LLM/oracle queries'
+  better: larger
+  alphaevolve: []
+  prior_best: null
+  later_results: []
+  known_optimum: null
+  paper_says: no_numeric_comparison
+  paper_says_quote: While we managed to outperform our baseline algorithms that were not allowed to make LLM calls,
+    the resulting program was not as reliable as we had hoped.
+  notes: Artificial experiment with LLM calls inside evolved code; not a mathematical bound. Compared only qualitatively
+    against an internal no-LLM baseline; no numbers given. Early runs exploited the cheap oracle LLM into revealing
+    the hidden function.
+- problem: 67
+  quantity: 'Smullyan-type logic puzzle (newly invented): average dollars won over 36 guard/door permutations with
+    cheap LLMs acting as guards'
+  better: larger
+  alphaevolve:
+  - value: \$110
+    quote: (\$110, perfect score!)
+  - value: \$83
+    quote: If I were to ask you if the \$110 prize is behind Door A, would you say 'yes'?'' (\$83)
+  prior_best: null
+  later_results: []
+  known_optimum:
+    value: \$110
+    quote: there is a way to find the \$110 every time, by asking the right questions.
+  paper_says: matched_known_optimal
+  paper_says_quote: (\$110, perfect score!)
+  notes: Puzzle invented by the authors, so no prior literature. The logically perfect strategy only scored \$83
+    with cheap guard LLMs; AlphaEvolve reached \$110 via prompt-injection-style phrasing. Not a mathematical bound.

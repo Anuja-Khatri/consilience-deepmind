@@ -1,0 +1,907 @@
+{
+  "attribution": "AlphaEvolve problem repository and results (Google DeepMind, Apache-2.0); Georgiev, Gómez-Serrano, Tao, Wagner, Mathematical exploration and discovery at scale (arXiv 2511.02864).",
+  "checks": [
+    {
+      "exceptions": [
+        {
+          "id": 68,
+          "problem": "page beyond the README's 67 problems",
+          "same_statement_as": [
+            67
+          ],
+          "same_title_as": [
+            67
+          ],
+          "title": "68. Logic puzzles"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-1",
+      "n_checked": 68,
+      "n_exceptions": 1,
+      "n_unparseable": 0,
+      "note": "68 pages; 43 status labels: {'world_record': 19, 'former_record': 4, 'worse_than_record': 8, 'matched_optimal': 12}",
+      "title": "Pages 1..67 exist (README: '67 mathematical problems'), each title starts with its number, and every status.json ID has a page",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "id": 2,
+          "problem": "<tr> opened at line 42 while the previous <tr> is still open"
+        },
+        {
+          "id": 2,
+          "problem": "</tr> at line 47 with no open <tr>"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-5",
+      "n_checked": 68,
+      "n_exceptions": 2,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Tables are well formed (<tr> closes before the next opens; tables close)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "id": 2,
+          "implied_by_page_table": "former_record",
+          "label": "world_record",
+          "review": {
+            "class": "page_newer_than_label",
+            "note": "The page's own upper-bound table lists Yuksekgonul et al., 1.5029 (Jan 2026), below AlphaEvolve's best 1.5032 (20 Dec 2025). By the table, the label world_record is now former_record. The table was updated in Jan 2026 (git log), after the label."
+          },
+          "status_json_last_changed": "2025-11-13",
+          "tables": [
+            {
+              "alphaevolve_best": "$1.5032$",
+              "alphaevolve_date": "20 Dec 2025",
+              "better_rows": [
+                "$1.5029$ Yuksekgonul et al. (Jan 2026)"
+              ],
+              "implied": "former_record",
+              "table": "Upper bounds for $C$"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "implied_by_page_table": "former_record",
+          "label": "world_record",
+          "review": {
+            "class": "page_newer_than_label",
+            "note": "The page's table lists Yuksekgonul et al., 0.380876 (Jan 2026), below AlphaEvolve's 0.380924. By the table, world_record is now former_record."
+          },
+          "status_json_last_changed": "2025-11-13",
+          "tables": [
+            {
+              "alphaevolve_best": "$0.380924$",
+              "alphaevolve_date": "14 May 2025",
+              "better_rows": [
+                "$0.380876$ Yuksekgonul et al. (Jan 2026)"
+              ],
+              "implied": "former_record",
+              "table": "Upper bounds for $C$"
+            }
+          ]
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-2a",
+      "n_checked": 4,
+      "n_exceptions": 2,
+      "n_unparseable": 0,
+      "note": "4 of 68 pages carry a bounds table",
+      "title": "status.json label agrees with the page's own bounds table (AlphaEvolve rows cite Georgiev-Gómez-Serrano-Tao-Wagner)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "basis": "numbers",
+          "id": 19,
+          "implied_by_paper": "matched (no label for this)",
+          "label": "matched_optimal",
+          "review": {
+            "class": "label_stronger_than_paper",
+            "note": "Label matched_optimal. The paper says AlphaEvolve obtained the circle, which \"corresponds to the conjectured lower bound of 1\"; the value 1 is conjectured (Benguria-Loss), not proved, and \"AlphaEvolve did not obtain the ovals as an additional class of optimal curves\"."
+          },
+          "why": "AlphaEvolve's best 1 equals prior 1"
+        },
+        {
+          "basis": "numbers",
+          "id": 2,
+          "implied_by_paper": "former_record",
+          "label": "world_record",
+          "review": {
+            "class": "page_newer_than_label",
+            "note": "The page's own upper-bound table lists Yuksekgonul et al., 1.5029 (Jan 2026), below AlphaEvolve's best 1.5032 (20 Dec 2025). By the table, the label world_record is now former_record. The table was updated in Jan 2026 (git log), after the label."
+          },
+          "why": "AlphaEvolve's best 1.5032 beat prior 1.50992; later $1.5029$ (Yuksekgonul et al. (Jan 2026, page table)) is better"
+        },
+        {
+          "basis": "numbers",
+          "id": 3,
+          "implied_by_paper": "world_record",
+          "label": "former_record",
+          "review": {
+            "class": "paper_reports_later_alphaevolve_result",
+            "note": "Label former_record. The page table ends at AlphaEvolve 0.8962 (May 2025), beaten by Boyer-Li 0.901564. Both paper versions (v1 and v3) then say AlphaEvolve, run longer, \"eventually improved the lower bound to C >= 0.961\", which exceeds Boyer-Li. The label may refer to the first published construction; if so, the page table omits the paper's later 0.961. Either way the label, the page table and the paper do not say the same thing."
+          },
+          "why": "AlphaEvolve's best 0.961 beats prior 0.88922; no later result is better"
+        },
+        {
+          "basis": "paper's words",
+          "id": 36,
+          "implied_by_paper": "world_record",
+          "label": "former_record",
+          "review": {
+            "class": "paper_reports_later_alphaevolve_result",
+            "note": "Label former_record. Both paper versions say later work refined AlphaEvolve's published construction, and then \"A brief subsequent experiment with AlphaEvolve readily produced a new construction that surpasses these recent bounds\". The page gives no values. Same reading question as problem 3."
+          },
+          "why": "paper_says=improved: In our initial work, \\AlphaEvolve found new constructions improving these bounds."
+        },
+        {
+          "basis": "paper's words",
+          "id": 38,
+          "implied_by_paper": "world_record",
+          "label": "former_record",
+          "review": {
+            "class": "withdrawn_ambiguous",
+            "note": "Factoring N!: the paper's table covers 20 values of N. AlphaEvolve improved Sutherland's benchmark at some N and reached the exact value (computed later) at some but not all. A single label cannot be compared with this per-N record, so the rule's verdict is withdrawn."
+          },
+          "why": "paper_says=improved: it improved in several instances (see Table \\ref{table:factorial}), matching on all the others"
+        },
+        {
+          "basis": "numbers",
+          "id": 5,
+          "implied_by_paper": "former_record",
+          "label": "world_record",
+          "review": {
+            "class": "page_newer_than_label",
+            "note": "The page's table lists Yuksekgonul et al., 0.380876 (Jan 2026), below AlphaEvolve's 0.380924. By the table, world_record is now former_record."
+          },
+          "why": "AlphaEvolve's best 0.380924 beat prior 0.3809268534330870; later $0.380876$ (Yuksekgonul et al. (Jan 2026, page table)) is better"
+        },
+        {
+          "basis": "paper's words",
+          "id": 63,
+          "implied_by_paper": "matched (no label for this)",
+          "label": "matched_optimal",
+          "review": {
+            "class": "label_stronger_than_paper",
+            "note": "Label matched_optimal. The paper says AlphaEvolve found Romik's sofa only \"within 1.5%\" when the experiment was stopped (against 0.02% for Gerver's sofa, problem 62). Romik's sofa is a conjectured optimum."
+          },
+          "why": "paper_says=matched: \\AlphaEvolve was able to find the Gerver and Romik sofas up to a very small error (within $0.02\\%$ for the first problem and $1.5\\%$ in the second, when we stop"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-2b",
+      "n_checked": 43,
+      "n_exceptions": 7,
+      "n_unparseable": 0,
+      "note": "43 labelled problems; 2 not comparable (no numeric comparison in the paper); all 67 transcription records' quotes found verbatim",
+      "title": "status.json label agrees with what the AlphaEvolve paper states about the problem (arXiv 2511.02864v3)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "detail": "exact value 1.570796327; rounded 1.57080, truncated 1.57079",
+          "id": 2,
+          "statement": "$\\pi/2 = 1.57059$"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-3",
+      "n_checked": 2,
+      "n_exceptions": 1,
+      "n_unparseable": 0,
+      "note": "0 statements with a left side that is not a closed form were skipped",
+      "title": "Arithmetic statements '<closed form> = <decimal>' on the pages hold (the decimal equals the exact value rounded or truncated)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [],
+      "exceptions_truncated": false,
+      "id": "AE-4",
+      "n_checked": 78,
+      "n_exceptions": 0,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Links into the AlphaEvolve repositories point to files that exist (pinned commits)",
+      "unparseable": [],
+      "verdict": "pass"
+    },
+    {
+      "exceptions": [
+        {
+          "claimed": "the cell comment says 'Discrete measure found by AlphaEvolve yielding score >= 0.389'",
+          "id": "experiments/beat_the_average/beat_the_average.ipynb",
+          "note": "Exact value of the notebook's own score for that measure: 7062063/25000000 = 0.28248, not >= 0.389.",
+          "printed": "Score for evolved sparse measure: 0.2822 (Monte Carlo, unseeded)",
+          "run": "finished"
+        },
+        {
+          "claimed": "notebook goal and paper (40): a sequence of length 380 with discrepancy at most 2",
+          "id": "experiments/erdos_discrepancy/erdos_discrepancy.ipynb",
+          "note": "The 'Evolved Code by AlphaEvolve' cell gives a sequence whose discrepancy over 1..380 is 67. Its longest initial segment with discrepancy at most 2 is 8. Recomputed independently. The page-linked notebook (erdos_discrepancy_problem.ipynb) ships no construction, so the paper's 380 cannot be re-run from the repository.",
+          "printed": "Discrepancy of evolved sequence of length 380: 67",
+          "run": "finished"
+        },
+        {
+          "claimed": "the cell comment says 'Reproducing optimal modular cliques found by AlphaEvolve'",
+          "id": "experiments/furstenberg_sarkozy/furstenberg_sarkozy.ipynb",
+          "note": "Both subsets fail the notebook's own check. Independently: 9 pairs in the first differ by a nonzero square mod 205 (e.g. 76 - 27 = 49), and 15 pairs in the second by a nonzero cube mod 91. The heading says '## 32.' but the problem is page 31 (AE-7).",
+          "printed": "Z/205Z squares subset size 12, Is valid: False; Z/91Z cubes subset size 14, Is valid: False",
+          "run": "finished"
+        },
+        {
+          "claimed": "paper (9): 'AlphaEvolve was able to obtain constructions with better union area' than Keich's",
+          "id": "experiments/kakeya_needle_2d/kakeya_needle_2d.ipynb",
+          "note": "The shipped parallelogram constructions for n = 16 and 32 have larger union area than Keich's. Recomputed by an independent slice-integration method (no shapely). The triangle constructions all beat Keich. The paper's statement is general; the figure may use different constructions than the notebook ships.",
+          "printed": "parallelogram union areas: n=16 AlphaEvolve 0.329726 vs Keich 0.328776; n=32 AlphaEvolve 0.288389 vs Keich 0.274613 (smaller is better); other n favour AlphaEvolve",
+          "run": "finished"
+        },
+        {
+          "claimed": "the cell comment says 'Recovers optimal layout'",
+          "id": "experiments/squares_in_square/squares_in_square.ipynb",
+          "note": "The layout fails the notebook's own check. Independently, in exact rationals: the square centred at (11/12, 11/12) with side 1/3 extends past the unit square, and two pairs overlap.",
+          "printed": "Score for n=10 squares configuration (should be 3 * 1 + 1/6 = 3.1666): -inf",
+          "run": "finished"
+        },
+        {
+          "claimed": "paper Table (AlphaEvolve scores): N=50 0.513472033, N=100 0.3650062845, N=200 0.26081521504",
+          "id": "experiments/tammes_problem/tammes_problem.ipynb",
+          "note": "For N = 50, 100 and 200 the shipped configurations are worse (larger is better) than the paper's AlphaEvolve scores, by 1.4e-7, 4.1e-6 and 2.7e-3. Recomputed independently from the shipped coordinates. The repository may ship earlier configurations than the ones in the table.",
+          "printed": "minimum distance: N=50 0.5134718904, N=100 0.3650021766, N=200 0.2581568433 (N=3, 7, 12, 25, 32 agree)",
+          "run": "finished"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-6",
+      "n_checked": 69,
+      "n_exceptions": 6,
+      "n_unparseable": 0,
+      "note": "69 notebooks run; verdicts {'matches': 15, 'not_checkable': 48, 'mismatch': 6}; matches and reasons for not_checkable in claims/alphaevolve_notebook_map.yaml",
+      "title": "Notebook re-runs show the values the paper states for AlphaEvolve (CPU, no network, 900 s)",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "cell": 0,
+          "id": "experiments/arithmetic_kakeya_conjecture/arithmetic_kakeya_conjecture.ipynb",
+          "problem": "does not parse: unmatched ')' (line 242: ) -> tuple[dict[str, float], dict[str, str]]:)"
+        },
+        {
+          "cell": 9,
+          "id": "experiments/classical_inequalities/classical_inequalities.ipynb",
+          "problem": "imports ['Any', 'Tuple'] from collections.abc, which never defined them (ImportError in every Python version)"
+        },
+        {
+          "cell": 2,
+          "id": "experiments/difference_bases/difference_bases.ipynb",
+          "problem": "imports ['Tuple'] from collections.abc, which never defined them (ImportError in every Python version)"
+        },
+        {
+          "cell": 4,
+          "id": "experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb",
+          "problem": "does not parse: unterminated triple-quoted string literal (detected at line 262) (line 160: \"\"\")"
+        },
+        {
+          "cell": 5,
+          "id": "experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb",
+          "problem": "does not parse: unterminated triple-quoted string literal (detected at line 252) (line 140: \"\"\")"
+        },
+        {
+          "cell": 6,
+          "id": "experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb",
+          "problem": "does not parse: unterminated triple-quoted string literal (detected at line 242) (line 119: \"\"\")"
+        },
+        {
+          "cell": 0,
+          "id": "experiments/ovals_problem/ovals_problem.ipynb",
+          "problem": "does not parse: invalid syntax (line 44: if curr_score  best_score:)"
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-6a",
+      "n_checked": 69,
+      "n_exceptions": 7,
+      "n_unparseable": 0,
+      "note": "environment-independent defects only; missing third-party packages are not counted",
+      "title": "Code cells parse and their imports exist in any Python version",
+      "unparseable": [],
+      "verdict": "exception"
+    },
+    {
+      "exceptions": [
+        {
+          "heading": "## 32. Furstenberg-Sárközy Problem",
+          "id": "experiments/furstenberg_sarkozy/furstenberg_sarkozy.ipynb",
+          "page_with_this_title": [
+            31
+          ]
+        },
+        {
+          "heading": "## 58. Rudin problem for polynomials",
+          "id": "experiments/rudin_problem/rudin_problem.ipynb",
+          "page_with_this_title": [
+            57
+          ]
+        }
+      ],
+      "exceptions_truncated": false,
+      "id": "AE-7",
+      "n_checked": 19,
+      "n_exceptions": 2,
+      "n_unparseable": 0,
+      "note": "",
+      "title": "Notebook section headings '## N. Title' use the number of the page with that title",
+      "unparseable": [],
+      "verdict": "exception"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Each problem's status label reflects the page's bounds and the paper",
+      "detail": "Against the page tables: 2 of 4 disagree. Against the paper: 7 of 43 labelled problems. After hand review, 6 problems keep a disagreement: [2, 3, 5, 19, 36, 63]. status.json was last changed on 13 Nov 2025; some page tables were updated after that.",
+      "evidence": {
+        "kept_after_review": [
+          2,
+          3,
+          5,
+          19,
+          36,
+          63
+        ],
+        "review": {
+          "19": "label_stronger_than_paper",
+          "2": "page_newer_than_label",
+          "3": "paper_reports_later_alphaevolve_result",
+          "36": "paper_reports_later_alphaevolve_result",
+          "38": "withdrawn_ambiguous",
+          "5": "page_newer_than_label",
+          "63": "label_stronger_than_paper"
+        }
+      },
+      "id": "AE-C1",
+      "quote": "world_record / former_record / worse_than_record / matched_optimal",
+      "source": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/main/status.json",
+      "verdict": "mismatch"
+    }
+  ],
+  "inputs": {
+    "alphaevolve-problems": "8f447457957deac61e28bf1676746f0753b3b2f8",
+    "alphaevolve-results": "4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+    "docs/alphaevolve_paper_v3_src.tgz": "b1b889916f2c773a384c7e425a124c86051f7b9f386962c7e21834f38191047e"
+  },
+  "module": "alphaevolve",
+  "not_comparable": [
+    {
+      "basis": "none",
+      "id": 6,
+      "implied_by_paper": null,
+      "label": "worse_than_record",
+      "reason": "no numeric comparison in the paper",
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "none",
+      "id": 28,
+      "implied_by_paper": null,
+      "label": "worse_than_record",
+      "reason": "no numeric comparison in the paper",
+      "why": "the paper gives no numeric comparison"
+    }
+  ],
+  "paper_rows": [
+    {
+      "basis": "paper's words",
+      "id": 1,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: This slightly refines the previously best known bound"
+    },
+    {
+      "basis": "numbers",
+      "id": 2,
+      "implied_by_paper": "former_record",
+      "label": "world_record",
+      "review": {
+        "class": "page_newer_than_label",
+        "note": "The page's own upper-bound table lists Yuksekgonul et al., 1.5029 (Jan 2026), below AlphaEvolve's best 1.5032 (20 Dec 2025). By the table, the label world_record is now former_record. The table was updated in Jan 2026 (git log), after the label."
+      },
+      "why": "AlphaEvolve's best 1.5032 beat prior 1.50992; later $1.5029$ (Yuksekgonul et al. (Jan 2026, page table)) is better"
+    },
+    {
+      "basis": "numbers",
+      "id": 3,
+      "implied_by_paper": "world_record",
+      "label": "former_record",
+      "review": {
+        "class": "paper_reports_later_alphaevolve_result",
+        "note": "Label former_record. The page table ends at AlphaEvolve 0.8962 (May 2025), beaten by Boyer-Li 0.901564. Both paper versions (v1 and v3) then say AlphaEvolve, run longer, \"eventually improved the lower bound to C >= 0.961\", which exceeds Boyer-Li. The label may refer to the first published construction; if so, the page table omits the paper's later 0.961. Either way the label, the page table and the paper do not say the same thing."
+      },
+      "why": "AlphaEvolve's best 0.961 beats prior 0.88922; no later result is better"
+    },
+    {
+      "basis": "numbers",
+      "id": 4,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "AlphaEvolve's best 1.4557 beats prior 1.4993; no later result is better"
+    },
+    {
+      "basis": "numbers",
+      "id": 5,
+      "implied_by_paper": "former_record",
+      "label": "world_record",
+      "review": {
+        "class": "page_newer_than_label",
+        "note": "The page's table lists Yuksekgonul et al., 0.380876 (Jan 2026), below AlphaEvolve's 0.380924. By the table, world_record is now former_record."
+      },
+      "why": "AlphaEvolve's best 0.380924 beat prior 0.3809268534330870; later $0.380876$ (Yuksekgonul et al. (Jan 2026, page table)) is better"
+    },
+    {
+      "basis": "none",
+      "id": 6,
+      "implied_by_paper": null,
+      "label": "worse_than_record",
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 7,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: \\AlphaEvolve managed to find a substantial improvement in the upper bound from 2.6571 to 2.6390"
+    },
+    {
+      "basis": "numbers",
+      "id": 8,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "AlphaEvolve's best 593 beats prior 592; no later result is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 9,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: \\AlphaEvolve was able to obtain constructions with better union area within 5 to 10 evolution steps"
+    },
+    {
+      "basis": "paper's words",
+      "id": 10,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: For inputs $n \\leq 64$ \\AlphaEvolve was able to find improvements with respect to Keich's construction"
+    },
+    {
+      "basis": "numbers",
+      "id": 11,
+      "implied_by_paper": "worse_than_record",
+      "label": "worse_than_record",
+      "why": "AlphaEvolve's best 0.321591 vs prior 0.3102 (smaller is better)"
+    },
+    {
+      "basis": "none",
+      "id": 12,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 13,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: although so far \\AlphaEvolve has not obtained qualitatively new state-of-the-art results, it demonstrated competitive performance"
+    },
+    {
+      "basis": "paper's words",
+      "id": 14,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: In all cases the setup guessed the Gaussian extremizer either immediately or after one or two iterations"
+    },
+    {
+      "basis": "paper's words",
+      "id": 15,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: in each case \\AlphaEvolve guessed the correct form of the extremizer in at most two iterations"
+    },
+    {
+      "basis": "paper's words",
+      "id": 16,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: in each case \\AlphaEvolve guessed the correct form of the extremizer in at most two iterations"
+    },
+    {
+      "basis": "paper's words",
+      "id": 17,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: After the optimization loop one obtains the theoretically optimal coupling between the parameters."
+    },
+    {
+      "basis": "paper's words",
+      "id": 18,
+      "implied_by_paper": "worse_than_record",
+      "label": "worse_than_record",
+      "why": "paper_says=worse: surpassing the $3/2$ barrier but not fully reaching $C_{\\ref{hl}}$"
+    },
+    {
+      "basis": "numbers",
+      "id": 19,
+      "implied_by_paper": "matched (no label for this)",
+      "label": "matched_optimal",
+      "review": {
+        "class": "label_stronger_than_paper",
+        "note": "Label matched_optimal. The paper says AlphaEvolve obtained the circle, which \"corresponds to the conjectured lower bound of 1\"; the value 1 is conjectured (Benguria-Loss), not proved, and \"AlphaEvolve did not obtain the ovals as an additional class of optimal curves\"."
+      },
+      "why": "AlphaEvolve's best 1 equals prior 1"
+    },
+    {
+      "basis": "paper's words",
+      "id": 20,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: \\AlphaEvolve found the expected maximizers $p(z) = (z^n - e^{i \\theta})$ and near-maximizers such as $p(z)=z^n-z$, but did not discover any additional maximizer"
+    },
+    {
+      "basis": "none",
+      "id": 21,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "none",
+      "id": 22,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 23,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: \\AlphaEvolve matched the best known lower bound for $C_{Smale}(n)$ by finding the $z^n-nz$ optimizer"
+    },
+    {
+      "basis": "paper's words",
+      "id": 24,
+      "implied_by_paper": "world_record",
+      "label": null,
+      "why": "paper_says=improved: To our surprise, \\AlphaEvolve indicated that the feasible region was slightly larger"
+    },
+    {
+      "basis": "numbers",
+      "id": 25,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "AlphaEvolve's best 2 equals prior 2"
+    },
+    {
+      "basis": "none",
+      "id": 26,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "numbers",
+      "id": 27,
+      "implied_by_paper": "worse_than_record",
+      "label": "worse_than_record",
+      "why": "AlphaEvolve's best 0.938 vs prior 1 (larger is better)"
+    },
+    {
+      "basis": "none",
+      "id": 28,
+      "implied_by_paper": null,
+      "label": "worse_than_record",
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 29,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: Using our \\textit{generalizer mode} after one or two iterations \\AlphaEvolve produced the correct form of the solution."
+    },
+    {
+      "basis": "numbers",
+      "id": 30,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "AlphaEvolve's best 1.668 beats prior 1.61226; no later result is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 31,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: \\AlphaEvolve managed to quickly reproduce the known lower bounds for both of these constants using the same moduli (205 and 91), but it did not find anything be"
+    },
+    {
+      "basis": "paper's words",
+      "id": 32,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: Those constructions improved on the literature bounds \\cite{sloane_spherical}."
+    },
+    {
+      "basis": "numbers",
+      "id": 33,
+      "implied_by_paper": "world_record",
+      "label": null,
+      "why": "AlphaEvolve's best 6.47469149468816 beats prior 43862.569780797; no later result is better"
+    },
+    {
+      "basis": "numbers",
+      "id": 34,
+      "implied_by_paper": "world_record",
+      "label": null,
+      "why": "AlphaEvolve's best 1.73205081 beats prior 1.05146222; no later result is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 35,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: In the case when $P$ is a hexagon, we managed to improve the best results for $n=11$ and $n=12$ respectively, improving on the results reported in \\cite{friedma"
+    },
+    {
+      "basis": "paper's words",
+      "id": 36,
+      "implied_by_paper": "world_record",
+      "label": "former_record",
+      "review": {
+        "class": "paper_reports_later_alphaevolve_result",
+        "note": "Label former_record. Both paper versions say later work refined AlphaEvolve's published construction, and then \"A brief subsequent experiment with AlphaEvolve readily produced a new construction that surpasses these recent bounds\". The page gives no values. Same reading question as problem 3."
+      },
+      "why": "paper_says=improved: In our initial work, \\AlphaEvolve found new constructions improving these bounds."
+    },
+    {
+      "basis": "numbers",
+      "id": 37,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "AlphaEvolve's best 5/9 equals prior \\frac{5}{9}"
+    },
+    {
+      "basis": "paper's words",
+      "id": 38,
+      "implied_by_paper": "world_record",
+      "label": "former_record",
+      "review": {
+        "class": "withdrawn_ambiguous",
+        "note": "Factoring N!: the paper's table covers 20 values of N. AlphaEvolve improved Sutherland's benchmark at some N and reached the exact value (computed later) at some but not all. A single label cannot be compared with this per-N record, so the rule's verdict is withdrawn."
+      },
+      "why": "paper_says=improved: it improved in several instances (see Table \\ref{table:factorial}), matching on all the others"
+    },
+    {
+      "basis": "numbers",
+      "id": 39,
+      "implied_by_paper": "worse_than_record",
+      "label": "worse_than_record",
+      "why": "AlphaEvolve's best 0.389 vs prior 0.400695 (larger is better)"
+    },
+    {
+      "basis": "numbers",
+      "id": 40,
+      "implied_by_paper": "worse_than_record",
+      "label": "worse_than_record",
+      "why": "AlphaEvolve's best 380 vs prior 1160 (larger is better)"
+    },
+    {
+      "basis": "paper's words",
+      "id": 41,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: we were able to quickly match the first approx.~60 results reported in \\cite{sloane1994maximal} up to all 13 digits reported, and we did not manage to improve a"
+    },
+    {
+      "basis": "paper's words",
+      "id": 42,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: When tasked with improving this bound and not given any human hints, \\AlphaEvolve improved the lower bound to 1.1219"
+    },
+    {
+      "basis": "paper's words",
+      "id": 43,
+      "implied_by_paper": "worse_than_record",
+      "label": "worse_than_record",
+      "why": "paper_says=worse: Without any human hints, \\AlphaEvolve was not able to discover this construction within a few hours, and only managed to find constructions giving a lower bound"
+    },
+    {
+      "basis": "numbers",
+      "id": 44,
+      "implied_by_paper": "former_record",
+      "label": "former_record",
+      "why": "AlphaEvolve's best 1.1584 beat prior 1.14465; later 1.173050 (gerbicz2025sums) is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 45,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: the fact that this construction improved upon the exponent $3/2$ was an artifact of the relatively small size $N$ of $A$"
+    },
+    {
+      "basis": "paper's words",
+      "id": 46,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: and asking it to minimize this area, we managed to converge to the correct solution."
+    },
+    {
+      "basis": "numbers",
+      "id": 47,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "AlphaEvolve's best 1 equals prior 1"
+    },
+    {
+      "basis": "paper's words",
+      "id": 48,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: in the case of $K$ being the equilateral triangle of unit area, we found an improvement for $n=11$ over the number reported in~\\cite{friedman_heilbronn_triangle"
+    },
+    {
+      "basis": "paper's words",
+      "id": 49,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: to improve on Cantrell's constructions for $n=13$ and $n=14$"
+    },
+    {
+      "basis": "paper's words",
+      "id": 50,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: By doing so we matched the best known results for most parameters we tried, and improved on"
+    },
+    {
+      "basis": "none",
+      "id": 51,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 52,
+      "implied_by_paper": "matched_optimal",
+      "label": null,
+      "why": "paper_says=matched_known_optimal: \\AlphaEvolve found the above construction easily, but we did not manage to find a better one."
+    },
+    {
+      "basis": "none",
+      "id": 53,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 54,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: In contrast, \\AlphaEvolve got to a loss of $O(10^{-23})$ in only two hours."
+    },
+    {
+      "basis": "paper's words",
+      "id": 55,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: \\AlphaEvolve matched the best known constructions for $n\\in \\{ 10, 12, 14, 17, 26, 37, 50\\}$ but did not find them for some larger values of $n$."
+    },
+    {
+      "basis": "none",
+      "id": 56,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "none",
+      "id": 57,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 58,
+      "implied_by_paper": "matched (no label for this)",
+      "label": null,
+      "why": "paper_says=matched: This means that unfortunately \\AlphaEvolve did not manage to improve the lower bound for this problem."
+    },
+    {
+      "basis": "numbers",
+      "id": 59,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "AlphaEvolve's best 164 beats prior 110; no later result is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 60,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "paper_says=improved: Using the \\emph{search mode} of \\AlphaEvolve, we were able to obtain the better lower bounds"
+    },
+    {
+      "basis": "numbers",
+      "id": 61,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "AlphaEvolve's best 1.119 beats prior \\frac{11}{10}; no later result is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 62,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: \\AlphaEvolve was able to find the Gerver and Romik sofas up to a very small error (within $0.02\\%$ for the first problem and $1.5\\%$ in the second, when we stop"
+    },
+    {
+      "basis": "paper's words",
+      "id": 63,
+      "implied_by_paper": "matched (no label for this)",
+      "label": "matched_optimal",
+      "review": {
+        "class": "label_stronger_than_paper",
+        "note": "Label matched_optimal. The paper says AlphaEvolve found Romik's sofa only \"within 1.5%\" when the experiment was stopped (against 0.02% for Gerver's sofa, problem 62). Romik's sofa is a conjectured optimum."
+      },
+      "why": "paper_says=matched: \\AlphaEvolve was able to find the Gerver and Romik sofas up to a very small error (within $0.02\\%$ for the first problem and $1.5\\%$ in the second, when we stop"
+    },
+    {
+      "basis": "numbers",
+      "id": 64,
+      "implied_by_paper": "world_record",
+      "label": "world_record",
+      "why": "AlphaEvolve's best 1.84 beats prior 1.7699; no later result is better"
+    },
+    {
+      "basis": "paper's words",
+      "id": 65,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: \\AlphaEvolve managed to find the optimal solution for all perfect square $n$ this way"
+    },
+    {
+      "basis": "none",
+      "id": 66,
+      "implied_by_paper": null,
+      "label": null,
+      "why": "the paper gives no numeric comparison"
+    },
+    {
+      "basis": "paper's words",
+      "id": 67,
+      "implied_by_paper": "matched_optimal",
+      "label": "matched_optimal",
+      "why": "paper_says=matched_known_optimal: (\\$110, perfect score!)"
+    }
+  ]
+}

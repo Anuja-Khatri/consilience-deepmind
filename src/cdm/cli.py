@@ -12,7 +12,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="cdm", description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch", help="download inputs into data/ and verify them against inputs/MANIFEST.json")
-    f.add_argument("--only", choices=["gnome", "imobench", "git", "mp", "alab"])
+    f.add_argument("--only", choices=["gnome", "imobench", "alphaevolve", "git", "mp", "alab"])
     f.add_argument("--refresh", action="store_true", help="record new hashes instead of refusing")
     c = sub.add_parser("check", help="run one module's checks")
     c.add_argument("module", choices=["gnome", "imobench", "formal-conjectures", "alphaevolve", "materials"])
