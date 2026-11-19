@@ -152,3 +152,19 @@ Those tables use their own chain of invariants (RMS on ADA[100], EMD on PDA[100]
   - at δ = 0.01 every pair is tested with StructureMatcher, both with species and with species ignored;
   - counts are given for the current release (554,054) and for the 2023 release (the 29 Nov 2023 summary, 384,938 IDs, with structures taken from the current CIFs where the ID still exists; IDs that were later removed are counted as missing, not guessed).
 - **A-Lab (MG-6).** The 57 target IDs from the supplementary file. Each is looked up in MP 2022-10-28 (theoretical flag, ICSD IDs, created date). Its nearest ICSD-linked MP entries are found by AMD (same formula and any formula).
+
+## Addendum v2.3 for M1 v2 (19 November 2026): dating MP matches, before any MG result is computed
+
+**Found while building the reference.**
+
+- The 2022-10-28 provenance collection gives `created_at` for only 78,694 of 158,435 MP entries.
+- The 2025-09-25 provenance covers 154,125, but gives a 2024 date for 77,792 materials that already exist in the 2022 build. So its dates are reliable only when they fall on or before the 2022 build date.
+
+**Dating rule (replaces "created before 2021-03-31", which could not be applied to half the entries).** A same-structure match is dated by the first of the following that applies:
+
+1. **In GNoME's own MP snapshot file** (`external_data/mp_snapshot_summary.csv`, 31,844 stable MP entries shipped with the release): `mismatch(novelty: in the release's own MP snapshot)`.
+2. A creation date before 2021-03-31 from the 2022 provenance, or from the 2025 provenance when that date is before 2022-10-28: `mismatch(novelty: in MP before the snapshot)`.
+3. Linked to ICSD in MP (experimentally reported), date unknown: `mismatch(novelty: experimentally reported structure)`. This is reported separately from 1–2, because it tests "new to science", not "new relative to GNoME's snapshot".
+4. Otherwise: `not_comparable(no creation date before the snapshot)`.
+
+**A second claim is added.** GNoME's `DATASET.md` says the current CSV was "updated ... to ensure minimal overlap with newer versions of external datasets such as OQMD and MP, based on snapshots in June 2024". Every same-structure match against MP 2022-10-28 (a subset of MP as of June 2024) is counted against this. The verdict is `not_comparable(no threshold for "minimal")`, and the count is reported.
