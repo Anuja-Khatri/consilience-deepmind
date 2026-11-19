@@ -217,7 +217,8 @@ def run(workers: int = 4, log=print) -> int:
     smp_mp = _mp_structures(sorted({ref.at[proto[gi][0], "material_id"] for gi in sample}))
     pres = match_many([(gids.at[gi, "material_id"], smp_mp[ref.at[proto[gi][0], "material_id"]].as_dict(),
                         "framework") for gi in sample], workers)
-    proto_agree = sum(1 for r in pres if r) / max(1, sum(1 for r in pres if r is not None))
+    proto_yes, proto_n = sum(1 for r in pres if r), sum(1 for r in pres if r is not None)
+    proto_agree = proto_yes / max(1, proto_n)
     log(f"MG-2: prototype screen sample agreement {proto_agree:.3f} ({time.time() - t0:.0f}s)")
 
     rows, mism, nc_same, cls_count = [], [], [], Counter()
@@ -238,7 +239,7 @@ def run(workers: int = 4, log=print) -> int:
             t, why = tier(mi)
             row = {"id": mid, "class": "same_structure_known", "mp_id": ref.at[mi, "material_id"], "amd_linf": d,
                    "tier": t, "dating": why, "mp_created_at": ref.at[mi, "created_at"], "mp_icsd": ref.at[mi, "icsd"],
-                   "mp_theoretical": ref.at[mi, "theoretical"]}
+                   "mp_theoretical": ref.at[mi, "theoretical"], "mp_deprecated": str(ref.at[mi, "deprecated"]) == "True"}
             if t <= 3:
                 mism.append(row)
             else:
@@ -263,8 +264,8 @@ def run(workers: int = 4, log=print) -> int:
                              f"{SNAPSHOT_DATE}, 3 ICSD-linked, date unknown): {dict(sorted(tiers.items()))}; same structure "
                              f"but no date before the snapshot (not comparable): {len(nc_same)}; of the conflicts, {icsd_known} match an "
                              f"MP entry linked to ICSD (experimentally reported). Prototype screen: normalised AMD <= "
-                             f"{PROTO_TAU}; StructureMatcher (framework) agreed on {proto_agree:.1%} of a {len(sample)}-pair "
-                             f"sample. Local novelty distance (Å): median {np.median(lnd):.4f}, 5% {np.quantile(lnd, .05):.4f},"
+                             f"{PROTO_TAU}; StructureMatcher (framework) agreed on {proto_yes} of {proto_n} sampled pairs "
+                             f"({proto_agree:.2%}). Local novelty distance (Å): median {np.median(lnd):.4f}, 5% {np.quantile(lnd, .05):.4f},"
                              f" share <= 0.01 {np.mean(lnd <= 0.01):.1%}, <= 0.05 {np.mean(lnd <= 0.05):.1%}"))
 
     # ---- MG-1 duplicates within a release
@@ -303,6 +304,15 @@ def run(workers: int = 4, log=print) -> int:
                     entry.update(groups(len(g_rows), ok))
                 dup[f"{delta}_{key}_confirmed_{name}"] = entry
         log(f"MG-1: delta {delta}: {dup[str(delta)]} ({time.time() - t0:.0f}s)")
+    # exploratory (not preregistered): geometrically identical entries, AMD L∞ ≤ 1e-5 Å, all pairs confirmed
+    P = g_index.pairs_within(1e-5)
+    ids_ab = [(gids.at[g_rows[a], "material_id"], gids.at[g_rows[b], "material_id"]) for a, b in P]
+    mf = match_many([(x, y, "framework") for x, y in ids_ab], workers)
+    okf = [p for p, r in zip(P, mf) if r]
+    same_formula = sum(1 for a, b in P if gids.at[g_rows[a], "formula"] == gids.at[g_rows[b], "formula"])
+    dup["1e-05_exploratory"] = {"pairs": int(len(P)), "same_reduced_formula": same_formula,
+                                "confirmed_framework": len(okf), **groups(len(g_rows), okf)}
+    log(f"MG-1: exploratory 1e-5: {dup['1e-05_exploratory']} ({time.time() - t0:.0f}s)")
     legacy = pd.read_csv(manifest.path("gnome/legacy/2023-11-29_summary.csv"), usecols=["MaterialId"])
     in1 = set(legacy["MaterialId"])
     sub = [i for i, gi in enumerate(g_rows) if gids.at[gi, "material_id"] in in1]
@@ -312,7 +322,10 @@ def run(workers: int = 4, log=print) -> int:
         for delta in (0.001, 0.01):  # AMD candidates only (unconfirmed); larger δ as for the current release
             P = idx1.pairs_within(delta)
             dup1[str(delta)] = {"pairs": int(len(P)), **groups(len(sub), P)}
-    checks.append(check("MG-1", "Duplicates within the release (AMD L∞ ≤ δ; groups are connected components)",
+    checks.append(check("MG-1", "Duplicates within the release (AMD L∞ ≤ δ; groups are connected components). Descriptive: "
+                        "compared in kind with Widdowson et al. 2026, Table 6 (GNoME2 geometric matches: 613 groups / "
+                        "1,328 entries at 1e-4; 958 / 2,107 at 1e-3; 24,194 / 108,286 at 1e-2; no geochemical match up "
+                        "to 1e-2)",
                         int(ok_g.sum()), [], note=json.dumps({"current_release": dup,
                                                                "release_2023_ids_still_present": {"ids": len(sub),
                                                                                                   "of": len(in1),
