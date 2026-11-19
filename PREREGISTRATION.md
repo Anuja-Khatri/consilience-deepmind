@@ -48,3 +48,31 @@ Its observations shaped which checks exist. They are listed in `docs/SPEC.md` as
 
 - The label "Below the Materials Project 2021 hull" was an assumption. The documentation does not say which Materials Project snapshot the "…MP" column uses. The label is now "below the Materials Project hull ('…MP' column)". The rule itself (< −5e-5 eV/atom) is unchanged.
 - Additional symprec values tried for the point-group question are exploratory and are reported as such in the verification log.
+
+---
+
+# Preregistration v2 (19 November 2026): the full scope
+
+Written and committed **before** any full run of modules M1 v2, M3 or M4. Definitions are in `docs/SPEC_V2.md`.
+
+**Disclosure of what was seen before this was written.**
+
+- Formal Conjectures: counts of attribute patterns across the repository. The Erdős database: counts of status values.
+- AlphaEvolve: one page (problem 2) was read while deciding the checks. It showed "π/2 = 1.57059" and a later non-AlphaEvolve bound below AlphaEvolve's in a table that `status.json` lists as "world_record".
+- Materials Project: the schema of one summary file and one provenance file.
+- No novelty, duplicate or bond-geometry numbers have been computed.
+
+**Fixed in advance:**
+
+| Item | Value |
+|---|---|
+| Erdős status mapping | solved-like = {proved, disproved, solved, + "(Lean)"}; open-like = {open, open (Lean)}; other = {falsifiable, decidable, verifiable, not provable, not disprovable, independent} → not comparable |
+| Erdős main statement | the declaration named `erdos_N`; else all `erdos_N…` research declarations (mixed → not comparable) |
+| AlphaEvolve status rules | as in SPEC_V2 AE-2. The tolerance for "equal" bounds is the precision of the less precise of the two numbers as written |
+| AlphaEvolve arithmetic | the stated decimal must equal the exact value rounded or truncated to the digits shown |
+| AlphaEvolve notebook runs | timeout 900 s per notebook, CPU only, no network |
+| AMD | order k = 100; L∞ metric; duplicate thresholds δ ∈ {0.001, 0.01, 0.05, 0.1} Å; confirmation at δ = 0.01 with StructureMatcher (pymatgen defaults: ltol 0.2, stol 0.3, angle_tol 5) |
+| Novelty | reference = MP 2022-10-28 summary. Snapshot date for GNoME candidates: 2021-03-31. A same-structure match created before then = mismatch; after = not comparable |
+| Bond geometry | pairs within 1.25 × covalent sum; flags: minimum ratio < 0.60, or > 25% of bonds deviating by > 0.30 |
+| Radioactive | Tc, Pm, and Z ≥ 84 |
+| Verification | every reported finding is confirmed a second way (`results/VERIFICATION_LOG.md`) |
