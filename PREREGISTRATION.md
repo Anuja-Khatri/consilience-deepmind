@@ -81,3 +81,43 @@ Written and committed **before** any full run of modules M1 v2, M3 or M4. Defini
 
 - **FC-5 fallback.** When a file has no declaration named `erdos_N`, the preregistered rule used all `erdos_N…` research declarations. Hand review showed that all 9 of its flags were variants or partial results, not the problem's main question. Those flags are kept in `results/formal_conjectures/results.json` with the review class `withdrawn_rule_artifact`, but they do not count towards claim FC-C1. **FC-6** now reads only the main statement, as its definition in `docs/SPEC_V2.md` says.
 - **Parser fix.** An attribute block followed by a same-line `--` comment was skipped. Found by the second method; 3 declarations were affected. Fixed before the results were written.
+
+## Addendum v2.1 for M3 (19 November 2026), before any M3 result is computed
+
+**What changed in the plan, and why.** Only 4 of the 68 problem pages (2, 3, 5, 11) carry a bounds table, so the page-table rule in SPEC_V2 AE-2 can test only those 4 labels. The labels in `status.json` (last changed 13 Nov 2025) are claims about the paper's results. So the paper itself is added as evidence: the arXiv source of Georgiev, Gómez-Serrano, Tao and Wagner, *Mathematical exploration and discovery at scale* (arXiv 2511.02864, source retrieved 19 Nov 2026, pinned by SHA-256). Every problem in the paper carries a `\problemURL` pointing to its page. All 67 were checked to point at the page with the same problem (titles compared).
+
+**Seen before this was written:**
+
+- the page tables on pages 2 and 3;
+- the paper's text for problems 2 and 3 (π/2 = 1.57079… in the paper, against 1.57059 on the page);
+- the list of notebooks and their imports.
+
+No status-label comparison has been computed.
+
+**AE-2b (status label against the paper).**
+
+- **Transcription.** For each problem, its paper segment (from its `\problemURL` to the next one) is transcribed into `claims/alphaevolve_paper_evidence.yaml`. The transcription records:
+  - the quantity and which direction is better;
+  - AlphaEvolve's value(s);
+  - the best prior value stated in the paper;
+  - later results mentioned;
+  - a known optimum, if stated;
+  - a one-word summary of what the paper says (`improved` / `matched` / `matched_known_optimal` / `worse` / `no_numeric_comparison`).
+
+  Every value carries a verbatim quote. The transcription is done **blind to `status.json`**.
+- **Quote check.** A run fails if any quote is not found in the pinned source (whitespace-normalised).
+- **Rules:**
+  - `world_record` holds if AlphaEvolve's best is strictly better than the prior best and no later result (paper, or page table) is strictly better;
+  - `former_record` holds if it was strictly better and a later result is strictly better;
+  - `worse_than_record` holds if AlphaEvolve's best is strictly worse than the prior best or a known optimum;
+  - `matched_optimal` holds if AlphaEvolve's value equals a value the paper states is optimal or proved best possible.
+
+  "Equal" uses the precision of the less precise number as written. Where the paper gives no comparable numbers, the verdict is `not_comparable(no numeric comparison in the paper)`, and the paper's own words are recorded.
+- **Review.** Every `mismatch` is re-read by hand against the full paper and the page before it is reported.
+
+**AE-6 (notebooks).**
+
+- **Runs.** All code cells of each notebook run in order, in one fresh Python subprocess per notebook. Shell and magic lines (`!`, `%`) are skipped. There is no network (proxy variables removed), the working directory is a temporary copy of the notebook's folder, `MPLBACKEND=Agg` is set, and the timeout is 900 s.
+- **On timeout.** Output printed before the timeout is kept, and the run is recorded as timed out.
+- **Search functions.** They are defined, not called, unless a cell calls them; a cell that calls a long search will hit the timeout and is reported as such.
+- **What is compared.** Printed numbers on lines containing a score-like word (score, bound, discrepancy, ratio, value, C =, density, volume, radius/radii, constant, merit) are compared with AlphaEvolve's values from the paper transcription, at the precision shown. Which printed value corresponds to which claim is decided by a recorded mapping (`claims/alphaevolve_notebook_map.yaml`), written after seeing the outputs and disclosed as such. A notebook whose run prints no such value is `not_checkable(no labelled score printed)`.
