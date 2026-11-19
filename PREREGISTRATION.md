@@ -121,3 +121,34 @@ No status-label comparison has been computed.
 - **On timeout.** Output printed before the timeout is kept, and the run is recorded as timed out.
 - **Search functions.** They are defined, not called, unless a cell calls them; a cell that calls a long search will hit the timeout and is reported as such.
 - **What is compared.** Printed numbers on lines containing a score-like word (score, bound, discrepancy, ratio, value, C =, density, volume, radius/radii, constant, merit) are compared with AlphaEvolve's values from the paper transcription, at the precision shown. Which printed value corresponds to which claim is decided by a recorded mapping (`claims/alphaevolve_notebook_map.yaml`), written after seeing the outputs and disclosed as such. A notebook whose run prints no such value is `not_checkable(no labelled score printed)`.
+
+## Addendum v2.2 for M1 v2 (19 November 2026), before any MG result is computed
+
+**Seen before this was written:**
+
+- the schema of the MP 2022-10-28 summary and provenance records;
+- AMD timings on 200 GNoME CIFs;
+- the sanity checks of our AMD implementation (supercell and primitive-cell invariance on NaCl);
+- Widdowson et al. 2026's Tables 5–6.
+
+Those tables use their own chain of invariants (RMS on ADA[100], EMD on PDA[100] and on isosets), a different metric from our AMD L∞. So our duplicate counts are an **independent measurement of the same question**, compared with theirs in kind, not number for number.
+
+**Method details fixed now:**
+
+- **Reference set.** All MP 2022-10-28 summary entries, deprecated ones included, each flagged. The "created" date is `created_at` from the provenance collection.
+- **Same structure (MG-2):**
+  - candidates are MP entries with the **same reduced formula** and AMD L∞ ≤ 0.1 Å;
+  - every candidate pair is tested with StructureMatcher (pymatgen defaults);
+  - a GNoME entry is "same structure known" if any candidate matches;
+  - every pair behind a `mismatch(novelty)` verdict is confirmed by StructureMatcher, so no AMD-only result is called a conflict.
+- **Known prototype (MG-2), screen then sample:**
+  - The screen uses AMD divided by (V/n)^(1/3) (dimensionless, scale-invariant), the L∞ distance to the nearest MP entry of a different reduced formula, with threshold 0.01.
+  - Because AMD is not a complete invariant, a random sample of 2,000 screened pairs (seed 7) is tested with StructureMatcher (species ignored via `FrameworkComparator`, scaling allowed). The agreement rate is reported.
+  - The class is reported as "prototype by AMD screen", with that agreement rate.
+- **Local novelty distance.** The L∞ distance from a structure's AMD to the nearest MP AMD (any chemistry). It is found exactly by a 5-coordinate k-d tree lower bound followed by full-vector refinement.
+- **Duplicates (MG-1):**
+  - pairs within δ by AMD L∞, found the same way;
+  - groups = connected components;
+  - at δ = 0.01 every pair is tested with StructureMatcher, both with species and with species ignored;
+  - counts are given for the current release (554,054) and for the 2023 release (the 29 Nov 2023 summary, 384,938 IDs, with structures taken from the current CIFs where the ID still exists; IDs that were later removed are counted as missing, not guessed).
+- **A-Lab (MG-6).** The 57 target IDs from the supplementary file. Each is looked up in MP 2022-10-28 (theoretical flag, ICSD IDs, created date). Its nearest ICSD-linked MP entries are found by AMD (same formula and any formula).
