@@ -18,6 +18,10 @@ def main(argv=None) -> int:
     c.add_argument("module", choices=["gnome", "imobench", "formal-conjectures", "alphaevolve", "materials"])
     c.add_argument("--cif-limit", type=int, default=None, help="GNoME: check only the first N CIFs (sorted by ID)")
     c.add_argument("--workers", type=int, default=4)
+    g = sub.add_parser("gate", help="materials claim gate on any folder of CIFs (novelty vs MP, duplicates, conditions)")
+    g.add_argument("folder")
+    g.add_argument("--out", default=None)
+    g.add_argument("--workers", type=int, default=4)
     sub.add_parser("report", help="write results/REPORT.md and the certificates")
     a = sub.add_parser("all", help="fetch, check both modules, report")
     a.add_argument("--workers", type=int, default=4)
@@ -39,6 +43,9 @@ def main(argv=None) -> int:
             return run(workers=args.workers)
         from .gnome.run import run
         return run(cif_limit=args.cif_limit, workers=args.workers)
+    if args.cmd == "gate":
+        from .materials.gate import run_gate
+        return run_gate(args.folder, args.out, args.workers)
     if args.cmd == "report":
         from .report import write_all
         return write_all()
