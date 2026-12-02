@@ -56,4 +56,6 @@ To run the same checks on a candidate release before publishing it, see [`docs/R
 - **The AlphaEvolve paper** (Georgiev, Gómez-Serrano, Tao, Wagner, arXiv 2511.02864) is quoted for verification.
 - **The AMD invariant** is from Widdowson et al. (2022). The necessary conditions for "new material" claims are from Widdowson, Kurlina, Anosova and Kurlin (2026), whose code is not used.
 
+**How it was built.** The code, checks and reports were written by Claude (Anthropic) in Claude Code, under my direction. I set the scope and reviewed and confirmed each decision. Every finding was confirmed a second way before it was reported (`results/VERIFICATION_LOG.md`).
+
 Part of [The Consilience](https://theconsilience.io): checking AI-generated science against its own evidence.
