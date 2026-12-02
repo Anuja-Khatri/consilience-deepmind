@@ -9,7 +9,14 @@ Four modules run on one engine. Each verdict is one of:
 - `not_comparable`, with the condition named;
 - `not_checkable`, with the reason.
 
-Inputs are pinned by hash or commit, and checks are preregistered before the full runs. Every finding is confirmed a second way before it is reported.
+## How the checks were run
+
+- **Everything, not a sample.** All 554,054 rows and all 554,054 structure files of the current GNoME release, plus the three earlier releases. All 69 AlphaEvolve notebooks re-run on CPU without network. All 8,814 annotated declarations in 1,846 Formal Conjectures files. Every row of every IMO Bench file.
+- **Rules fixed before the results.** The checks, thresholds and tolerances were committed in [`PREREGISTRATION.md`](PREREGISTRATION.md) before any full run, and the git history shows the order. A small pilot ran first and is disclosed there. Every later change is a dated, disclosed addendum.
+- **Pinned inputs.** Every input file is pinned by hash or commit in `inputs/MANIFEST.json`.
+- **Every finding confirmed a second way.** A different parser, the raw bytes of the file, or an independent recomputation. The second method once caught a parser gap in the first, and it was fixed before results were written. See [`results/VERIFICATION_LOG.md`](results/VERIFICATION_LOG.md).
+- **Reproducible exactly.** Two consecutive GNoME runs give byte-identical results, and a fresh clone reproduces the committed IMO Bench and GNoME results byte for byte. A fresh clone with an empty derived folder rebuilds the materials tables bit-identically. See [`results/RUNLOG.md`](results/RUNLOG.md).
+- **What holds is reported too.** Most checks pass, and the report lists what holds in each module beside what does not.
 
 | Module | Release | What is checked |
 |---|---|---|
