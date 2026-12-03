@@ -10,7 +10,7 @@ collaborators on request.
 ## What is withheld
 
 - the engine and the four check modules (`src/`);
-- the design and release-gate documents (`docs/SPEC.md`, `docs/SPEC_V2.md`,
+- the design and release documents (`docs/SPEC.md`, `docs/SPEC_V2.md`,
   `docs/RELEASE_GATE.md`);
 - the per-claim review files that encode the check rules
   (`claims/alphaevolve_review.yaml`, `claims/fc5_review.yaml`);

@@ -26,7 +26,7 @@ Four modules run on one engine. Each verdict is one of:
 
 | Module | Release | What is checked |
 |---|---|---|
-| **Materials claim gate** | GNoME (554,054 materials), with the Materials Project and the A-Lab | Novelty against known structures; duplicates within the release; the published necessary conditions for a "new material" claim (bond geometry, radioactive elements); energy comparability; the A-Lab "new materials" claims; plus checks of every file, column and documented number |
+| **Materials claim check** | GNoME (554,054 materials), with the Materials Project and the A-Lab | Novelty against known structures; duplicates within the release; the published necessary conditions for a "new material" claim (bond geometry, radioactive elements); energy comparability; the A-Lab "new materials" claims; plus checks of every file, column and documented number |
 | **AlphaEvolve problems** | google-deepmind/alphaevolve_repository_of_problems | Each status label against the page's own bounds table and against the paper (transcribed blind to the labels); arithmetic on the pages; links; table structure; every notebook re-run on CPU without network |
 | **Formal Conjectures** | google-deepmind/formal-conjectures | Lean attribute rules, AMS codes, `formal_proof` links, and each Erdős problem's status against the public erdosproblems database |
 | **IMO Bench** | google-deepmind/superhuman | Strict parsing, IDs, categories, LaTeX, grading maps, version diffs |
