@@ -388,4 +388,4 @@ Results hash: `91199909bcdf7947…`
 
 ## Reproduce
 
-    pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm check formal-conjectures && cdm check alphaevolve && cdm check materials && cdm report
+The method and code are withheld under the protect-first policy and are available to reviewers and collaborators on request. See [METHOD_ACCESS.md](../METHOD_ACCESS.md). The inputs remain pinned by hash in `inputs/MANIFEST.json`, and every results file in `results/` carries its own hash, so the published numbers can be checked against the originals.

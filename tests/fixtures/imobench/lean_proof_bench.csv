@@ -1,3 +1,0 @@
-Problem ID,Problem,Solution,Grading guidelines,Category,Level,Short Answer,Source,Lean Statement
-PB-Basic-001,Prove A.,sol,g,Algebra,Basic,,s,theorem x : True := by trivial
-PB-Advanced-001,Prove B.,sol,g,Algebra,Advanced,,s,theorem x : True := by trivial

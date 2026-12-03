@@ -24,6 +24,6 @@ Issued by Consilience Release Check. Every statement below is reproducible from 
 
 **Findings:** G2-8, G4-1, G1-01, G1-02, G1-05, G1-06, G1-07, G1-15, G1-19 (details in REPORT.md).
 
-**Re-run:** `pip install -e . && cdm fetch && cdm check imobench && cdm check gnome && cdm check formal-conjectures && cdm check alphaevolve && cdm check materials && cdm report`
+**Re-run:** the method and code that produce this certificate are withheld under the protect-first policy and are available to reviewers and collaborators on request (see [METHOD_ACCESS.md](../METHOD_ACCESS.md)). The inputs stay pinned by hash in `inputs/MANIFEST.json`, and the results hash below fixes the numbers.
 
 **Results hash:** `a2a03077503e8dd885f55fe19522559479211c6608098851f8154e3d18206ca5`

@@ -178,7 +178,7 @@ Reading the raw problemData text: the row for 1.5032 (20 Dec 2025) has no `</tr>
 
 ## AE-6 (notebook re-runs): the six mismatches, each recomputed independently
 
-The notebooks were run by `python -m cdm.alphaevolve.notebooks`. Settings:
+The notebooks were run by the repository's notebook runner. Settings:
 
 - all code cells in order, in a fresh subprocess, CPU, no network, 900 s;
 - a cell that failed was retried once after the in-order pass;
